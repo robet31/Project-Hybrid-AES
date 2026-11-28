@@ -1,4 +1,4 @@
-# AES PNUP 300 — BGE-M3, IndoELECTRA & Hybrid
+# Project Hybrid — Automated Essay Scoring (BGE-M3 + IndoELECTRA)
 
 Repository publik berisi **source code**, **dataset**, dan **snapshot hasil running** untuk eksperimen *Automated Essay Scoring* (AES) pada esai siswa PNUP 300 (KANIP + SMK Krian 1).
 
