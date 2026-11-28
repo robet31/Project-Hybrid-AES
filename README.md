@@ -29,7 +29,7 @@ Eksperimen membandingkan tiga pendekatan: embedding semantik BGE-M3 yang dibekuk
 │   ├── skenario-2-indoelectra.{ipynb,html}
 │   └── skenario-3-hybrid-bge-m3-indoelectra.{ipynb,html}
 └── dataset/
-    └── Dataset Gabungan KANIP + SMK Krian 1 (Clean v2).xlsx
+    └── dataset-essai-scoring-2026-11-28.xlsx
 ```
 
 ## Tiga Skenario
@@ -44,7 +44,7 @@ File di `src/` adalah versi source code ringkas untuk masing-masing skenario. Fi
 
 ## Dataset
 
-`dataset/Dataset Gabungan KANIP + SMK Krian 1 (Clean v2).xlsx`
+`dataset/dataset-essai-scoring-2026-11-28.xlsx`
 
 - Sheet: `Dataset Gabungan`
 - 260 baris data (tanpa header), 74 kolom
