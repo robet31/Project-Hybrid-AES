@@ -1,0 +1,17 @@
+# Excel lock/temp files
+~$*.xlsx
+~$*.xls
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Output runs (dihasilkan saat notebook dijalankan)
+output/
+outputs/
+*.log
