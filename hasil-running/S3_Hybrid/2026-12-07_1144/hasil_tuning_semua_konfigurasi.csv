@@ -1,0 +1,1441 @@
+fold,konfigurasi_ke,parameter,rmse_dalam,terpilih,metode
+1,0,"{'alpha': 49.1065, 'fw': 1.0}",0.8451662799082266,False,1. Concatenation (model utama)
+1,1,"{'alpha': 96.705, 'fw': 1.0}",0.8444885282129804,False,1. Concatenation (model utama)
+1,2,"{'alpha': 26.597, 'fw': 0.5}",0.8434897434949878,False,1. Concatenation (model utama)
+1,3,"{'alpha': 246.8069, 'fw': 0.5}",0.8607394031360428,False,1. Concatenation (model utama)
+1,4,"{'alpha': 44.3175, 'fw': 2.0}",0.8513702644280015,False,1. Concatenation (model utama)
+1,5,"{'alpha': 0.2789, 'fw': 2.0}",0.8701655828620056,False,1. Concatenation (model utama)
+1,6,"{'alpha': 3.6817, 'fw': 1.0}",0.8512002813098549,False,1. Concatenation (model utama)
+1,7,"{'alpha': 166.9069, 'fw': 1.0}",0.844998330919548,False,1. Concatenation (model utama)
+1,8,"{'alpha': 17.3299, 'fw': 1.0}",0.8477216099133569,False,1. Concatenation (model utama)
+1,9,"{'alpha': 3.4818, 'fw': 2.0}",0.8550822527774309,False,1. Concatenation (model utama)
+1,10,"{'alpha': 0.6168, 'fw': 0.5}",0.8559127443999405,False,1. Concatenation (model utama)
+1,11,"{'alpha': 0.1667, 'fw': 1.0}",0.8826844856141305,False,1. Concatenation (model utama)
+1,12,"{'alpha': 75.4699, 'fw': 0.5}",0.8466019237086168,False,1. Concatenation (model utama)
+1,13,"{'alpha': 43.2477, 'fw': 1.0}",0.8454081542669984,False,1. Concatenation (model utama)
+1,14,"{'alpha': 1.709, 'fw': 0.5}",0.8483239695829166,False,1. Concatenation (model utama)
+1,15,"{'alpha': 127.4942, 'fw': 2.0}",0.8470060943738326,False,1. Concatenation (model utama)
+1,16,"{'alpha': 50.8784, 'fw': 2.0}",0.8507398826067435,False,1. Concatenation (model utama)
+1,17,"{'alpha': 4.1961, 'fw': 0.5}",0.8453128796339798,False,1. Concatenation (model utama)
+1,18,"{'alpha': 0.142, 'fw': 1.0}",0.8873578047492019,False,1. Concatenation (model utama)
+1,19,"{'alpha': 23.7161, 'fw': 0.5}",0.8434120693156184,True,1. Concatenation (model utama)
+1,20,"{'alpha': 38.8712, 'fw': 1.0}",0.8456314557816431,False,1. Concatenation (model utama)
+1,21,"{'alpha': 1.3581, 'fw': 2.0}",0.8547917327573124,False,1. Concatenation (model utama)
+1,22,"{'alpha': 1.9415, 'fw': 0.5}",0.8477555344951935,False,1. Concatenation (model utama)
+1,23,"{'alpha': 0.4558, 'fw': 1.0}",0.8621990095789602,False,1. Concatenation (model utama)
+2,0,"{'alpha': 49.1065, 'fw': 1.0}",0.9038791901964908,False,1. Concatenation (model utama)
+2,1,"{'alpha': 96.705, 'fw': 1.0}",0.9060667551055557,False,1. Concatenation (model utama)
+2,2,"{'alpha': 26.597, 'fw': 0.5}",0.9041383662962218,False,1. Concatenation (model utama)
+2,3,"{'alpha': 246.8069, 'fw': 0.5}",0.9141589178892016,False,1. Concatenation (model utama)
+2,4,"{'alpha': 44.3175, 'fw': 2.0}",0.9004851960411902,False,1. Concatenation (model utama)
+2,5,"{'alpha': 0.2789, 'fw': 2.0}",0.9199165959443564,False,1. Concatenation (model utama)
+2,6,"{'alpha': 3.6817, 'fw': 1.0}",0.8936313657118937,False,1. Concatenation (model utama)
+2,7,"{'alpha': 166.9069, 'fw': 1.0}",0.9071820145201224,False,1. Concatenation (model utama)
+2,8,"{'alpha': 17.3299, 'fw': 1.0}",0.8992631076012948,False,1. Concatenation (model utama)
+2,9,"{'alpha': 3.4818, 'fw': 2.0}",0.8944103911955077,False,1. Concatenation (model utama)
+2,10,"{'alpha': 0.6168, 'fw': 0.5}",0.9007847734467342,False,1. Concatenation (model utama)
+2,11,"{'alpha': 0.1667, 'fw': 1.0}",0.9361228620350599,False,1. Concatenation (model utama)
+2,12,"{'alpha': 75.4699, 'fw': 0.5}",0.9071611802788065,False,1. Concatenation (model utama)
+2,13,"{'alpha': 43.2477, 'fw': 1.0}",0.9033375100387409,False,1. Concatenation (model utama)
+2,14,"{'alpha': 1.709, 'fw': 0.5}",0.8924693588317372,False,1. Concatenation (model utama)
+2,15,"{'alpha': 127.4942, 'fw': 2.0}",0.9035658733375971,False,1. Concatenation (model utama)
+2,16,"{'alpha': 50.8784, 'fw': 2.0}",0.9008309229573135,False,1. Concatenation (model utama)
+2,17,"{'alpha': 4.1961, 'fw': 0.5}",0.8943746982778925,False,1. Concatenation (model utama)
+2,18,"{'alpha': 0.142, 'fw': 1.0}",0.940451297630813,False,1. Concatenation (model utama)
+2,19,"{'alpha': 23.7161, 'fw': 0.5}",0.9036977255463405,False,1. Concatenation (model utama)
+2,20,"{'alpha': 38.8712, 'fw': 1.0}",0.9028745104758126,False,1. Concatenation (model utama)
+2,21,"{'alpha': 1.3581, 'fw': 2.0}",0.8955111984899519,False,1. Concatenation (model utama)
+2,22,"{'alpha': 1.9415, 'fw': 0.5}",0.8923621273322668,True,1. Concatenation (model utama)
+2,23,"{'alpha': 0.4558, 'fw': 1.0}",0.9096607471976004,False,1. Concatenation (model utama)
+3,0,"{'alpha': 49.1065, 'fw': 1.0}",0.9069633541504123,False,1. Concatenation (model utama)
+3,1,"{'alpha': 96.705, 'fw': 1.0}",0.9062510185371087,False,1. Concatenation (model utama)
+3,2,"{'alpha': 26.597, 'fw': 0.5}",0.9044325115311768,False,1. Concatenation (model utama)
+3,3,"{'alpha': 246.8069, 'fw': 0.5}",0.9112177831418825,False,1. Concatenation (model utama)
+3,4,"{'alpha': 44.3175, 'fw': 2.0}",0.9083116249742055,False,1. Concatenation (model utama)
+3,5,"{'alpha': 0.2789, 'fw': 2.0}",0.9306392561651674,False,1. Concatenation (model utama)
+3,6,"{'alpha': 3.6817, 'fw': 1.0}",0.9039945509214936,False,1. Concatenation (model utama)
+3,7,"{'alpha': 166.9069, 'fw': 1.0}",0.9053437859106752,False,1. Concatenation (model utama)
+3,8,"{'alpha': 17.3299, 'fw': 1.0}",0.9064967692644085,False,1. Concatenation (model utama)
+3,9,"{'alpha': 3.4818, 'fw': 2.0}",0.9041479049554122,False,1. Concatenation (model utama)
+3,10,"{'alpha': 0.6168, 'fw': 0.5}",0.9140218897221462,False,1. Concatenation (model utama)
+3,11,"{'alpha': 0.1667, 'fw': 1.0}",0.9462815168720925,False,1. Concatenation (model utama)
+3,12,"{'alpha': 75.4699, 'fw': 0.5}",0.9039049053525747,False,1. Concatenation (model utama)
+3,13,"{'alpha': 43.2477, 'fw': 1.0}",0.9070131774269823,False,1. Concatenation (model utama)
+3,14,"{'alpha': 1.709, 'fw': 0.5}",0.9041779470890563,False,1. Concatenation (model utama)
+3,15,"{'alpha': 127.4942, 'fw': 2.0}",0.9082849563381431,False,1. Concatenation (model utama)
+3,16,"{'alpha': 50.8784, 'fw': 2.0}",0.9083809174284118,False,1. Concatenation (model utama)
+3,17,"{'alpha': 4.1961, 'fw': 0.5}",0.9029110992880623,True,1. Concatenation (model utama)
+3,18,"{'alpha': 0.142, 'fw': 1.0}",0.9517098870064172,False,1. Concatenation (model utama)
+3,19,"{'alpha': 23.7161, 'fw': 0.5}",0.9044714555494769,False,1. Concatenation (model utama)
+3,20,"{'alpha': 38.8712, 'fw': 1.0}",0.9070323570336885,False,1. Concatenation (model utama)
+3,21,"{'alpha': 1.3581, 'fw': 2.0}",0.9061505239657784,False,1. Concatenation (model utama)
+3,22,"{'alpha': 1.9415, 'fw': 0.5}",0.9036970212802826,False,1. Concatenation (model utama)
+3,23,"{'alpha': 0.4558, 'fw': 1.0}",0.9197688587304976,False,1. Concatenation (model utama)
+4,0,"{'alpha': 49.1065, 'fw': 1.0}",0.8536679582595967,False,1. Concatenation (model utama)
+4,1,"{'alpha': 96.705, 'fw': 1.0}",0.853647120867786,False,1. Concatenation (model utama)
+4,2,"{'alpha': 26.597, 'fw': 0.5}",0.8520263067394327,False,1. Concatenation (model utama)
+4,3,"{'alpha': 246.8069, 'fw': 0.5}",0.868434721063234,False,1. Concatenation (model utama)
+4,4,"{'alpha': 44.3175, 'fw': 2.0}",0.8557846545098832,False,1. Concatenation (model utama)
+4,5,"{'alpha': 0.2789, 'fw': 2.0}",0.8651398789472954,False,1. Concatenation (model utama)
+4,6,"{'alpha': 3.6817, 'fw': 1.0}",0.8501872292506958,False,1. Concatenation (model utama)
+4,7,"{'alpha': 166.9069, 'fw': 1.0}",0.853885877463776,False,1. Concatenation (model utama)
+4,8,"{'alpha': 17.3299, 'fw': 1.0}",0.8532792662991868,False,1. Concatenation (model utama)
+4,9,"{'alpha': 3.4818, 'fw': 2.0}",0.8508257499913848,False,1. Concatenation (model utama)
+4,10,"{'alpha': 0.6168, 'fw': 0.5}",0.8524493951907673,False,1. Concatenation (model utama)
+4,11,"{'alpha': 0.1667, 'fw': 1.0}",0.8785974519167082,False,1. Concatenation (model utama)
+4,12,"{'alpha': 75.4699, 'fw': 0.5}",0.8544190996391399,False,1. Concatenation (model utama)
+4,13,"{'alpha': 43.2477, 'fw': 1.0}",0.8536627521492832,False,1. Concatenation (model utama)
+4,14,"{'alpha': 1.709, 'fw': 0.5}",0.8472088484799206,False,1. Concatenation (model utama)
+4,15,"{'alpha': 127.4942, 'fw': 2.0}",0.8549085224877642,False,1. Concatenation (model utama)
+4,16,"{'alpha': 50.8784, 'fw': 2.0}",0.8556899993825495,False,1. Concatenation (model utama)
+4,17,"{'alpha': 4.1961, 'fw': 0.5}",0.8483448347811854,False,1. Concatenation (model utama)
+4,18,"{'alpha': 0.142, 'fw': 1.0}",0.8834853340160348,False,1. Concatenation (model utama)
+4,19,"{'alpha': 23.7161, 'fw': 0.5}",0.8518751437053186,False,1. Concatenation (model utama)
+4,20,"{'alpha': 38.8712, 'fw': 1.0}",0.8536519905964927,False,1. Concatenation (model utama)
+4,21,"{'alpha': 1.3581, 'fw': 2.0}",0.8488498844470445,False,1. Concatenation (model utama)
+4,22,"{'alpha': 1.9415, 'fw': 0.5}",0.8471679567600097,True,1. Concatenation (model utama)
+4,23,"{'alpha': 0.4558, 'fw': 1.0}",0.8570524361301587,False,1. Concatenation (model utama)
+5,0,"{'alpha': 49.1065, 'fw': 1.0}",0.89800585427572,False,1. Concatenation (model utama)
+5,1,"{'alpha': 96.705, 'fw': 1.0}",0.8988959797865744,False,1. Concatenation (model utama)
+5,2,"{'alpha': 26.597, 'fw': 0.5}",0.8965229084779043,False,1. Concatenation (model utama)
+5,3,"{'alpha': 246.8069, 'fw': 0.5}",0.9109670972208797,False,1. Concatenation (model utama)
+5,4,"{'alpha': 44.3175, 'fw': 2.0}",0.8978288188588424,False,1. Concatenation (model utama)
+5,5,"{'alpha': 0.2789, 'fw': 2.0}",0.914002928812671,False,1. Concatenation (model utama)
+5,6,"{'alpha': 3.6817, 'fw': 1.0}",0.8887871359928704,False,1. Concatenation (model utama)
+5,7,"{'alpha': 166.9069, 'fw': 1.0}",0.8996292804754861,False,1. Concatenation (model utama)
+5,8,"{'alpha': 17.3299, 'fw': 1.0}",0.8950603859296298,False,1. Concatenation (model utama)
+5,9,"{'alpha': 3.4818, 'fw': 2.0}",0.8900325929144409,False,1. Concatenation (model utama)
+5,10,"{'alpha': 0.6168, 'fw': 0.5}",0.8954069273597494,False,1. Concatenation (model utama)
+5,11,"{'alpha': 0.1667, 'fw': 1.0}",0.9292798668626868,False,1. Concatenation (model utama)
+5,12,"{'alpha': 75.4699, 'fw': 0.5}",0.8997324263110633,False,1. Concatenation (model utama)
+5,13,"{'alpha': 43.2477, 'fw': 1.0}",0.8978287950119869,False,1. Concatenation (model utama)
+5,14,"{'alpha': 1.709, 'fw': 0.5}",0.8864274068189641,False,1. Concatenation (model utama)
+5,15,"{'alpha': 127.4942, 'fw': 2.0}",0.8993116357522748,False,1. Concatenation (model utama)
+5,16,"{'alpha': 50.8784, 'fw': 2.0}",0.8980643704732504,False,1. Concatenation (model utama)
+5,17,"{'alpha': 4.1961, 'fw': 0.5}",0.8881076829221758,False,1. Concatenation (model utama)
+5,18,"{'alpha': 0.142, 'fw': 1.0}",0.9345563890359163,False,1. Concatenation (model utama)
+5,19,"{'alpha': 23.7161, 'fw': 0.5}",0.8961539787979346,False,1. Concatenation (model utama)
+5,20,"{'alpha': 38.8712, 'fw': 1.0}",0.8976470169054971,False,1. Concatenation (model utama)
+5,21,"{'alpha': 1.3581, 'fw': 2.0}",0.8902113380223142,False,1. Concatenation (model utama)
+5,22,"{'alpha': 1.9415, 'fw': 0.5}",0.8862609422910807,True,1. Concatenation (model utama)
+5,23,"{'alpha': 0.4558, 'fw': 1.0}",0.902979952247969,False,1. Concatenation (model utama)
+1,0,"{'alpha': 49.1065, 'fw': 1.0, 'w': 0.5}",0.8451662799082266,False,2. Weighted concatenation
+1,1,"{'alpha': 96.705, 'fw': 0.5, 'w': 0.65}",0.8476416906446961,False,2. Weighted concatenation
+1,2,"{'alpha': 0.2126, 'fw': 1.0, 'w': 0.8}",0.9039735549122435,False,2. Weighted concatenation
+1,3,"{'alpha': 44.3175, 'fw': 2.0, 'w': 0.65}",0.8508419025178494,False,2. Weighted concatenation
+1,4,"{'alpha': 0.2789, 'fw': 2.0, 'w': 0.5}",0.8701655828620056,False,2. Weighted concatenation
+1,5,"{'alpha': 1.9467, 'fw': 0.5, 'w': 0.8}",0.8521237410467342,False,2. Weighted concatenation
+1,6,"{'alpha': 17.3299, 'fw': 1.0, 'w': 0.8}",0.8463729885989468,False,2. Weighted concatenation
+1,7,"{'alpha': 3.4818, 'fw': 1.0, 'w': 0.35}",0.8521343726347061,False,2. Weighted concatenation
+1,8,"{'alpha': 8.4793, 'fw': 2.0, 'w': 0.2}",0.8584797683794517,False,2. Weighted concatenation
+1,9,"{'alpha': 75.4699, 'fw': 0.5, 'w': 0.65}",0.846202162616188,False,2. Weighted concatenation
+1,10,"{'alpha': 43.2477, 'fw': 2.0, 'w': 0.35}",0.8518879207892698,False,2. Weighted concatenation
+1,11,"{'alpha': 237.2656, 'fw': 1.0, 'w': 0.8}",0.8457716807342498,False,2. Weighted concatenation
+1,12,"{'alpha': 50.8784, 'fw': 2.0, 'w': 0.2}",0.8512577360050474,False,2. Weighted concatenation
+1,13,"{'alpha': 4.1961, 'fw': 1.0, 'w': 0.2}",0.8530507062850448,False,2. Weighted concatenation
+1,14,"{'alpha': 0.3439, 'fw': 2.0, 'w': 0.65}",0.8770173962898656,False,2. Weighted concatenation
+1,15,"{'alpha': 38.8712, 'fw': 1.0, 'w': 0.8}",0.8447373785541755,False,2. Weighted concatenation
+1,16,"{'alpha': 1.3581, 'fw': 2.0, 'w': 0.35}",0.8538721039076244,False,2. Weighted concatenation
+1,17,"{'alpha': 4.2924, 'fw': 2.0, 'w': 0.2}",0.8581383127225155,False,2. Weighted concatenation
+1,18,"{'alpha': 0.283, 'fw': 2.0, 'w': 0.5}",0.8698878236225732,False,2. Weighted concatenation
+1,19,"{'alpha': 0.6152, 'fw': 1.0, 'w': 0.65}",0.8652903607320053,False,2. Weighted concatenation
+1,20,"{'alpha': 3.3115, 'fw': 0.5, 'w': 0.8}",0.8476903632455577,False,2. Weighted concatenation
+1,21,"{'alpha': 27.2212, 'fw': 0.5, 'w': 0.35}",0.8439224932183665,True,2. Weighted concatenation
+1,22,"{'alpha': 78.3192, 'fw': 1.0, 'w': 0.8}",0.8440195119581857,False,2. Weighted concatenation
+1,23,"{'alpha': 2.2249, 'fw': 2.0, 'w': 0.35}",0.8549254293132688,False,2. Weighted concatenation
+2,0,"{'alpha': 49.1065, 'fw': 1.0, 'w': 0.5}",0.9038791901964908,False,2. Weighted concatenation
+2,1,"{'alpha': 96.705, 'fw': 0.5, 'w': 0.65}",0.9075728431576884,False,2. Weighted concatenation
+2,2,"{'alpha': 0.2126, 'fw': 1.0, 'w': 0.8}",0.9479075876586742,False,2. Weighted concatenation
+2,3,"{'alpha': 44.3175, 'fw': 2.0, 'w': 0.65}",0.8999876247360101,False,2. Weighted concatenation
+2,4,"{'alpha': 0.2789, 'fw': 2.0, 'w': 0.5}",0.9199165959443564,False,2. Weighted concatenation
+2,5,"{'alpha': 1.9467, 'fw': 0.5, 'w': 0.8}",0.897075724045371,False,2. Weighted concatenation
+2,6,"{'alpha': 17.3299, 'fw': 1.0, 'w': 0.8}",0.8975660976774974,False,2. Weighted concatenation
+2,7,"{'alpha': 3.4818, 'fw': 1.0, 'w': 0.35}",0.8938294415461953,False,2. Weighted concatenation
+2,8,"{'alpha': 8.4793, 'fw': 2.0, 'w': 0.2}",0.8976476018505425,False,2. Weighted concatenation
+2,9,"{'alpha': 75.4699, 'fw': 0.5, 'w': 0.65}",0.9068495939734055,False,2. Weighted concatenation
+2,10,"{'alpha': 43.2477, 'fw': 2.0, 'w': 0.35}",0.9007578384094667,False,2. Weighted concatenation
+2,11,"{'alpha': 237.2656, 'fw': 1.0, 'w': 0.8}",0.9074844709197805,False,2. Weighted concatenation
+2,12,"{'alpha': 50.8784, 'fw': 2.0, 'w': 0.2}",0.9012260647008121,False,2. Weighted concatenation
+2,13,"{'alpha': 4.1961, 'fw': 1.0, 'w': 0.2}",0.8952902320230391,False,2. Weighted concatenation
+2,14,"{'alpha': 0.3439, 'fw': 2.0, 'w': 0.65}",0.9235419026135884,False,2. Weighted concatenation
+2,15,"{'alpha': 38.8712, 'fw': 1.0, 'w': 0.8}",0.9015212011063982,False,2. Weighted concatenation
+2,16,"{'alpha': 1.3581, 'fw': 2.0, 'w': 0.35}",0.8936307102120044,False,2. Weighted concatenation
+2,17,"{'alpha': 4.2924, 'fw': 2.0, 'w': 0.2}",0.8958226966109802,False,2. Weighted concatenation
+2,18,"{'alpha': 0.283, 'fw': 2.0, 'w': 0.5}",0.919533564991959,False,2. Weighted concatenation
+2,19,"{'alpha': 0.6152, 'fw': 1.0, 'w': 0.65}",0.9109352181178234,False,2. Weighted concatenation
+2,20,"{'alpha': 3.3115, 'fw': 0.5, 'w': 0.8}",0.8947501834897327,False,2. Weighted concatenation
+2,21,"{'alpha': 27.2212, 'fw': 0.5, 'w': 0.35}",0.9046100110297621,False,2. Weighted concatenation
+2,22,"{'alpha': 78.3192, 'fw': 1.0, 'w': 0.8}",0.9047624795690734,False,2. Weighted concatenation
+2,23,"{'alpha': 2.2249, 'fw': 2.0, 'w': 0.35}",0.8934592951342548,True,2. Weighted concatenation
+3,0,"{'alpha': 49.1065, 'fw': 1.0, 'w': 0.5}",0.9069633541504123,False,2. Weighted concatenation
+3,1,"{'alpha': 96.705, 'fw': 0.5, 'w': 0.65}",0.9037499702757752,False,2. Weighted concatenation
+3,2,"{'alpha': 0.2126, 'fw': 1.0, 'w': 0.8}",0.9685396295498083,False,2. Weighted concatenation
+3,3,"{'alpha': 44.3175, 'fw': 2.0, 'w': 0.65}",0.9078571016337595,False,2. Weighted concatenation
+3,4,"{'alpha': 0.2789, 'fw': 2.0, 'w': 0.5}",0.9306392561651674,False,2. Weighted concatenation
+3,5,"{'alpha': 1.9467, 'fw': 0.5, 'w': 0.8}",0.910306141238402,False,2. Weighted concatenation
+3,6,"{'alpha': 17.3299, 'fw': 1.0, 'w': 0.8}",0.904886263659916,False,2. Weighted concatenation
+3,7,"{'alpha': 3.4818, 'fw': 1.0, 'w': 0.35}",0.904183990909538,False,2. Weighted concatenation
+3,8,"{'alpha': 8.4793, 'fw': 2.0, 'w': 0.2}",0.9069814637016984,False,2. Weighted concatenation
+3,9,"{'alpha': 75.4699, 'fw': 0.5, 'w': 0.65}",0.9034252074787317,True,2. Weighted concatenation
+3,10,"{'alpha': 43.2477, 'fw': 2.0, 'w': 0.35}",0.9085940315159426,False,2. Weighted concatenation
+3,11,"{'alpha': 237.2656, 'fw': 1.0, 'w': 0.8}",0.904477013307252,False,2. Weighted concatenation
+3,12,"{'alpha': 50.8784, 'fw': 2.0, 'w': 0.2}",0.9087296910642467,False,2. Weighted concatenation
+3,13,"{'alpha': 4.1961, 'fw': 1.0, 'w': 0.2}",0.9052789995687895,False,2. Weighted concatenation
+3,14,"{'alpha': 0.3439, 'fw': 2.0, 'w': 0.65}",0.9385381243062796,False,2. Weighted concatenation
+3,15,"{'alpha': 38.8712, 'fw': 1.0, 'w': 0.8}",0.905774612360165,False,2. Weighted concatenation
+3,16,"{'alpha': 1.3581, 'fw': 2.0, 'w': 0.35}",0.9034560722483851,False,2. Weighted concatenation
+3,17,"{'alpha': 4.2924, 'fw': 2.0, 'w': 0.2}",0.9054696861340784,False,2. Weighted concatenation
+3,18,"{'alpha': 0.283, 'fw': 2.0, 'w': 0.5}",0.9302644306870398,False,2. Weighted concatenation
+3,19,"{'alpha': 0.6152, 'fw': 1.0, 'w': 0.65}",0.9239913666246997,False,2. Weighted concatenation
+3,20,"{'alpha': 3.3115, 'fw': 0.5, 'w': 0.8}",0.9053376206016843,False,2. Weighted concatenation
+3,21,"{'alpha': 27.2212, 'fw': 0.5, 'w': 0.35}",0.9050028279623974,False,2. Weighted concatenation
+3,22,"{'alpha': 78.3192, 'fw': 1.0, 'w': 0.8}",0.905738858606917,False,2. Weighted concatenation
+3,23,"{'alpha': 2.2249, 'fw': 2.0, 'w': 0.35}",0.9035060772562598,False,2. Weighted concatenation
+4,0,"{'alpha': 49.1065, 'fw': 1.0, 'w': 0.5}",0.8536679582595967,False,2. Weighted concatenation
+4,1,"{'alpha': 96.705, 'fw': 0.5, 'w': 0.65}",0.8553880097229072,False,2. Weighted concatenation
+4,2,"{'alpha': 0.2126, 'fw': 1.0, 'w': 0.8}",0.9004891548104702,False,2. Weighted concatenation
+4,3,"{'alpha': 44.3175, 'fw': 2.0, 'w': 0.65}",0.8551493722869623,False,2. Weighted concatenation
+4,4,"{'alpha': 0.2789, 'fw': 2.0, 'w': 0.5}",0.8651398789472954,False,2. Weighted concatenation
+4,5,"{'alpha': 1.9467, 'fw': 0.5, 'w': 0.8}",0.8501581008481398,False,2. Weighted concatenation
+4,6,"{'alpha': 17.3299, 'fw': 1.0, 'w': 0.8}",0.8508100368098335,False,2. Weighted concatenation
+4,7,"{'alpha': 3.4818, 'fw': 1.0, 'w': 0.35}",0.8518718762904672,False,2. Weighted concatenation
+4,8,"{'alpha': 8.4793, 'fw': 2.0, 'w': 0.2}",0.8570576103915186,False,2. Weighted concatenation
+4,9,"{'alpha': 75.4699, 'fw': 0.5, 'w': 0.65}",0.8539874176692764,False,2. Weighted concatenation
+4,10,"{'alpha': 43.2477, 'fw': 2.0, 'w': 0.35}",0.8562662072810864,False,2. Weighted concatenation
+4,11,"{'alpha': 237.2656, 'fw': 1.0, 'w': 0.8}",0.8541306670226724,False,2. Weighted concatenation
+4,12,"{'alpha': 50.8784, 'fw': 2.0, 'w': 0.2}",0.8562973144469028,False,2. Weighted concatenation
+4,13,"{'alpha': 4.1961, 'fw': 1.0, 'w': 0.2}",0.854214797666213,False,2. Weighted concatenation
+4,14,"{'alpha': 0.3439, 'fw': 2.0, 'w': 0.65}",0.8725249821418392,False,2. Weighted concatenation
+4,15,"{'alpha': 38.8712, 'fw': 1.0, 'w': 0.8}",0.8521809383214713,False,2. Weighted concatenation
+4,16,"{'alpha': 1.3581, 'fw': 2.0, 'w': 0.35}",0.8484202086889997,False,2. Weighted concatenation
+4,17,"{'alpha': 4.2924, 'fw': 2.0, 'w': 0.2}",0.8554779059282162,False,2. Weighted concatenation
+4,18,"{'alpha': 0.283, 'fw': 2.0, 'w': 0.5}",0.864830875548865,False,2. Weighted concatenation
+4,19,"{'alpha': 0.6152, 'fw': 1.0, 'w': 0.65}",0.8610277367797786,False,2. Weighted concatenation
+4,20,"{'alpha': 3.3115, 'fw': 0.5, 'w': 0.8}",0.847264222938695,True,2. Weighted concatenation
+4,21,"{'alpha': 27.2212, 'fw': 0.5, 'w': 0.35}",0.8526806408860937,False,2. Weighted concatenation
+4,22,"{'alpha': 78.3192, 'fw': 1.0, 'w': 0.8}",0.852807998103794,False,2. Weighted concatenation
+4,23,"{'alpha': 2.2249, 'fw': 2.0, 'w': 0.35}",0.8505595246544468,False,2. Weighted concatenation
+5,0,"{'alpha': 49.1065, 'fw': 1.0, 'w': 0.5}",0.89800585427572,False,2. Weighted concatenation
+5,1,"{'alpha': 96.705, 'fw': 0.5, 'w': 0.65}",0.9002385668145942,False,2. Weighted concatenation
+5,2,"{'alpha': 0.2126, 'fw': 1.0, 'w': 0.8}",0.9476886135842207,False,2. Weighted concatenation
+5,3,"{'alpha': 44.3175, 'fw': 2.0, 'w': 0.65}",0.8969050012707205,False,2. Weighted concatenation
+5,4,"{'alpha': 0.2789, 'fw': 2.0, 'w': 0.5}",0.914002928812671,False,2. Weighted concatenation
+5,5,"{'alpha': 1.9467, 'fw': 0.5, 'w': 0.8}",0.891682132999376,False,2. Weighted concatenation
+5,6,"{'alpha': 17.3299, 'fw': 1.0, 'w': 0.8}",0.8918077786205988,False,2. Weighted concatenation
+5,7,"{'alpha': 3.4818, 'fw': 1.0, 'w': 0.35}",0.8901872500673155,False,2. Weighted concatenation
+5,8,"{'alpha': 8.4793, 'fw': 2.0, 'w': 0.2}",0.8964551613756048,False,2. Weighted concatenation
+5,9,"{'alpha': 75.4699, 'fw': 0.5, 'w': 0.65}",0.899040953149813,False,2. Weighted concatenation
+5,10,"{'alpha': 43.2477, 'fw': 2.0, 'w': 0.35}",0.8984629382331711,False,2. Weighted concatenation
+5,11,"{'alpha': 237.2656, 'fw': 1.0, 'w': 0.8}",0.899697329024118,False,2. Weighted concatenation
+5,12,"{'alpha': 50.8784, 'fw': 2.0, 'w': 0.2}",0.8989545899007424,False,2. Weighted concatenation
+5,13,"{'alpha': 4.1961, 'fw': 1.0, 'w': 0.2}",0.8928994324423322,False,2. Weighted concatenation
+5,14,"{'alpha': 0.3439, 'fw': 2.0, 'w': 0.65}",0.9198415081195545,False,2. Weighted concatenation
+5,15,"{'alpha': 38.8712, 'fw': 1.0, 'w': 0.8}",0.8953010994104406,False,2. Weighted concatenation
+5,16,"{'alpha': 1.3581, 'fw': 2.0, 'w': 0.35}",0.8891724122573939,False,2. Weighted concatenation
+5,17,"{'alpha': 4.2924, 'fw': 2.0, 'w': 0.2}",0.8944821994585967,False,2. Weighted concatenation
+5,18,"{'alpha': 0.283, 'fw': 2.0, 'w': 0.5}",0.9136325347923446,False,2. Weighted concatenation
+5,19,"{'alpha': 0.6152, 'fw': 1.0, 'w': 0.65}",0.9055362457968014,False,2. Weighted concatenation
+5,20,"{'alpha': 3.3115, 'fw': 0.5, 'w': 0.8}",0.8880485435992611,True,2. Weighted concatenation
+5,21,"{'alpha': 27.2212, 'fw': 0.5, 'w': 0.35}",0.8976280281333974,False,2. Weighted concatenation
+5,22,"{'alpha': 78.3192, 'fw': 1.0, 'w': 0.8}",0.8972487145996383,False,2. Weighted concatenation
+5,23,"{'alpha': 2.2249, 'fw': 2.0, 'w': 0.35}",0.8900079785511594,False,2. Weighted concatenation
+1,0,"{'alpha': 49.1065, 'fw': 1.0, 'pca': 128}",0.8813026716955258,False,3. Element-wise mean
+1,1,"{'alpha': 96.705, 'fw': 0.5, 'pca': 256}",0.9183864128093254,False,3. Element-wise mean
+1,2,"{'alpha': 0.2126, 'fw': 1.0, 'pca': 384}",1.0174948237521446,False,3. Element-wise mean
+1,3,"{'alpha': 44.3175, 'fw': 2.0, 'pca': 384}",0.9814465328131121,False,3. Element-wise mean
+1,4,"{'alpha': 0.2789, 'fw': 2.0, 'pca': 128}",0.9038480731026274,False,3. Element-wise mean
+1,5,"{'alpha': 1.9467, 'fw': 0.5, 'pca': 384}",1.0082029282957414,False,3. Element-wise mean
+1,6,"{'alpha': 17.3299, 'fw': 1.0, 'pca': 384}",0.9970965199800486,False,3. Element-wise mean
+1,7,"{'alpha': 3.4818, 'fw': 1.0, 'pca': 64}",0.8787595032138912,False,3. Element-wise mean
+1,8,"{'alpha': 8.4793, 'fw': 2.0, 'pca': 64}",0.8784913426237945,False,3. Element-wise mean
+1,9,"{'alpha': 75.4699, 'fw': 0.5, 'pca': 256}",0.9228977768580622,False,3. Element-wise mean
+1,10,"{'alpha': 43.2477, 'fw': 2.0, 'pca': 128}",0.8863266635944597,False,3. Element-wise mean
+1,11,"{'alpha': 237.2656, 'fw': 1.0, 'pca': 384}",0.926776947144072,False,3. Element-wise mean
+1,12,"{'alpha': 50.8784, 'fw': 2.0, 'pca': 64}",0.8700661685792016,True,3. Element-wise mean
+1,13,"{'alpha': 4.1961, 'fw': 1.0, 'pca': 64}",0.8783345726508767,False,3. Element-wise mean
+1,14,"{'alpha': 0.3439, 'fw': 2.0, 'pca': 256}",0.9695348817883671,False,3. Element-wise mean
+1,15,"{'alpha': 38.8712, 'fw': 1.0, 'pca': 384}",0.9849714674059649,False,3. Element-wise mean
+1,16,"{'alpha': 1.3581, 'fw': 2.0, 'pca': 128}",0.9041838955781071,False,3. Element-wise mean
+1,17,"{'alpha': 4.2924, 'fw': 2.0, 'pca': 64}",0.8798692148718325,False,3. Element-wise mean
+1,18,"{'alpha': 0.283, 'fw': 2.0, 'pca': 128}",0.9038641859078657,False,3. Element-wise mean
+1,19,"{'alpha': 0.6152, 'fw': 1.0, 'pca': 256}",0.9666541873713829,False,3. Element-wise mean
+1,20,"{'alpha': 3.3115, 'fw': 0.5, 'pca': 384}",1.0072931403954752,False,3. Element-wise mean
+1,21,"{'alpha': 27.2212, 'fw': 0.5, 'pca': 128}",0.8835570770379096,False,3. Element-wise mean
+1,22,"{'alpha': 78.3192, 'fw': 1.0, 'pca': 384}",0.9678313771257672,False,3. Element-wise mean
+1,23,"{'alpha': 2.2249, 'fw': 2.0, 'pca': 128}",0.9033800218198335,False,3. Element-wise mean
+2,0,"{'alpha': 49.1065, 'fw': 1.0, 'pca': 128}",0.9352867457250073,False,3. Element-wise mean
+2,1,"{'alpha': 96.705, 'fw': 0.5, 'pca': 256}",0.9712462072006656,False,3. Element-wise mean
+2,2,"{'alpha': 0.2126, 'fw': 1.0, 'pca': 384}",1.0723582957987756,False,3. Element-wise mean
+2,3,"{'alpha': 44.3175, 'fw': 2.0, 'pca': 384}",1.0340609212504992,False,3. Element-wise mean
+2,4,"{'alpha': 0.2789, 'fw': 2.0, 'pca': 128}",0.9621872250577972,False,3. Element-wise mean
+2,5,"{'alpha': 1.9467, 'fw': 0.5, 'pca': 384}",1.0639904976447272,False,3. Element-wise mean
+2,6,"{'alpha': 17.3299, 'fw': 1.0, 'pca': 384}",1.048042789350089,False,3. Element-wise mean
+2,7,"{'alpha': 3.4818, 'fw': 1.0, 'pca': 64}",0.9555455213615841,False,3. Element-wise mean
+2,8,"{'alpha': 8.4793, 'fw': 2.0, 'pca': 64}",0.9559627809943078,False,3. Element-wise mean
+2,9,"{'alpha': 75.4699, 'fw': 0.5, 'pca': 256}",0.9762968896523602,False,3. Element-wise mean
+2,10,"{'alpha': 43.2477, 'fw': 2.0, 'pca': 128}",0.9422909260875454,False,3. Element-wise mean
+2,11,"{'alpha': 237.2656, 'fw': 1.0, 'pca': 384}",0.9714053959169718,False,3. Element-wise mean
+2,12,"{'alpha': 50.8784, 'fw': 2.0, 'pca': 64}",0.9387879667433084,False,3. Element-wise mean
+2,13,"{'alpha': 4.1961, 'fw': 1.0, 'pca': 64}",0.9544772425550704,False,3. Element-wise mean
+2,14,"{'alpha': 0.3439, 'fw': 2.0, 'pca': 256}",1.0249596344210603,False,3. Element-wise mean
+2,15,"{'alpha': 38.8712, 'fw': 1.0, 'pca': 384}",1.0323332356137398,False,3. Element-wise mean
+2,16,"{'alpha': 1.3581, 'fw': 2.0, 'pca': 128}",0.9636699836241627,False,3. Element-wise mean
+2,17,"{'alpha': 4.2924, 'fw': 2.0, 'pca': 64}",0.9601250697972639,False,3. Element-wise mean
+2,18,"{'alpha': 0.283, 'fw': 2.0, 'pca': 128}",0.9622071819423709,False,3. Element-wise mean
+2,19,"{'alpha': 0.6152, 'fw': 1.0, 'pca': 256}",1.026266887373186,False,3. Element-wise mean
+2,20,"{'alpha': 3.3115, 'fw': 0.5, 'pca': 384}",1.0598095324846197,False,3. Element-wise mean
+2,21,"{'alpha': 27.2212, 'fw': 0.5, 'pca': 128}",0.9347040492176165,True,3. Element-wise mean
+2,22,"{'alpha': 78.3192, 'fw': 1.0, 'pca': 384}",1.012989916897385,False,3. Element-wise mean
+2,23,"{'alpha': 2.2249, 'fw': 2.0, 'pca': 128}",0.9632583218174114,False,3. Element-wise mean
+3,0,"{'alpha': 49.1065, 'fw': 1.0, 'pca': 128}",0.9326031284083788,False,3. Element-wise mean
+3,1,"{'alpha': 96.705, 'fw': 0.5, 'pca': 256}",0.9718177763367052,False,3. Element-wise mean
+3,2,"{'alpha': 0.2126, 'fw': 1.0, 'pca': 384}",1.0756333139794874,False,3. Element-wise mean
+3,3,"{'alpha': 44.3175, 'fw': 2.0, 'pca': 384}",1.0432013427695193,False,3. Element-wise mean
+3,4,"{'alpha': 0.2789, 'fw': 2.0, 'pca': 128}",0.9465251955108389,False,3. Element-wise mean
+3,5,"{'alpha': 1.9467, 'fw': 0.5, 'pca': 384}",1.071494041723154,False,3. Element-wise mean
+3,6,"{'alpha': 17.3299, 'fw': 1.0, 'pca': 384}",1.0580960179012537,False,3. Element-wise mean
+3,7,"{'alpha': 3.4818, 'fw': 1.0, 'pca': 64}",0.9154329017181627,False,3. Element-wise mean
+3,8,"{'alpha': 8.4793, 'fw': 2.0, 'pca': 64}",0.91506058103755,False,3. Element-wise mean
+3,9,"{'alpha': 75.4699, 'fw': 0.5, 'pca': 256}",0.9762767575804333,False,3. Element-wise mean
+3,10,"{'alpha': 43.2477, 'fw': 2.0, 'pca': 128}",0.936546501712079,False,3. Element-wise mean
+3,11,"{'alpha': 237.2656, 'fw': 1.0, 'pca': 384}",0.9826522169708385,False,3. Element-wise mean
+3,12,"{'alpha': 50.8784, 'fw': 2.0, 'pca': 64}",0.9089354740816489,True,3. Element-wise mean
+3,13,"{'alpha': 4.1961, 'fw': 1.0, 'pca': 64}",0.9150285433669705,False,3. Element-wise mean
+3,14,"{'alpha': 0.3439, 'fw': 2.0, 'pca': 256}",1.005738953451034,False,3. Element-wise mean
+3,15,"{'alpha': 38.8712, 'fw': 1.0, 'pca': 384}",1.043862387491879,False,3. Element-wise mean
+3,16,"{'alpha': 1.3581, 'fw': 2.0, 'pca': 128}",0.9467677781079531,False,3. Element-wise mean
+3,17,"{'alpha': 4.2924, 'fw': 2.0, 'pca': 64}",0.9161452753776105,False,3. Element-wise mean
+3,18,"{'alpha': 0.283, 'fw': 2.0, 'pca': 128}",0.9465311790140364,False,3. Element-wise mean
+3,19,"{'alpha': 0.6152, 'fw': 1.0, 'pca': 256}",1.0058332285523683,False,3. Element-wise mean
+3,20,"{'alpha': 3.3115, 'fw': 0.5, 'pca': 384}",1.0692825975976692,False,3. Element-wise mean
+3,21,"{'alpha': 27.2212, 'fw': 0.5, 'pca': 128}",0.9336923359254962,False,3. Element-wise mean
+3,22,"{'alpha': 78.3192, 'fw': 1.0, 'pca': 384}",1.025219260003968,False,3. Element-wise mean
+3,23,"{'alpha': 2.2249, 'fw': 2.0, 'pca': 128}",0.9465427283236251,False,3. Element-wise mean
+4,0,"{'alpha': 49.1065, 'fw': 1.0, 'pca': 128}",0.8859936832918194,False,3. Element-wise mean
+4,1,"{'alpha': 96.705, 'fw': 0.5, 'pca': 256}",0.9148800749306414,False,3. Element-wise mean
+4,2,"{'alpha': 0.2126, 'fw': 1.0, 'pca': 384}",1.01612821883525,False,3. Element-wise mean
+4,3,"{'alpha': 44.3175, 'fw': 2.0, 'pca': 384}",0.9833605979465815,False,3. Element-wise mean
+4,4,"{'alpha': 0.2789, 'fw': 2.0, 'pca': 128}",0.9018741627993703,False,3. Element-wise mean
+4,5,"{'alpha': 1.9467, 'fw': 0.5, 'pca': 384}",1.0094652370133863,False,3. Element-wise mean
+4,6,"{'alpha': 17.3299, 'fw': 1.0, 'pca': 384}",0.9973332176532127,False,3. Element-wise mean
+4,7,"{'alpha': 3.4818, 'fw': 1.0, 'pca': 64}",0.8624985195804763,False,3. Element-wise mean
+4,8,"{'alpha': 8.4793, 'fw': 2.0, 'pca': 64}",0.8624703053843789,False,3. Element-wise mean
+4,9,"{'alpha': 75.4699, 'fw': 0.5, 'pca': 256}",0.9181648651289696,False,3. Element-wise mean
+4,10,"{'alpha': 43.2477, 'fw': 2.0, 'pca': 128}",0.888731924569775,False,3. Element-wise mean
+4,11,"{'alpha': 237.2656, 'fw': 1.0, 'pca': 384}",0.9306695227779073,False,3. Element-wise mean
+4,12,"{'alpha': 50.8784, 'fw': 2.0, 'pca': 64}",0.8573278349573554,True,3. Element-wise mean
+4,13,"{'alpha': 4.1961, 'fw': 1.0, 'pca': 64}",0.8621397439534745,False,3. Element-wise mean
+4,14,"{'alpha': 0.3439, 'fw': 2.0, 'pca': 256}",0.9458526014004958,False,3. Element-wise mean
+4,15,"{'alpha': 38.8712, 'fw': 1.0, 'pca': 384}",0.9849026031075324,False,3. Element-wise mean
+4,16,"{'alpha': 1.3581, 'fw': 2.0, 'pca': 128}",0.9014982423484525,False,3. Element-wise mean
+4,17,"{'alpha': 4.2924, 'fw': 2.0, 'pca': 64}",0.8634759288440664,False,3. Element-wise mean
+4,18,"{'alpha': 0.283, 'fw': 2.0, 'pca': 128}",0.9018644034350306,False,3. Element-wise mean
+4,19,"{'alpha': 0.6152, 'fw': 1.0, 'pca': 256}",0.9469074845020388,False,3. Element-wise mean
+4,20,"{'alpha': 3.3115, 'fw': 0.5, 'pca': 384}",1.0072484385212523,False,3. Element-wise mean
+4,21,"{'alpha': 27.2212, 'fw': 0.5, 'pca': 128}",0.8895742439118156,False,3. Element-wise mean
+4,22,"{'alpha': 78.3192, 'fw': 1.0, 'pca': 384}",0.9684352387390572,False,3. Element-wise mean
+4,23,"{'alpha': 2.2249, 'fw': 2.0, 'pca': 128}",0.9011284145917761,False,3. Element-wise mean
+5,0,"{'alpha': 49.1065, 'fw': 1.0, 'pca': 128}",0.9237580853750513,False,3. Element-wise mean
+5,1,"{'alpha': 96.705, 'fw': 0.5, 'pca': 256}",0.9642244204759048,False,3. Element-wise mean
+5,2,"{'alpha': 0.2126, 'fw': 1.0, 'pca': 384}",1.0650959640642503,False,3. Element-wise mean
+5,3,"{'alpha': 44.3175, 'fw': 2.0, 'pca': 384}",1.0362059365220848,False,3. Element-wise mean
+5,4,"{'alpha': 0.2789, 'fw': 2.0, 'pca': 128}",0.9371907099171406,False,3. Element-wise mean
+5,5,"{'alpha': 1.9467, 'fw': 0.5, 'pca': 384}",1.063212161681418,False,3. Element-wise mean
+5,6,"{'alpha': 17.3299, 'fw': 1.0, 'pca': 384}",1.0532396733755978,False,3. Element-wise mean
+5,7,"{'alpha': 3.4818, 'fw': 1.0, 'pca': 64}",0.9044960204201048,False,3. Element-wise mean
+5,8,"{'alpha': 8.4793, 'fw': 2.0, 'pca': 64}",0.9043295596181423,False,3. Element-wise mean
+5,9,"{'alpha': 75.4699, 'fw': 0.5, 'pca': 256}",0.9675656701269488,False,3. Element-wise mean
+5,10,"{'alpha': 43.2477, 'fw': 2.0, 'pca': 128}",0.9252006221171898,False,3. Element-wise mean
+5,11,"{'alpha': 237.2656, 'fw': 1.0, 'pca': 384}",0.9802902562995861,False,3. Element-wise mean
+5,12,"{'alpha': 50.8784, 'fw': 2.0, 'pca': 64}",0.893793121762214,True,3. Element-wise mean
+5,13,"{'alpha': 4.1961, 'fw': 1.0, 'pca': 64}",0.9035039594203732,False,3. Element-wise mean
+5,14,"{'alpha': 0.3439, 'fw': 2.0, 'pca': 256}",0.9783276557426234,False,3. Element-wise mean
+5,15,"{'alpha': 38.8712, 'fw': 1.0, 'pca': 384}",1.0425467017818664,False,3. Element-wise mean
+5,16,"{'alpha': 1.3581, 'fw': 2.0, 'pca': 128}",0.9396313822395216,False,3. Element-wise mean
+5,17,"{'alpha': 4.2924, 'fw': 2.0, 'pca': 64}",0.9079299282951419,False,3. Element-wise mean
+5,18,"{'alpha': 0.283, 'fw': 2.0, 'pca': 128}",0.9372248410729296,False,3. Element-wise mean
+5,19,"{'alpha': 0.6152, 'fw': 1.0, 'pca': 256}",0.9796142488361982,False,3. Element-wise mean
+5,20,"{'alpha': 3.3115, 'fw': 0.5, 'pca': 384}",1.0633227044918883,False,3. Element-wise mean
+5,21,"{'alpha': 27.2212, 'fw': 0.5, 'pca': 128}",0.928653496126864,False,3. Element-wise mean
+5,22,"{'alpha': 78.3192, 'fw': 1.0, 'pca': 384}",1.0247798142792635,False,3. Element-wise mean
+5,23,"{'alpha': 2.2249, 'fw': 2.0, 'pca': 128}",0.9393954563300967,False,3. Element-wise mean
+1,0,"{'alpha': 49.1065, 'fw': 1.0, 'pca': 128}",0.890525504471846,False,4. Element-wise max
+1,1,"{'alpha': 96.705, 'fw': 0.5, 'pca': 256}",0.9527570470922222,False,4. Element-wise max
+1,2,"{'alpha': 0.2126, 'fw': 1.0, 'pca': 384}",1.0477066950724234,False,4. Element-wise max
+1,3,"{'alpha': 44.3175, 'fw': 2.0, 'pca': 384}",1.0118924782604575,False,4. Element-wise max
+1,4,"{'alpha': 0.2789, 'fw': 2.0, 'pca': 128}",0.9071885533182455,False,4. Element-wise max
+1,5,"{'alpha': 1.9467, 'fw': 0.5, 'pca': 384}",1.0385290949669133,False,4. Element-wise max
+1,6,"{'alpha': 17.3299, 'fw': 1.0, 'pca': 384}",1.0275085221295737,False,4. Element-wise max
+1,7,"{'alpha': 3.4818, 'fw': 1.0, 'pca': 64}",0.8753941762837403,False,4. Element-wise max
+1,8,"{'alpha': 8.4793, 'fw': 2.0, 'pca': 64}",0.8758304891900643,False,4. Element-wise max
+1,9,"{'alpha': 75.4699, 'fw': 0.5, 'pca': 256}",0.9553138111785526,False,4. Element-wise max
+1,10,"{'alpha': 43.2477, 'fw': 2.0, 'pca': 128}",0.8951217865025017,False,4. Element-wise max
+1,11,"{'alpha': 237.2656, 'fw': 1.0, 'pca': 384}",0.972821050864709,False,4. Element-wise max
+1,12,"{'alpha': 50.8784, 'fw': 2.0, 'pca': 64}",0.8692844304782558,True,4. Element-wise max
+1,13,"{'alpha': 4.1961, 'fw': 1.0, 'pca': 64}",0.8749747963268804,False,4. Element-wise max
+1,14,"{'alpha': 0.3439, 'fw': 2.0, 'pca': 256}",0.9830680351125766,False,4. Element-wise max
+1,15,"{'alpha': 38.8712, 'fw': 1.0, 'pca': 384}",1.0176046174745168,False,4. Element-wise max
+1,16,"{'alpha': 1.3581, 'fw': 2.0, 'pca': 128}",0.9094127016445792,False,4. Element-wise max
+1,17,"{'alpha': 4.2924, 'fw': 2.0, 'pca': 64}",0.87698726761262,False,4. Element-wise max
+1,18,"{'alpha': 0.283, 'fw': 2.0, 'pca': 128}",0.9072176716852002,False,4. Element-wise max
+1,19,"{'alpha': 0.6152, 'fw': 1.0, 'pca': 256}",0.9840189627196748,False,4. Element-wise max
+1,20,"{'alpha': 3.3115, 'fw': 0.5, 'pca': 384}",1.0370470389481008,False,4. Element-wise max
+1,21,"{'alpha': 27.2212, 'fw': 0.5, 'pca': 128}",0.8935980182449895,False,4. Element-wise max
+1,22,"{'alpha': 78.3192, 'fw': 1.0, 'pca': 384}",1.0044170597220796,False,4. Element-wise max
+1,23,"{'alpha': 2.2249, 'fw': 2.0, 'pca': 128}",0.9092117838192115,False,4. Element-wise max
+2,0,"{'alpha': 49.1065, 'fw': 1.0, 'pca': 128}",0.9288910174608309,True,4. Element-wise max
+2,1,"{'alpha': 96.705, 'fw': 0.5, 'pca': 256}",0.9806063052173368,False,4. Element-wise max
+2,2,"{'alpha': 0.2126, 'fw': 1.0, 'pca': 384}",1.0674132032300774,False,4. Element-wise max
+2,3,"{'alpha': 44.3175, 'fw': 2.0, 'pca': 384}",1.0242746634551978,False,4. Element-wise max
+2,4,"{'alpha': 0.2789, 'fw': 2.0, 'pca': 128}",0.9530637309675398,False,4. Element-wise max
+2,5,"{'alpha': 1.9467, 'fw': 0.5, 'pca': 384}",1.0505931970619433,False,4. Element-wise max
+2,6,"{'alpha': 17.3299, 'fw': 1.0, 'pca': 384}",1.0353782585128213,False,4. Element-wise max
+2,7,"{'alpha': 3.4818, 'fw': 1.0, 'pca': 64}",0.9554817836719967,False,4. Element-wise max
+2,8,"{'alpha': 8.4793, 'fw': 2.0, 'pca': 64}",0.9580421589606574,False,4. Element-wise max
+2,9,"{'alpha': 75.4699, 'fw': 0.5, 'pca': 256}",0.9823941954765587,False,4. Element-wise max
+2,10,"{'alpha': 43.2477, 'fw': 2.0, 'pca': 128}",0.9341743848762601,False,4. Element-wise max
+2,11,"{'alpha': 237.2656, 'fw': 1.0, 'pca': 384}",0.9756830461245606,False,4. Element-wise max
+2,12,"{'alpha': 50.8784, 'fw': 2.0, 'pca': 64}",0.9366065791984737,False,4. Element-wise max
+2,13,"{'alpha': 4.1961, 'fw': 1.0, 'pca': 64}",0.953718269779499,False,4. Element-wise max
+2,14,"{'alpha': 0.3439, 'fw': 2.0, 'pca': 256}",1.0130379075180669,False,4. Element-wise max
+2,15,"{'alpha': 38.8712, 'fw': 1.0, 'pca': 384}",1.022159773904832,False,4. Element-wise max
+2,16,"{'alpha': 1.3581, 'fw': 2.0, 'pca': 128}",0.9550064060641456,False,4. Element-wise max
+2,17,"{'alpha': 4.2924, 'fw': 2.0, 'pca': 64}",0.9607751308870354,False,4. Element-wise max
+2,18,"{'alpha': 0.283, 'fw': 2.0, 'pca': 128}",0.9531354102267713,False,4. Element-wise max
+2,19,"{'alpha': 0.6152, 'fw': 1.0, 'pca': 256}",1.0135647049265455,False,4. Element-wise max
+2,20,"{'alpha': 3.3115, 'fw': 0.5, 'pca': 384}",1.045369502219055,False,4. Element-wise max
+2,21,"{'alpha': 27.2212, 'fw': 0.5, 'pca': 128}",0.9298492520893882,False,4. Element-wise max
+2,22,"{'alpha': 78.3192, 'fw': 1.0, 'pca': 384}",1.007013402815937,False,4. Element-wise max
+2,23,"{'alpha': 2.2249, 'fw': 2.0, 'pca': 128}",0.9549234822601098,False,4. Element-wise max
+3,0,"{'alpha': 49.1065, 'fw': 1.0, 'pca': 128}",0.931286003783258,False,4. Element-wise max
+3,1,"{'alpha': 96.705, 'fw': 0.5, 'pca': 256}",0.9804246904386039,False,4. Element-wise max
+3,2,"{'alpha': 0.2126, 'fw': 1.0, 'pca': 384}",1.0832180344942108,False,4. Element-wise max
+3,3,"{'alpha': 44.3175, 'fw': 2.0, 'pca': 384}",1.0562842572674138,False,4. Element-wise max
+3,4,"{'alpha': 0.2789, 'fw': 2.0, 'pca': 128}",0.9424853373603129,False,4. Element-wise max
+3,5,"{'alpha': 1.9467, 'fw': 0.5, 'pca': 384}",1.0829586861378833,False,4. Element-wise max
+3,6,"{'alpha': 17.3299, 'fw': 1.0, 'pca': 384}",1.071787941026494,False,4. Element-wise max
+3,7,"{'alpha': 3.4818, 'fw': 1.0, 'pca': 64}",0.9162255591900548,False,4. Element-wise max
+3,8,"{'alpha': 8.4793, 'fw': 2.0, 'pca': 64}",0.9162028240169546,False,4. Element-wise max
+3,9,"{'alpha': 75.4699, 'fw': 0.5, 'pca': 256}",0.9840651524869943,False,4. Element-wise max
+3,10,"{'alpha': 43.2477, 'fw': 2.0, 'pca': 128}",0.934383440369496,False,4. Element-wise max
+3,11,"{'alpha': 237.2656, 'fw': 1.0, 'pca': 384}",0.9968706692482585,False,4. Element-wise max
+3,12,"{'alpha': 50.8784, 'fw': 2.0, 'pca': 64}",0.9116258667111868,True,4. Element-wise max
+3,13,"{'alpha': 4.1961, 'fw': 1.0, 'pca': 64}",0.9159791621172347,False,4. Element-wise max
+3,14,"{'alpha': 0.3439, 'fw': 2.0, 'pca': 256}",1.004392223129845,False,4. Element-wise max
+3,15,"{'alpha': 38.8712, 'fw': 1.0, 'pca': 384}",1.0588544378257052,False,4. Element-wise max
+3,16,"{'alpha': 1.3581, 'fw': 2.0, 'pca': 128}",0.9423318436256901,False,4. Element-wise max
+3,17,"{'alpha': 4.2924, 'fw': 2.0, 'pca': 64}",0.9168392742689515,False,4. Element-wise max
+3,18,"{'alpha': 0.283, 'fw': 2.0, 'pca': 128}",0.9424768626821685,False,4. Element-wise max
+3,19,"{'alpha': 0.6152, 'fw': 1.0, 'pca': 256}",1.005469301710418,False,4. Element-wise max
+3,20,"{'alpha': 3.3115, 'fw': 0.5, 'pca': 384}",1.0817659672843454,False,4. Element-wise max
+3,21,"{'alpha': 27.2212, 'fw': 0.5, 'pca': 128}",0.9325136067138662,False,4. Element-wise max
+3,22,"{'alpha': 78.3192, 'fw': 1.0, 'pca': 384}",1.0406900484308426,False,4. Element-wise max
+3,23,"{'alpha': 2.2249, 'fw': 2.0, 'pca': 128}",0.9422407270486867,False,4. Element-wise max
+4,0,"{'alpha': 49.1065, 'fw': 1.0, 'pca': 128}",0.9047023697918151,False,4. Element-wise max
+4,1,"{'alpha': 96.705, 'fw': 0.5, 'pca': 256}",0.9462964384629063,False,4. Element-wise max
+4,2,"{'alpha': 0.2126, 'fw': 1.0, 'pca': 384}",1.0536146323586912,False,4. Element-wise max
+4,3,"{'alpha': 44.3175, 'fw': 2.0, 'pca': 384}",1.0206900666841268,False,4. Element-wise max
+4,4,"{'alpha': 0.2789, 'fw': 2.0, 'pca': 128}",0.9131160451047947,False,4. Element-wise max
+4,5,"{'alpha': 1.9467, 'fw': 0.5, 'pca': 384}",1.048573080192036,False,4. Element-wise max
+4,6,"{'alpha': 17.3299, 'fw': 1.0, 'pca': 384}",1.03507241355891,False,4. Element-wise max
+4,7,"{'alpha': 3.4818, 'fw': 1.0, 'pca': 64}",0.8714057075403404,False,4. Element-wise max
+4,8,"{'alpha': 8.4793, 'fw': 2.0, 'pca': 64}",0.8711609059576876,False,4. Element-wise max
+4,9,"{'alpha': 75.4699, 'fw': 0.5, 'pca': 256}",0.9489737774867946,False,4. Element-wise max
+4,10,"{'alpha': 43.2477, 'fw': 2.0, 'pca': 128}",0.9061053895609046,False,4. Element-wise max
+4,11,"{'alpha': 237.2656, 'fw': 1.0, 'pca': 384}",0.9593162368693886,False,4. Element-wise max
+4,12,"{'alpha': 50.8784, 'fw': 2.0, 'pca': 64}",0.8669150197396842,True,4. Element-wise max
+4,13,"{'alpha': 4.1961, 'fw': 1.0, 'pca': 64}",0.8712256597175579,False,4. Element-wise max
+4,14,"{'alpha': 0.3439, 'fw': 2.0, 'pca': 256}",0.9675964183166679,False,4. Element-wise max
+4,15,"{'alpha': 38.8712, 'fw': 1.0, 'pca': 384}",1.020650626819773,False,4. Element-wise max
+4,16,"{'alpha': 1.3581, 'fw': 2.0, 'pca': 128}",0.9142961680693152,False,4. Element-wise max
+4,17,"{'alpha': 4.2924, 'fw': 2.0, 'pca': 64}",0.8715845728914071,False,4. Element-wise max
+4,18,"{'alpha': 0.283, 'fw': 2.0, 'pca': 128}",0.9131201093041986,False,4. Element-wise max
+4,19,"{'alpha': 0.6152, 'fw': 1.0, 'pca': 256}",0.9703137508067191,False,4. Element-wise max
+4,20,"{'alpha': 3.3115, 'fw': 0.5, 'pca': 384}",1.0458654087392738,False,4. Element-wise max
+4,21,"{'alpha': 27.2212, 'fw': 0.5, 'pca': 128}",0.9095349403929821,False,4. Element-wise max
+4,22,"{'alpha': 78.3192, 'fw': 1.0, 'pca': 384}",1.0014387253649781,False,4. Element-wise max
+4,23,"{'alpha': 2.2249, 'fw': 2.0, 'pca': 128}",0.9144709148988144,False,4. Element-wise max
+5,0,"{'alpha': 49.1065, 'fw': 1.0, 'pca': 128}",0.9362935649518196,False,4. Element-wise max
+5,1,"{'alpha': 96.705, 'fw': 0.5, 'pca': 256}",0.9897879177727801,False,4. Element-wise max
+5,2,"{'alpha': 0.2126, 'fw': 1.0, 'pca': 384}",1.06934558615221,False,4. Element-wise max
+5,3,"{'alpha': 44.3175, 'fw': 2.0, 'pca': 384}",1.0444443956078466,False,4. Element-wise max
+5,4,"{'alpha': 0.2789, 'fw': 2.0, 'pca': 128}",0.9495503880942688,False,4. Element-wise max
+5,5,"{'alpha': 1.9467, 'fw': 0.5, 'pca': 384}",1.0672620579504344,False,4. Element-wise max
+5,6,"{'alpha': 17.3299, 'fw': 1.0, 'pca': 384}",1.0587959986169548,False,4. Element-wise max
+5,7,"{'alpha': 3.4818, 'fw': 1.0, 'pca': 64}",0.90085671136532,False,4. Element-wise max
+5,8,"{'alpha': 8.4793, 'fw': 2.0, 'pca': 64}",0.9015768243453853,False,4. Element-wise max
+5,9,"{'alpha': 75.4699, 'fw': 0.5, 'pca': 256}",0.9910759142534173,False,4. Element-wise max
+5,10,"{'alpha': 43.2477, 'fw': 2.0, 'pca': 128}",0.9362562027967116,False,4. Element-wise max
+5,11,"{'alpha': 237.2656, 'fw': 1.0, 'pca': 384}",0.9990818302238514,False,4. Element-wise max
+5,12,"{'alpha': 50.8784, 'fw': 2.0, 'pca': 64}",0.8961420473060933,True,4. Element-wise max
+5,13,"{'alpha': 4.1961, 'fw': 1.0, 'pca': 64}",0.9003460699677729,False,4. Element-wise max
+5,14,"{'alpha': 0.3439, 'fw': 2.0, 'pca': 256}",0.9962334448672188,False,4. Element-wise max
+5,15,"{'alpha': 38.8712, 'fw': 1.0, 'pca': 384}",1.049847982077193,False,4. Element-wise max
+5,16,"{'alpha': 1.3581, 'fw': 2.0, 'pca': 128}",0.9515949317132718,False,4. Element-wise max
+5,17,"{'alpha': 4.2924, 'fw': 2.0, 'pca': 64}",0.9033146166825632,False,4. Element-wise max
+5,18,"{'alpha': 0.283, 'fw': 2.0, 'pca': 128}",0.949578510330615,False,4. Element-wise max
+5,19,"{'alpha': 0.6152, 'fw': 1.0, 'pca': 256}",0.9973491399098475,False,4. Element-wise max
+5,20,"{'alpha': 3.3115, 'fw': 0.5, 'pca': 384}",1.066868948255222,False,4. Element-wise max
+5,21,"{'alpha': 27.2212, 'fw': 0.5, 'pca': 128}",0.9421964222974804,False,4. Element-wise max
+5,22,"{'alpha': 78.3192, 'fw': 1.0, 'pca': 384}",1.03566403337097,False,4. Element-wise max
+5,23,"{'alpha': 2.2249, 'fw': 2.0, 'pca': 128}",0.9512621591075535,False,4. Element-wise max
+1,0,"{'alpha': 49.1065, 'fw': 1.0, 'pca': 128}",0.8478406125715385,False,5. Hadamard product
+1,1,"{'alpha': 96.705, 'fw': 0.5, 'pca': 256}",0.8506834048617903,False,5. Hadamard product
+1,2,"{'alpha': 0.2126, 'fw': 1.0, 'pca': 384}",1.1723714705654313,False,5. Hadamard product
+1,3,"{'alpha': 44.3175, 'fw': 2.0, 'pca': 384}",0.8566979009115984,False,5. Hadamard product
+1,4,"{'alpha': 0.2789, 'fw': 2.0, 'pca': 128}",0.9276080139187879,False,5. Hadamard product
+1,5,"{'alpha': 1.9467, 'fw': 0.5, 'pca': 384}",0.9961578841135751,False,5. Hadamard product
+1,6,"{'alpha': 17.3299, 'fw': 1.0, 'pca': 384}",0.8663532479242186,False,5. Hadamard product
+1,7,"{'alpha': 3.4818, 'fw': 1.0, 'pca': 64}",0.8829070236842669,False,5. Hadamard product
+1,8,"{'alpha': 8.4793, 'fw': 2.0, 'pca': 64}",0.8791323874470752,False,5. Hadamard product
+1,9,"{'alpha': 75.4699, 'fw': 0.5, 'pca': 256}",0.8494075992051494,False,5. Hadamard product
+1,10,"{'alpha': 43.2477, 'fw': 2.0, 'pca': 128}",0.8570521368712506,False,5. Hadamard product
+1,11,"{'alpha': 237.2656, 'fw': 1.0, 'pca': 384}",0.8469795648222594,True,5. Hadamard product
+1,12,"{'alpha': 50.8784, 'fw': 2.0, 'pca': 64}",0.8546911821582446,False,5. Hadamard product
+1,13,"{'alpha': 4.1961, 'fw': 1.0, 'pca': 64}",0.8805519715784865,False,5. Hadamard product
+1,14,"{'alpha': 0.3439, 'fw': 2.0, 'pca': 256}",1.0324121997696596,False,5. Hadamard product
+1,15,"{'alpha': 38.8712, 'fw': 1.0, 'pca': 384}",0.8519427249605699,False,5. Hadamard product
+1,16,"{'alpha': 1.3581, 'fw': 2.0, 'pca': 128}",0.9191848568421056,False,5. Hadamard product
+1,17,"{'alpha': 4.2924, 'fw': 2.0, 'pca': 64}",0.8864325506173708,False,5. Hadamard product
+1,18,"{'alpha': 0.283, 'fw': 2.0, 'pca': 128}",0.9275825350276786,False,5. Hadamard product
+1,19,"{'alpha': 0.6152, 'fw': 1.0, 'pca': 256}",1.0161453980528479,False,5. Hadamard product
+1,20,"{'alpha': 3.3115, 'fw': 0.5, 'pca': 384}",0.9492567045432372,False,5. Hadamard product
+1,21,"{'alpha': 27.2212, 'fw': 0.5, 'pca': 128}",0.8490808997164231,False,5. Hadamard product
+1,22,"{'alpha': 78.3192, 'fw': 1.0, 'pca': 384}",0.8471700184058983,False,5. Hadamard product
+1,23,"{'alpha': 2.2249, 'fw': 2.0, 'pca': 128}",0.9131117943984702,False,5. Hadamard product
+2,0,"{'alpha': 49.1065, 'fw': 1.0, 'pca': 128}",0.9177316910105157,False,5. Hadamard product
+2,1,"{'alpha': 96.705, 'fw': 0.5, 'pca': 256}",0.9102101145365902,False,5. Hadamard product
+2,2,"{'alpha': 0.2126, 'fw': 1.0, 'pca': 384}",1.2219341814417468,False,5. Hadamard product
+2,3,"{'alpha': 44.3175, 'fw': 2.0, 'pca': 384}",0.9089818536475128,False,5. Hadamard product
+2,4,"{'alpha': 0.2789, 'fw': 2.0, 'pca': 128}",1.0349315785922482,False,5. Hadamard product
+2,5,"{'alpha': 1.9467, 'fw': 0.5, 'pca': 384}",1.053945108723361,False,5. Hadamard product
+2,6,"{'alpha': 17.3299, 'fw': 1.0, 'pca': 384}",0.9256188707007975,False,5. Hadamard product
+2,7,"{'alpha': 3.4818, 'fw': 1.0, 'pca': 64}",0.9501067945019244,False,5. Hadamard product
+2,8,"{'alpha': 8.4793, 'fw': 2.0, 'pca': 64}",0.9372421537467895,False,5. Hadamard product
+2,9,"{'alpha': 75.4699, 'fw': 0.5, 'pca': 256}",0.9106357324177824,False,5. Hadamard product
+2,10,"{'alpha': 43.2477, 'fw': 2.0, 'pca': 128}",0.9164195521462524,False,5. Hadamard product
+2,11,"{'alpha': 237.2656, 'fw': 1.0, 'pca': 384}",0.9086750543013851,True,5. Hadamard product
+2,12,"{'alpha': 50.8784, 'fw': 2.0, 'pca': 64}",0.9115319779764487,False,5. Hadamard product
+2,13,"{'alpha': 4.1961, 'fw': 1.0, 'pca': 64}",0.9473896531116096,False,5. Hadamard product
+2,14,"{'alpha': 0.3439, 'fw': 2.0, 'pca': 256}",1.083032026565427,False,5. Hadamard product
+2,15,"{'alpha': 38.8712, 'fw': 1.0, 'pca': 384}",0.912946580926162,False,5. Hadamard product
+2,16,"{'alpha': 1.3581, 'fw': 2.0, 'pca': 128}",1.0153842775669317,False,5. Hadamard product
+2,17,"{'alpha': 4.2924, 'fw': 2.0, 'pca': 64}",0.9483751663319685,False,5. Hadamard product
+2,18,"{'alpha': 0.283, 'fw': 2.0, 'pca': 128}",1.0348611590262953,False,5. Hadamard product
+2,19,"{'alpha': 0.6152, 'fw': 1.0, 'pca': 256}",1.0643931256718062,False,5. Hadamard product
+2,20,"{'alpha': 3.3115, 'fw': 0.5, 'pca': 384}",1.0106784701768952,False,5. Hadamard product
+2,21,"{'alpha': 27.2212, 'fw': 0.5, 'pca': 128}",0.9279117818085976,False,5. Hadamard product
+2,22,"{'alpha': 78.3192, 'fw': 1.0, 'pca': 384}",0.9094237531805655,False,5. Hadamard product
+2,23,"{'alpha': 2.2249, 'fw': 2.0, 'pca': 128}",1.0025272054483134,False,5. Hadamard product
+3,0,"{'alpha': 49.1065, 'fw': 1.0, 'pca': 128}",0.9076876912614611,False,5. Hadamard product
+3,1,"{'alpha': 96.705, 'fw': 0.5, 'pca': 256}",0.9043167517209384,False,5. Hadamard product
+3,2,"{'alpha': 0.2126, 'fw': 1.0, 'pca': 384}",1.1796697143353911,False,5. Hadamard product
+3,3,"{'alpha': 44.3175, 'fw': 2.0, 'pca': 384}",0.909190515661977,False,5. Hadamard product
+3,4,"{'alpha': 0.2789, 'fw': 2.0, 'pca': 128}",0.958728145625204,False,5. Hadamard product
+3,5,"{'alpha': 1.9467, 'fw': 0.5, 'pca': 384}",1.026445556840138,False,5. Hadamard product
+3,6,"{'alpha': 17.3299, 'fw': 1.0, 'pca': 384}",0.9172640660713459,False,5. Hadamard product
+3,7,"{'alpha': 3.4818, 'fw': 1.0, 'pca': 64}",0.9331037661153353,False,5. Hadamard product
+3,8,"{'alpha': 8.4793, 'fw': 2.0, 'pca': 64}",0.9237667756055583,False,5. Hadamard product
+3,9,"{'alpha': 75.4699, 'fw': 0.5, 'pca': 256}",0.9041269988131183,True,5. Hadamard product
+3,10,"{'alpha': 43.2477, 'fw': 2.0, 'pca': 128}",0.9083441070452767,False,5. Hadamard product
+3,11,"{'alpha': 237.2656, 'fw': 1.0, 'pca': 384}",0.9047847447842586,False,5. Hadamard product
+3,12,"{'alpha': 50.8784, 'fw': 2.0, 'pca': 64}",0.909624505600604,False,5. Hadamard product
+3,13,"{'alpha': 4.1961, 'fw': 1.0, 'pca': 64}",0.931325872040237,False,5. Hadamard product
+3,14,"{'alpha': 0.3439, 'fw': 2.0, 'pca': 256}",1.0444536467417707,False,5. Hadamard product
+3,15,"{'alpha': 38.8712, 'fw': 1.0, 'pca': 384}",0.9090181099023364,False,5. Hadamard product
+3,16,"{'alpha': 1.3581, 'fw': 2.0, 'pca': 128}",0.9478742542825639,False,5. Hadamard product
+3,17,"{'alpha': 4.2924, 'fw': 2.0, 'pca': 64}",0.9309146681032687,False,5. Hadamard product
+3,18,"{'alpha': 0.283, 'fw': 2.0, 'pca': 128}",0.9586723931461965,False,5. Hadamard product
+3,19,"{'alpha': 0.6152, 'fw': 1.0, 'pca': 256}",1.0312154824346642,False,5. Hadamard product
+3,20,"{'alpha': 3.3115, 'fw': 0.5, 'pca': 384}",0.9876909499551957,False,5. Hadamard product
+3,21,"{'alpha': 27.2212, 'fw': 0.5, 'pca': 128}",0.908705808062019,False,5. Hadamard product
+3,22,"{'alpha': 78.3192, 'fw': 1.0, 'pca': 384}",0.9066360531100144,False,5. Hadamard product
+3,23,"{'alpha': 2.2249, 'fw': 2.0, 'pca': 128}",0.941284105320847,False,5. Hadamard product
+4,0,"{'alpha': 49.1065, 'fw': 1.0, 'pca': 128}",0.8612658306240113,False,5. Hadamard product
+4,1,"{'alpha': 96.705, 'fw': 0.5, 'pca': 256}",0.8594077134367363,False,5. Hadamard product
+4,2,"{'alpha': 0.2126, 'fw': 1.0, 'pca': 384}",1.1566517181198834,False,5. Hadamard product
+4,3,"{'alpha': 44.3175, 'fw': 2.0, 'pca': 384}",0.8629447707423727,False,5. Hadamard product
+4,4,"{'alpha': 0.2789, 'fw': 2.0, 'pca': 128}",0.9500860675351037,False,5. Hadamard product
+4,5,"{'alpha': 1.9467, 'fw': 0.5, 'pca': 384}",0.9989258874063266,False,5. Hadamard product
+4,6,"{'alpha': 17.3299, 'fw': 1.0, 'pca': 384}",0.8768524783326638,False,5. Hadamard product
+4,7,"{'alpha': 3.4818, 'fw': 1.0, 'pca': 64}",0.8817427294150074,False,5. Hadamard product
+4,8,"{'alpha': 8.4793, 'fw': 2.0, 'pca': 64}",0.8751404416605983,False,5. Hadamard product
+4,9,"{'alpha': 75.4699, 'fw': 0.5, 'pca': 256}",0.8589659330912017,False,5. Hadamard product
+4,10,"{'alpha': 43.2477, 'fw': 2.0, 'pca': 128}",0.8640628423188957,False,5. Hadamard product
+4,11,"{'alpha': 237.2656, 'fw': 1.0, 'pca': 384}",0.8556807949441847,True,5. Hadamard product
+4,12,"{'alpha': 50.8784, 'fw': 2.0, 'pca': 64}",0.8602899009373769,False,5. Hadamard product
+4,13,"{'alpha': 4.1961, 'fw': 1.0, 'pca': 64}",0.8802250731501492,False,5. Hadamard product
+4,14,"{'alpha': 0.3439, 'fw': 2.0, 'pca': 256}",1.046114112553581,False,5. Hadamard product
+4,15,"{'alpha': 38.8712, 'fw': 1.0, 'pca': 384}",0.8626257346181561,False,5. Hadamard product
+4,16,"{'alpha': 1.3581, 'fw': 2.0, 'pca': 128}",0.9361372189926258,False,5. Hadamard product
+4,17,"{'alpha': 4.2924, 'fw': 2.0, 'pca': 64}",0.8806036283697636,False,5. Hadamard product
+4,18,"{'alpha': 0.283, 'fw': 2.0, 'pca': 128}",0.9500390658050876,False,5. Hadamard product
+4,19,"{'alpha': 0.6152, 'fw': 1.0, 'pca': 256}",1.0327723423312711,False,5. Hadamard product
+4,20,"{'alpha': 3.3115, 'fw': 0.5, 'pca': 384}",0.9590937212634628,False,5. Hadamard product
+4,21,"{'alpha': 27.2212, 'fw': 0.5, 'pca': 128}",0.8669810815531921,False,5. Hadamard product
+4,22,"{'alpha': 78.3192, 'fw': 1.0, 'pca': 384}",0.8574973470604649,False,5. Hadamard product
+4,23,"{'alpha': 2.2249, 'fw': 2.0, 'pca': 128}",0.9264877453082703,False,5. Hadamard product
+5,0,"{'alpha': 49.1065, 'fw': 1.0, 'pca': 128}",0.9000333173566557,False,5. Hadamard product
+5,1,"{'alpha': 96.705, 'fw': 0.5, 'pca': 256}",0.9024663856809215,False,5. Hadamard product
+5,2,"{'alpha': 0.2126, 'fw': 1.0, 'pca': 384}",1.2095852843477177,False,5. Hadamard product
+5,3,"{'alpha': 44.3175, 'fw': 2.0, 'pca': 384}",0.8995321919327305,False,5. Hadamard product
+5,4,"{'alpha': 0.2789, 'fw': 2.0, 'pca': 128}",0.9759652257788322,False,5. Hadamard product
+5,5,"{'alpha': 1.9467, 'fw': 0.5, 'pca': 384}",1.0417783440149186,False,5. Hadamard product
+5,6,"{'alpha': 17.3299, 'fw': 1.0, 'pca': 384}",0.9102066333395646,False,5. Hadamard product
+5,7,"{'alpha': 3.4818, 'fw': 1.0, 'pca': 64}",0.9204019544282023,False,5. Hadamard product
+5,8,"{'alpha': 8.4793, 'fw': 2.0, 'pca': 64}",0.9131988647242677,False,5. Hadamard product
+5,9,"{'alpha': 75.4699, 'fw': 0.5, 'pca': 256}",0.9019764473848038,False,5. Hadamard product
+5,10,"{'alpha': 43.2477, 'fw': 2.0, 'pca': 128}",0.9000761081338211,False,5. Hadamard product
+5,11,"{'alpha': 237.2656, 'fw': 1.0, 'pca': 384}",0.900306358471709,False,5. Hadamard product
+5,12,"{'alpha': 50.8784, 'fw': 2.0, 'pca': 64}",0.9001104507304143,False,5. Hadamard product
+5,13,"{'alpha': 4.1961, 'fw': 1.0, 'pca': 64}",0.9189421555558023,False,5. Hadamard product
+5,14,"{'alpha': 0.3439, 'fw': 2.0, 'pca': 256}",1.0799333941503444,False,5. Hadamard product
+5,15,"{'alpha': 38.8712, 'fw': 1.0, 'pca': 384}",0.901079122974241,False,5. Hadamard product
+5,16,"{'alpha': 1.3581, 'fw': 2.0, 'pca': 128}",0.9589535664981892,False,5. Hadamard product
+5,17,"{'alpha': 4.2924, 'fw': 2.0, 'pca': 64}",0.9191436904329302,False,5. Hadamard product
+5,18,"{'alpha': 0.283, 'fw': 2.0, 'pca': 128}",0.9758620352300699,False,5. Hadamard product
+5,19,"{'alpha': 0.6152, 'fw': 1.0, 'pca': 256}",1.0616211640642927,False,5. Hadamard product
+5,20,"{'alpha': 3.3115, 'fw': 0.5, 'pca': 384}",0.9968162682282986,False,5. Hadamard product
+5,21,"{'alpha': 27.2212, 'fw': 0.5, 'pca': 128}",0.9032752652239109,False,5. Hadamard product
+5,22,"{'alpha': 78.3192, 'fw': 1.0, 'pca': 384}",0.8994068415364558,True,5. Hadamard product
+5,23,"{'alpha': 2.2249, 'fw': 2.0, 'pca': 128}",0.9501609055898774,False,5. Hadamard product
+1,0,"{'alpha': 49.1065, 'fw': 1.0, 'pca': 128, 'bobot_h': 0.5}",0.8450405276888779,False,6. Concatenation + Hadamard
+1,1,"{'alpha': 26.597, 'fw': 2.0, 'pca': 64, 'bobot_h': 0.25}",0.8537722761799829,False,6. Concatenation + Hadamard
+1,2,"{'alpha': 246.8069, 'fw': 2.0, 'pca': 256, 'bobot_h': 1.0}",0.8454461276203451,False,6. Concatenation + Hadamard
+1,3,"{'alpha': 0.2789, 'fw': 2.0, 'pca': 256, 'bobot_h': 0.5}",0.9862756505956111,False,6. Concatenation + Hadamard
+1,4,"{'alpha': 1.9467, 'fw': 0.5, 'pca': 256, 'bobot_h': 1.0}",0.9434407898559837,False,6. Concatenation + Hadamard
+1,5,"{'alpha': 72.5842, 'fw': 1.0, 'pca': 128, 'bobot_h': 0.5}",0.8444134582875615,False,6. Concatenation + Hadamard
+1,6,"{'alpha': 0.6168, 'fw': 0.5, 'pca': 128, 'bobot_h': 1.0}",0.9125904061797405,False,6. Concatenation + Hadamard
+1,7,"{'alpha': 75.4699, 'fw': 0.5, 'pca': 64, 'bobot_h': 0.5}",0.8459783403134905,False,6. Concatenation + Hadamard
+1,8,"{'alpha': 43.2477, 'fw': 2.0, 'pca': 128, 'bobot_h': 0.25}",0.8515482439273728,False,6. Concatenation + Hadamard
+1,9,"{'alpha': 127.4942, 'fw': 2.0, 'pca': 256, 'bobot_h': 1.0}",0.8475735337060984,False,6. Concatenation + Hadamard
+1,10,"{'alpha': 0.4751, 'fw': 1.0, 'pca': 128, 'bobot_h': 0.5}",0.9042811394271809,False,6. Concatenation + Hadamard
+1,11,"{'alpha': 0.3439, 'fw': 0.5, 'pca': 256, 'bobot_h': 1.0}",1.027975520542661,False,6. Concatenation + Hadamard
+1,12,"{'alpha': 38.8712, 'fw': 1.0, 'pca': 256, 'bobot_h': 0.5}",0.8460282656941865,False,6. Concatenation + Hadamard
+1,13,"{'alpha': 1.9415, 'fw': 0.5, 'pca': 64, 'bobot_h': 0.5}",0.8609855320569967,False,6. Concatenation + Hadamard
+1,14,"{'alpha': 0.4558, 'fw': 1.0, 'pca': 64, 'bobot_h': 1.0}",0.8826639431378461,False,6. Concatenation + Hadamard
+1,15,"{'alpha': 0.6152, 'fw': 1.0, 'pca': 128, 'bobot_h': 1.0}",0.9148006355067186,False,6. Concatenation + Hadamard
+1,16,"{'alpha': 3.3115, 'fw': 0.5, 'pca': 256, 'bobot_h': 0.5}",0.8650338128145972,False,6. Concatenation + Hadamard
+1,17,"{'alpha': 1.2194, 'fw': 2.0, 'pca': 256, 'bobot_h': 1.0}",0.9796362028185484,False,6. Concatenation + Hadamard
+1,18,"{'alpha': 62.8439, 'fw': 2.0, 'pca': 128, 'bobot_h': 1.0}",0.8518527698452424,False,6. Concatenation + Hadamard
+1,19,"{'alpha': 23.6113, 'fw': 0.5, 'pca': 128, 'bobot_h': 0.25}",0.8431917735281215,True,6. Concatenation + Hadamard
+1,20,"{'alpha': 0.4956, 'fw': 2.0, 'pca': 64, 'bobot_h': 1.0}",0.8812967732040845,False,6. Concatenation + Hadamard
+1,21,"{'alpha': 20.5006, 'fw': 2.0, 'pca': 128, 'bobot_h': 1.0}",0.8667340422098654,False,6. Concatenation + Hadamard
+1,22,"{'alpha': 51.8429, 'fw': 1.0, 'pca': 128, 'bobot_h': 0.5}",0.8449247463146764,False,6. Concatenation + Hadamard
+1,23,"{'alpha': 0.3063, 'fw': 1.0, 'pca': 64, 'bobot_h': 0.25}",0.8796789359370809,False,6. Concatenation + Hadamard
+2,0,"{'alpha': 49.1065, 'fw': 1.0, 'pca': 128, 'bobot_h': 0.5}",0.9068546899481024,False,6. Concatenation + Hadamard
+2,1,"{'alpha': 26.597, 'fw': 2.0, 'pca': 64, 'bobot_h': 0.25}",0.9005064527150553,True,6. Concatenation + Hadamard
+2,2,"{'alpha': 246.8069, 'fw': 2.0, 'pca': 256, 'bobot_h': 1.0}",0.9065795066508783,False,6. Concatenation + Hadamard
+2,3,"{'alpha': 0.2789, 'fw': 2.0, 'pca': 256, 'bobot_h': 0.5}",1.020352083793637,False,6. Concatenation + Hadamard
+2,4,"{'alpha': 1.9467, 'fw': 0.5, 'pca': 256, 'bobot_h': 1.0}",0.9988474721779756,False,6. Concatenation + Hadamard
+2,5,"{'alpha': 72.5842, 'fw': 1.0, 'pca': 128, 'bobot_h': 0.5}",0.9073671865704435,False,6. Concatenation + Hadamard
+2,6,"{'alpha': 0.6168, 'fw': 0.5, 'pca': 128, 'bobot_h': 1.0}",1.0167408434622964,False,6. Concatenation + Hadamard
+2,7,"{'alpha': 75.4699, 'fw': 0.5, 'pca': 64, 'bobot_h': 0.5}",0.9077889916828455,False,6. Concatenation + Hadamard
+2,8,"{'alpha': 43.2477, 'fw': 2.0, 'pca': 128, 'bobot_h': 0.25}",0.9012616886672856,False,6. Concatenation + Hadamard
+2,9,"{'alpha': 127.4942, 'fw': 2.0, 'pca': 256, 'bobot_h': 1.0}",0.9054057882181586,False,6. Concatenation + Hadamard
+2,10,"{'alpha': 0.4751, 'fw': 1.0, 'pca': 128, 'bobot_h': 0.5}",0.9979207688560194,False,6. Concatenation + Hadamard
+2,11,"{'alpha': 0.3439, 'fw': 0.5, 'pca': 256, 'bobot_h': 1.0}",1.066634030960493,False,6. Concatenation + Hadamard
+2,12,"{'alpha': 38.8712, 'fw': 1.0, 'pca': 256, 'bobot_h': 0.5}",0.9043590109847424,False,6. Concatenation + Hadamard
+2,13,"{'alpha': 1.9415, 'fw': 0.5, 'pca': 64, 'bobot_h': 0.5}",0.927389697132815,False,6. Concatenation + Hadamard
+2,14,"{'alpha': 0.4558, 'fw': 1.0, 'pca': 64, 'bobot_h': 1.0}",0.9746029183019459,False,6. Concatenation + Hadamard
+2,15,"{'alpha': 0.6152, 'fw': 1.0, 'pca': 128, 'bobot_h': 1.0}",1.020793281917977,False,6. Concatenation + Hadamard
+2,16,"{'alpha': 3.3115, 'fw': 0.5, 'pca': 256, 'bobot_h': 0.5}",0.9196097341339323,False,6. Concatenation + Hadamard
+2,17,"{'alpha': 1.2194, 'fw': 2.0, 'pca': 256, 'bobot_h': 1.0}",1.0175966016911304,False,6. Concatenation + Hadamard
+2,18,"{'alpha': 62.8439, 'fw': 2.0, 'pca': 128, 'bobot_h': 1.0}",0.9113616745159351,False,6. Concatenation + Hadamard
+2,19,"{'alpha': 23.6113, 'fw': 0.5, 'pca': 128, 'bobot_h': 0.25}",0.9052095060163629,False,6. Concatenation + Hadamard
+2,20,"{'alpha': 0.4956, 'fw': 2.0, 'pca': 64, 'bobot_h': 1.0}",0.9719872221111969,False,6. Concatenation + Hadamard
+2,21,"{'alpha': 20.5006, 'fw': 2.0, 'pca': 128, 'bobot_h': 1.0}",0.9274148692821271,False,6. Concatenation + Hadamard
+2,22,"{'alpha': 51.8429, 'fw': 1.0, 'pca': 128, 'bobot_h': 0.5}",0.9069073575292749,False,6. Concatenation + Hadamard
+2,23,"{'alpha': 0.3063, 'fw': 1.0, 'pca': 64, 'bobot_h': 0.25}",0.9573272326350737,False,6. Concatenation + Hadamard
+3,0,"{'alpha': 49.1065, 'fw': 1.0, 'pca': 128, 'bobot_h': 0.5}",0.9060556895715296,False,6. Concatenation + Hadamard
+3,1,"{'alpha': 26.597, 'fw': 2.0, 'pca': 64, 'bobot_h': 0.25}",0.9072336212131513,False,6. Concatenation + Hadamard
+3,2,"{'alpha': 246.8069, 'fw': 2.0, 'pca': 256, 'bobot_h': 1.0}",0.906684921003762,False,6. Concatenation + Hadamard
+3,3,"{'alpha': 0.2789, 'fw': 2.0, 'pca': 256, 'bobot_h': 0.5}",0.9965693442900978,False,6. Concatenation + Hadamard
+3,4,"{'alpha': 1.9467, 'fw': 0.5, 'pca': 256, 'bobot_h': 1.0}",0.9708964489511716,False,6. Concatenation + Hadamard
+3,5,"{'alpha': 72.5842, 'fw': 1.0, 'pca': 128, 'bobot_h': 0.5}",0.9059458489399386,False,6. Concatenation + Hadamard
+3,6,"{'alpha': 0.6168, 'fw': 0.5, 'pca': 128, 'bobot_h': 1.0}",0.955105604116184,False,6. Concatenation + Hadamard
+3,7,"{'alpha': 75.4699, 'fw': 0.5, 'pca': 64, 'bobot_h': 0.5}",0.9028933262601965,True,6. Concatenation + Hadamard
+3,8,"{'alpha': 43.2477, 'fw': 2.0, 'pca': 128, 'bobot_h': 0.25}",0.9079229405734511,False,6. Concatenation + Hadamard
+3,9,"{'alpha': 127.4942, 'fw': 2.0, 'pca': 256, 'bobot_h': 1.0}",0.9068725043068363,False,6. Concatenation + Hadamard
+3,10,"{'alpha': 0.4751, 'fw': 1.0, 'pca': 128, 'bobot_h': 0.5}",0.9452045897312312,False,6. Concatenation + Hadamard
+3,11,"{'alpha': 0.3439, 'fw': 0.5, 'pca': 256, 'bobot_h': 1.0}",1.037973839046588,False,6. Concatenation + Hadamard
+3,12,"{'alpha': 38.8712, 'fw': 1.0, 'pca': 256, 'bobot_h': 0.5}",0.905807299304047,False,6. Concatenation + Hadamard
+3,13,"{'alpha': 1.9415, 'fw': 0.5, 'pca': 64, 'bobot_h': 0.5}",0.9201460852576342,False,6. Concatenation + Hadamard
+3,14,"{'alpha': 0.4558, 'fw': 1.0, 'pca': 64, 'bobot_h': 1.0}",0.9497711453472019,False,6. Concatenation + Hadamard
+3,15,"{'alpha': 0.6152, 'fw': 1.0, 'pca': 128, 'bobot_h': 1.0}",0.9548870385932694,False,6. Concatenation + Hadamard
+3,16,"{'alpha': 3.3115, 'fw': 0.5, 'pca': 256, 'bobot_h': 0.5}",0.9106228971777084,False,6. Concatenation + Hadamard
+3,17,"{'alpha': 1.2194, 'fw': 2.0, 'pca': 256, 'bobot_h': 1.0}",0.9893780999491467,False,6. Concatenation + Hadamard
+3,18,"{'alpha': 62.8439, 'fw': 2.0, 'pca': 128, 'bobot_h': 1.0}",0.9073152327420286,False,6. Concatenation + Hadamard
+3,19,"{'alpha': 23.6113, 'fw': 0.5, 'pca': 128, 'bobot_h': 0.25}",0.9039313485359429,False,6. Concatenation + Hadamard
+3,20,"{'alpha': 0.4956, 'fw': 2.0, 'pca': 64, 'bobot_h': 1.0}",0.9482846539442522,False,6. Concatenation + Hadamard
+3,21,"{'alpha': 20.5006, 'fw': 2.0, 'pca': 128, 'bobot_h': 1.0}",0.9090328390015293,False,6. Concatenation + Hadamard
+3,22,"{'alpha': 51.8429, 'fw': 1.0, 'pca': 128, 'bobot_h': 0.5}",0.9060557374174762,False,6. Concatenation + Hadamard
+3,23,"{'alpha': 0.3063, 'fw': 1.0, 'pca': 64, 'bobot_h': 0.25}",0.9431377357638719,False,6. Concatenation + Hadamard
+4,0,"{'alpha': 49.1065, 'fw': 1.0, 'pca': 128, 'bobot_h': 0.5}",0.8548136963857204,False,6. Concatenation + Hadamard
+4,1,"{'alpha': 26.597, 'fw': 2.0, 'pca': 64, 'bobot_h': 0.25}",0.8562858738071233,False,6. Concatenation + Hadamard
+4,2,"{'alpha': 246.8069, 'fw': 2.0, 'pca': 256, 'bobot_h': 1.0}",0.8550218053638426,False,6. Concatenation + Hadamard
+4,3,"{'alpha': 0.2789, 'fw': 2.0, 'pca': 256, 'bobot_h': 0.5}",0.9796898706307802,False,6. Concatenation + Hadamard
+4,4,"{'alpha': 1.9467, 'fw': 0.5, 'pca': 256, 'bobot_h': 1.0}",0.9593778426944698,False,6. Concatenation + Hadamard
+4,5,"{'alpha': 72.5842, 'fw': 1.0, 'pca': 128, 'bobot_h': 0.5}",0.8543625039835393,False,6. Concatenation + Hadamard
+4,6,"{'alpha': 0.6168, 'fw': 0.5, 'pca': 128, 'bobot_h': 1.0}",0.943889906698659,False,6. Concatenation + Hadamard
+4,7,"{'alpha': 75.4699, 'fw': 0.5, 'pca': 64, 'bobot_h': 0.5}",0.8546015056795729,False,6. Concatenation + Hadamard
+4,8,"{'alpha': 43.2477, 'fw': 2.0, 'pca': 128, 'bobot_h': 0.25}",0.8560701353958258,False,6. Concatenation + Hadamard
+4,9,"{'alpha': 127.4942, 'fw': 2.0, 'pca': 256, 'bobot_h': 1.0}",0.8562921923206083,False,6. Concatenation + Hadamard
+4,10,"{'alpha': 0.4751, 'fw': 1.0, 'pca': 128, 'bobot_h': 0.5}",0.9237959192239622,False,6. Concatenation + Hadamard
+4,11,"{'alpha': 0.3439, 'fw': 0.5, 'pca': 256, 'bobot_h': 1.0}",1.0344617900881983,False,6. Concatenation + Hadamard
+4,12,"{'alpha': 38.8712, 'fw': 1.0, 'pca': 256, 'bobot_h': 0.5}",0.8547746916313836,False,6. Concatenation + Hadamard
+4,13,"{'alpha': 1.9415, 'fw': 0.5, 'pca': 64, 'bobot_h': 0.5}",0.8648378946666758,False,6. Concatenation + Hadamard
+4,14,"{'alpha': 0.4558, 'fw': 1.0, 'pca': 64, 'bobot_h': 1.0}",0.8896420786983372,False,6. Concatenation + Hadamard
+4,15,"{'alpha': 0.6152, 'fw': 1.0, 'pca': 128, 'bobot_h': 1.0}",0.9444157592583621,False,6. Concatenation + Hadamard
+4,16,"{'alpha': 3.3115, 'fw': 0.5, 'pca': 256, 'bobot_h': 0.5}",0.8719231759597305,False,6. Concatenation + Hadamard
+4,17,"{'alpha': 1.2194, 'fw': 2.0, 'pca': 256, 'bobot_h': 1.0}",0.9799391153010859,False,6. Concatenation + Hadamard
+4,18,"{'alpha': 62.8439, 'fw': 2.0, 'pca': 128, 'bobot_h': 1.0}",0.8600726946368247,False,6. Concatenation + Hadamard
+4,19,"{'alpha': 23.6113, 'fw': 0.5, 'pca': 128, 'bobot_h': 0.25}",0.8524107579196459,True,6. Concatenation + Hadamard
+4,20,"{'alpha': 0.4956, 'fw': 2.0, 'pca': 64, 'bobot_h': 1.0}",0.8872246111130827,False,6. Concatenation + Hadamard
+4,21,"{'alpha': 20.5006, 'fw': 2.0, 'pca': 128, 'bobot_h': 1.0}",0.8714369076653495,False,6. Concatenation + Hadamard
+4,22,"{'alpha': 51.8429, 'fw': 1.0, 'pca': 128, 'bobot_h': 0.5}",0.8547391621706201,False,6. Concatenation + Hadamard
+4,23,"{'alpha': 0.3063, 'fw': 1.0, 'pca': 64, 'bobot_h': 0.25}",0.8827304692208952,False,6. Concatenation + Hadamard
+5,0,"{'alpha': 49.1065, 'fw': 1.0, 'pca': 128, 'bobot_h': 0.5}",0.8974165023873041,False,6. Concatenation + Hadamard
+5,1,"{'alpha': 26.597, 'fw': 2.0, 'pca': 64, 'bobot_h': 0.25}",0.8962135344715019,False,6. Concatenation + Hadamard
+5,2,"{'alpha': 246.8069, 'fw': 2.0, 'pca': 256, 'bobot_h': 1.0}",0.8991131133560675,False,6. Concatenation + Hadamard
+5,3,"{'alpha': 0.2789, 'fw': 2.0, 'pca': 256, 'bobot_h': 0.5}",1.0327261826168266,False,6. Concatenation + Hadamard
+5,4,"{'alpha': 1.9467, 'fw': 0.5, 'pca': 256, 'bobot_h': 1.0}",0.99048085405501,False,6. Concatenation + Hadamard
+5,5,"{'alpha': 72.5842, 'fw': 1.0, 'pca': 128, 'bobot_h': 0.5}",0.8980761939153318,False,6. Concatenation + Hadamard
+5,6,"{'alpha': 0.6168, 'fw': 0.5, 'pca': 128, 'bobot_h': 1.0}",0.958501965513991,False,6. Concatenation + Hadamard
+5,7,"{'alpha': 75.4699, 'fw': 0.5, 'pca': 64, 'bobot_h': 0.5}",0.8994514987349589,False,6. Concatenation + Hadamard
+5,8,"{'alpha': 43.2477, 'fw': 2.0, 'pca': 128, 'bobot_h': 0.25}",0.8974416326855873,False,6. Concatenation + Hadamard
+5,9,"{'alpha': 127.4942, 'fw': 2.0, 'pca': 256, 'bobot_h': 1.0}",0.8984034820778402,False,6. Concatenation + Hadamard
+5,10,"{'alpha': 0.4751, 'fw': 1.0, 'pca': 128, 'bobot_h': 0.5}",0.9470151786085,False,6. Concatenation + Hadamard
+5,11,"{'alpha': 0.3439, 'fw': 0.5, 'pca': 256, 'bobot_h': 1.0}",1.0731015643976847,False,6. Concatenation + Hadamard
+5,12,"{'alpha': 38.8712, 'fw': 1.0, 'pca': 256, 'bobot_h': 0.5}",0.8969405913922576,False,6. Concatenation + Hadamard
+5,13,"{'alpha': 1.9415, 'fw': 0.5, 'pca': 64, 'bobot_h': 0.5}",0.899642970897309,False,6. Concatenation + Hadamard
+5,14,"{'alpha': 0.4558, 'fw': 1.0, 'pca': 64, 'bobot_h': 1.0}",0.9250734050811646,False,6. Concatenation + Hadamard
+5,15,"{'alpha': 0.6152, 'fw': 1.0, 'pca': 128, 'bobot_h': 1.0}",0.9605163609954847,False,6. Concatenation + Hadamard
+5,16,"{'alpha': 3.3115, 'fw': 0.5, 'pca': 256, 'bobot_h': 0.5}",0.9030812554870017,False,6. Concatenation + Hadamard
+5,17,"{'alpha': 1.2194, 'fw': 2.0, 'pca': 256, 'bobot_h': 1.0}",1.0193746893098081,False,6. Concatenation + Hadamard
+5,18,"{'alpha': 62.8439, 'fw': 2.0, 'pca': 128, 'bobot_h': 1.0}",0.8977053909157005,False,6. Concatenation + Hadamard
+5,19,"{'alpha': 23.6113, 'fw': 0.5, 'pca': 128, 'bobot_h': 0.25}",0.8958453500512638,True,6. Concatenation + Hadamard
+5,20,"{'alpha': 0.4956, 'fw': 2.0, 'pca': 64, 'bobot_h': 1.0}",0.9234703968633785,False,6. Concatenation + Hadamard
+5,21,"{'alpha': 20.5006, 'fw': 2.0, 'pca': 128, 'bobot_h': 1.0}",0.9021784136881859,False,6. Concatenation + Hadamard
+5,22,"{'alpha': 51.8429, 'fw': 1.0, 'pca': 128, 'bobot_h': 0.5}",0.8975370661977228,False,6. Concatenation + Hadamard
+5,23,"{'alpha': 0.3063, 'fw': 1.0, 'pca': 64, 'bobot_h': 0.25}",0.9221644155018277,False,6. Concatenation + Hadamard
+1,0,"{'alpha': 49.1065, 'fw': 1.0, 'pca': 16}",0.8429946303034221,False,7. Tensor Fusion (TFN)
+1,1,"{'alpha': 96.705, 'fw': 0.5, 'pca': 24}",0.8449839357210074,False,7. Tensor Fusion (TFN)
+1,2,"{'alpha': 0.2126, 'fw': 1.0, 'pca': 32}",0.9916205934988634,False,7. Tensor Fusion (TFN)
+1,3,"{'alpha': 44.3175, 'fw': 2.0, 'pca': 32}",0.8460899181442084,False,7. Tensor Fusion (TFN)
+1,4,"{'alpha': 0.2789, 'fw': 2.0, 'pca': 16}",0.9336719513324468,False,7. Tensor Fusion (TFN)
+1,5,"{'alpha': 1.9467, 'fw': 0.5, 'pca': 32}",0.8695020356538712,False,7. Tensor Fusion (TFN)
+1,6,"{'alpha': 17.3299, 'fw': 1.0, 'pca': 32}",0.8417732412119756,False,7. Tensor Fusion (TFN)
+1,7,"{'alpha': 3.4818, 'fw': 1.0, 'pca': 8}",0.8593668344663281,False,7. Tensor Fusion (TFN)
+1,8,"{'alpha': 8.4793, 'fw': 2.0, 'pca': 8}",0.8591279134693319,False,7. Tensor Fusion (TFN)
+1,9,"{'alpha': 75.4699, 'fw': 0.5, 'pca': 24}",0.8432431313987409,False,7. Tensor Fusion (TFN)
+1,10,"{'alpha': 43.2477, 'fw': 2.0, 'pca': 16}",0.8473387110775651,False,7. Tensor Fusion (TFN)
+1,11,"{'alpha': 237.2656, 'fw': 1.0, 'pca': 32}",0.8447880983211787,False,7. Tensor Fusion (TFN)
+1,12,"{'alpha': 50.8784, 'fw': 2.0, 'pca': 8}",0.8470129173580068,False,7. Tensor Fusion (TFN)
+1,13,"{'alpha': 4.1961, 'fw': 1.0, 'pca': 8}",0.8572143036967588,False,7. Tensor Fusion (TFN)
+1,14,"{'alpha': 0.3439, 'fw': 2.0, 'pca': 24}",0.9811507180773207,False,7. Tensor Fusion (TFN)
+1,15,"{'alpha': 38.8712, 'fw': 1.0, 'pca': 32}",0.8411708294971912,True,7. Tensor Fusion (TFN)
+1,16,"{'alpha': 1.3581, 'fw': 2.0, 'pca': 16}",0.8881684905784523,False,7. Tensor Fusion (TFN)
+1,17,"{'alpha': 4.2924, 'fw': 2.0, 'pca': 8}",0.8646361522228525,False,7. Tensor Fusion (TFN)
+1,18,"{'alpha': 0.283, 'fw': 2.0, 'pca': 16}",0.9332449171744717,False,7. Tensor Fusion (TFN)
+1,19,"{'alpha': 0.6152, 'fw': 1.0, 'pca': 24}",0.9437577200797945,False,7. Tensor Fusion (TFN)
+1,20,"{'alpha': 3.3115, 'fw': 0.5, 'pca': 32}",0.8547495572160905,False,7. Tensor Fusion (TFN)
+1,21,"{'alpha': 27.2212, 'fw': 0.5, 'pca': 16}",0.8426461155117725,False,7. Tensor Fusion (TFN)
+1,22,"{'alpha': 78.3192, 'fw': 1.0, 'pca': 32}",0.8416914476136167,False,7. Tensor Fusion (TFN)
+1,23,"{'alpha': 2.2249, 'fw': 2.0, 'pca': 16}",0.8760800982466256,False,7. Tensor Fusion (TFN)
+2,0,"{'alpha': 49.1065, 'fw': 1.0, 'pca': 16}",0.9030997019831731,False,7. Tensor Fusion (TFN)
+2,1,"{'alpha': 96.705, 'fw': 0.5, 'pca': 24}",0.9058221350173744,False,7. Tensor Fusion (TFN)
+2,2,"{'alpha': 0.2126, 'fw': 1.0, 'pca': 32}",1.0323682060160448,False,7. Tensor Fusion (TFN)
+2,3,"{'alpha': 44.3175, 'fw': 2.0, 'pca': 32}",0.8982679856261312,False,7. Tensor Fusion (TFN)
+2,4,"{'alpha': 0.2789, 'fw': 2.0, 'pca': 16}",1.0151877949624275,False,7. Tensor Fusion (TFN)
+2,5,"{'alpha': 1.9467, 'fw': 0.5, 'pca': 32}",0.9151381871169264,False,7. Tensor Fusion (TFN)
+2,6,"{'alpha': 17.3299, 'fw': 1.0, 'pca': 32}",0.897222018666743,False,7. Tensor Fusion (TFN)
+2,7,"{'alpha': 3.4818, 'fw': 1.0, 'pca': 8}",0.9083176607305733,False,7. Tensor Fusion (TFN)
+2,8,"{'alpha': 8.4793, 'fw': 2.0, 'pca': 8}",0.9019380349220626,False,7. Tensor Fusion (TFN)
+2,9,"{'alpha': 75.4699, 'fw': 0.5, 'pca': 24}",0.9052419139136673,False,7. Tensor Fusion (TFN)
+2,10,"{'alpha': 43.2477, 'fw': 2.0, 'pca': 16}",0.8999637968986797,False,7. Tensor Fusion (TFN)
+2,11,"{'alpha': 237.2656, 'fw': 1.0, 'pca': 32}",0.9064910420078014,False,7. Tensor Fusion (TFN)
+2,12,"{'alpha': 50.8784, 'fw': 2.0, 'pca': 8}",0.8964525020531726,True,7. Tensor Fusion (TFN)
+2,13,"{'alpha': 4.1961, 'fw': 1.0, 'pca': 8}",0.9051080092081438,False,7. Tensor Fusion (TFN)
+2,14,"{'alpha': 0.3439, 'fw': 2.0, 'pca': 24}",1.0354678509175084,False,7. Tensor Fusion (TFN)
+2,15,"{'alpha': 38.8712, 'fw': 1.0, 'pca': 32}",0.9004029156189912,False,7. Tensor Fusion (TFN)
+2,16,"{'alpha': 1.3581, 'fw': 2.0, 'pca': 16}",0.9619353415398174,False,7. Tensor Fusion (TFN)
+2,17,"{'alpha': 4.2924, 'fw': 2.0, 'pca': 8}",0.9115025187219575,False,7. Tensor Fusion (TFN)
+2,18,"{'alpha': 0.283, 'fw': 2.0, 'pca': 16}",1.0146775919901054,False,7. Tensor Fusion (TFN)
+2,19,"{'alpha': 0.6152, 'fw': 1.0, 'pca': 24}",1.0052604021252658,False,7. Tensor Fusion (TFN)
+2,20,"{'alpha': 3.3115, 'fw': 0.5, 'pca': 32}",0.9049778840453727,False,7. Tensor Fusion (TFN)
+2,21,"{'alpha': 27.2212, 'fw': 0.5, 'pca': 16}",0.9034480065458882,False,7. Tensor Fusion (TFN)
+2,22,"{'alpha': 78.3192, 'fw': 1.0, 'pca': 32}",0.9033855577580561,False,7. Tensor Fusion (TFN)
+2,23,"{'alpha': 2.2249, 'fw': 2.0, 'pca': 16}",0.94797562607222,False,7. Tensor Fusion (TFN)
+3,0,"{'alpha': 49.1065, 'fw': 1.0, 'pca': 16}",0.9018396164418914,False,7. Tensor Fusion (TFN)
+3,1,"{'alpha': 96.705, 'fw': 0.5, 'pca': 24}",0.9010780694889283,False,7. Tensor Fusion (TFN)
+3,2,"{'alpha': 0.2126, 'fw': 1.0, 'pca': 32}",0.9993459322403246,False,7. Tensor Fusion (TFN)
+3,3,"{'alpha': 44.3175, 'fw': 2.0, 'pca': 32}",0.9050007686017493,False,7. Tensor Fusion (TFN)
+3,4,"{'alpha': 0.2789, 'fw': 2.0, 'pca': 16}",0.9833408588541583,False,7. Tensor Fusion (TFN)
+3,5,"{'alpha': 1.9467, 'fw': 0.5, 'pca': 32}",0.908062458192017,False,7. Tensor Fusion (TFN)
+3,6,"{'alpha': 17.3299, 'fw': 1.0, 'pca': 32}",0.9011543790915062,False,7. Tensor Fusion (TFN)
+3,7,"{'alpha': 3.4818, 'fw': 1.0, 'pca': 8}",0.9090064424015625,False,7. Tensor Fusion (TFN)
+3,8,"{'alpha': 8.4793, 'fw': 2.0, 'pca': 8}",0.9053093921056462,False,7. Tensor Fusion (TFN)
+3,9,"{'alpha': 75.4699, 'fw': 0.5, 'pca': 24}",0.9002771088176704,False,7. Tensor Fusion (TFN)
+3,10,"{'alpha': 43.2477, 'fw': 2.0, 'pca': 16}",0.9039210566223168,False,7. Tensor Fusion (TFN)
+3,11,"{'alpha': 237.2656, 'fw': 1.0, 'pca': 32}",0.9036973780787811,False,7. Tensor Fusion (TFN)
+3,12,"{'alpha': 50.8784, 'fw': 2.0, 'pca': 8}",0.9056439035216333,False,7. Tensor Fusion (TFN)
+3,13,"{'alpha': 4.1961, 'fw': 1.0, 'pca': 8}",0.9078829300232285,False,7. Tensor Fusion (TFN)
+3,14,"{'alpha': 0.3439, 'fw': 2.0, 'pca': 24}",0.9988551006681712,False,7. Tensor Fusion (TFN)
+3,15,"{'alpha': 38.8712, 'fw': 1.0, 'pca': 32}",0.9029621975669377,False,7. Tensor Fusion (TFN)
+3,16,"{'alpha': 1.3581, 'fw': 2.0, 'pca': 16}",0.9270513658425865,False,7. Tensor Fusion (TFN)
+3,17,"{'alpha': 4.2924, 'fw': 2.0, 'pca': 8}",0.9076517632116726,False,7. Tensor Fusion (TFN)
+3,18,"{'alpha': 0.283, 'fw': 2.0, 'pca': 16}",0.9827406056370814,False,7. Tensor Fusion (TFN)
+3,19,"{'alpha': 0.6152, 'fw': 1.0, 'pca': 24}",0.9705867447176376,False,7. Tensor Fusion (TFN)
+3,20,"{'alpha': 3.3115, 'fw': 0.5, 'pca': 32}",0.9014016317502138,False,7. Tensor Fusion (TFN)
+3,21,"{'alpha': 27.2212, 'fw': 0.5, 'pca': 16}",0.8969496772948645,True,7. Tensor Fusion (TFN)
+3,22,"{'alpha': 78.3192, 'fw': 1.0, 'pca': 32}",0.9038235805212411,False,7. Tensor Fusion (TFN)
+3,23,"{'alpha': 2.2249, 'fw': 2.0, 'pca': 16}",0.9155756086414729,False,7. Tensor Fusion (TFN)
+4,0,"{'alpha': 49.1065, 'fw': 1.0, 'pca': 16}",0.8515672766579812,False,7. Tensor Fusion (TFN)
+4,1,"{'alpha': 96.705, 'fw': 0.5, 'pca': 24}",0.8538478148713023,False,7. Tensor Fusion (TFN)
+4,2,"{'alpha': 0.2126, 'fw': 1.0, 'pca': 32}",0.9853688464017756,False,7. Tensor Fusion (TFN)
+4,3,"{'alpha': 44.3175, 'fw': 2.0, 'pca': 32}",0.8536812424734981,False,7. Tensor Fusion (TFN)
+4,4,"{'alpha': 0.2789, 'fw': 2.0, 'pca': 16}",0.9486922420914833,False,7. Tensor Fusion (TFN)
+4,5,"{'alpha': 1.9467, 'fw': 0.5, 'pca': 32}",0.8697757433986281,False,7. Tensor Fusion (TFN)
+4,6,"{'alpha': 17.3299, 'fw': 1.0, 'pca': 32}",0.8513828105290643,False,7. Tensor Fusion (TFN)
+4,7,"{'alpha': 3.4818, 'fw': 1.0, 'pca': 8}",0.8526190471509955,False,7. Tensor Fusion (TFN)
+4,8,"{'alpha': 8.4793, 'fw': 2.0, 'pca': 8}",0.8521058656966699,False,7. Tensor Fusion (TFN)
+4,9,"{'alpha': 75.4699, 'fw': 0.5, 'pca': 24}",0.8521514924066489,False,7. Tensor Fusion (TFN)
+4,10,"{'alpha': 43.2477, 'fw': 2.0, 'pca': 16}",0.8532021668162044,False,7. Tensor Fusion (TFN)
+4,11,"{'alpha': 237.2656, 'fw': 1.0, 'pca': 32}",0.8541062791562688,False,7. Tensor Fusion (TFN)
+4,12,"{'alpha': 50.8784, 'fw': 2.0, 'pca': 8}",0.8527477540929477,False,7. Tensor Fusion (TFN)
+4,13,"{'alpha': 4.1961, 'fw': 1.0, 'pca': 8}",0.8520834415470765,False,7. Tensor Fusion (TFN)
+4,14,"{'alpha': 0.3439, 'fw': 2.0, 'pca': 24}",0.9483526124975165,False,7. Tensor Fusion (TFN)
+4,15,"{'alpha': 38.8712, 'fw': 1.0, 'pca': 32}",0.8520473245774604,False,7. Tensor Fusion (TFN)
+4,16,"{'alpha': 1.3581, 'fw': 2.0, 'pca': 16}",0.8814748498371383,False,7. Tensor Fusion (TFN)
+4,17,"{'alpha': 4.2924, 'fw': 2.0, 'pca': 8}",0.8526608154698615,False,7. Tensor Fusion (TFN)
+4,18,"{'alpha': 0.283, 'fw': 2.0, 'pca': 16}",0.9481581599453751,False,7. Tensor Fusion (TFN)
+4,19,"{'alpha': 0.6152, 'fw': 1.0, 'pca': 24}",0.9203580338247982,False,7. Tensor Fusion (TFN)
+4,20,"{'alpha': 3.3115, 'fw': 0.5, 'pca': 32}",0.8588973389435921,False,7. Tensor Fusion (TFN)
+4,21,"{'alpha': 27.2212, 'fw': 0.5, 'pca': 16}",0.8496280125027758,True,7. Tensor Fusion (TFN)
+4,22,"{'alpha': 78.3192, 'fw': 1.0, 'pca': 32}",0.8526335229944656,False,7. Tensor Fusion (TFN)
+4,23,"{'alpha': 2.2249, 'fw': 2.0, 'pca': 16}",0.8689897868437234,False,7. Tensor Fusion (TFN)
+5,0,"{'alpha': 49.1065, 'fw': 1.0, 'pca': 16}",0.8942971287168345,False,7. Tensor Fusion (TFN)
+5,1,"{'alpha': 96.705, 'fw': 0.5, 'pca': 24}",0.897664787486574,False,7. Tensor Fusion (TFN)
+5,2,"{'alpha': 0.2126, 'fw': 1.0, 'pca': 32}",1.038254479209469,False,7. Tensor Fusion (TFN)
+5,3,"{'alpha': 44.3175, 'fw': 2.0, 'pca': 32}",0.8936124645197242,False,7. Tensor Fusion (TFN)
+5,4,"{'alpha': 0.2789, 'fw': 2.0, 'pca': 16}",0.9880425361300588,False,7. Tensor Fusion (TFN)
+5,5,"{'alpha': 1.9467, 'fw': 0.5, 'pca': 32}",0.9022069568901684,False,7. Tensor Fusion (TFN)
+5,6,"{'alpha': 17.3299, 'fw': 1.0, 'pca': 32}",0.8893742984440896,True,7. Tensor Fusion (TFN)
+5,7,"{'alpha': 3.4818, 'fw': 1.0, 'pca': 8}",0.8996444872698308,False,7. Tensor Fusion (TFN)
+5,8,"{'alpha': 8.4793, 'fw': 2.0, 'pca': 8}",0.8965545882887417,False,7. Tensor Fusion (TFN)
+5,9,"{'alpha': 75.4699, 'fw': 0.5, 'pca': 24}",0.8961083424920494,False,7. Tensor Fusion (TFN)
+5,10,"{'alpha': 43.2477, 'fw': 2.0, 'pca': 16}",0.8938022523441097,False,7. Tensor Fusion (TFN)
+5,11,"{'alpha': 237.2656, 'fw': 1.0, 'pca': 32}",0.8989394229882808,False,7. Tensor Fusion (TFN)
+5,12,"{'alpha': 50.8784, 'fw': 2.0, 'pca': 8}",0.8952428197010284,False,7. Tensor Fusion (TFN)
+5,13,"{'alpha': 4.1961, 'fw': 1.0, 'pca': 8}",0.8978801027899584,False,7. Tensor Fusion (TFN)
+5,14,"{'alpha': 0.3439, 'fw': 2.0, 'pca': 24}",0.9904005751615647,False,7. Tensor Fusion (TFN)
+5,15,"{'alpha': 38.8712, 'fw': 1.0, 'pca': 32}",0.8932724359074641,False,7. Tensor Fusion (TFN)
+5,16,"{'alpha': 1.3581, 'fw': 2.0, 'pca': 16}",0.92183749993725,False,7. Tensor Fusion (TFN)
+5,17,"{'alpha': 4.2924, 'fw': 2.0, 'pca': 8}",0.9014078167116053,False,7. Tensor Fusion (TFN)
+5,18,"{'alpha': 0.283, 'fw': 2.0, 'pca': 16}",0.9873503504886656,False,7. Tensor Fusion (TFN)
+5,19,"{'alpha': 0.6152, 'fw': 1.0, 'pca': 24}",0.9584885624437389,False,7. Tensor Fusion (TFN)
+5,20,"{'alpha': 3.3115, 'fw': 0.5, 'pca': 32}",0.8920453684424972,False,7. Tensor Fusion (TFN)
+5,21,"{'alpha': 27.2212, 'fw': 0.5, 'pca': 16}",0.8923106374587642,False,7. Tensor Fusion (TFN)
+5,22,"{'alpha': 78.3192, 'fw': 1.0, 'pca': 32}",0.8957044891423471,False,7. Tensor Fusion (TFN)
+5,23,"{'alpha': 2.2249, 'fw': 2.0, 'pca': 16}",0.9085845600354892,False,7. Tensor Fusion (TFN)
+1,0,"{'alpha_bge': 49.1065, 'alpha_indo': 3.3576, 'fw': 1.0}",0.8490687000231997,False,8. Late fusion (rata-rata)
+1,1,"{'alpha_bge': 26.597, 'alpha_indo': 0.2126, 'fw': 2.0}",0.8521613035417029,False,8. Late fusion (rata-rata)
+1,2,"{'alpha_bge': 246.8069, 'alpha_indo': 44.3175, 'fw': 2.0}",0.84777970043109,False,8. Late fusion (rata-rata)
+1,3,"{'alpha_bge': 0.2789, 'alpha_indo': 3.6817, 'fw': 2.0}",0.8557060689113665,False,8. Late fusion (rata-rata)
+1,4,"{'alpha_bge': 1.9467, 'alpha_indo': 166.9069, 'fw': 2.0}",0.8471385626815784,False,8. Late fusion (rata-rata)
+1,5,"{'alpha_bge': 72.5842, 'alpha_indo': 3.4818, 'fw': 1.0}",0.8481165672203537,False,8. Late fusion (rata-rata)
+1,6,"{'alpha_bge': 0.6168, 'alpha_indo': 8.4793, 'fw': 2.0}",0.8539322537598515,False,8. Late fusion (rata-rata)
+1,7,"{'alpha_bge': 75.4699, 'alpha_indo': 15.7171, 'fw': 0.5}",0.8447477274583,False,8. Late fusion (rata-rata)
+1,8,"{'alpha_bge': 43.2477, 'alpha_indo': 1.709, 'fw': 0.5}",0.8447759282795108,False,8. Late fusion (rata-rata)
+1,9,"{'alpha_bge': 127.4942, 'alpha_indo': 50.8784, 'fw': 2.0}",0.8490215120275744,False,8. Late fusion (rata-rata)
+1,10,"{'alpha_bge': 0.4751, 'alpha_indo': 4.1961, 'fw': 1.0}",0.8521715259967059,False,8. Late fusion (rata-rata)
+1,11,"{'alpha_bge': 0.3439, 'alpha_indo': 23.7161, 'fw': 0.5}",0.843620263870593,True,8. Late fusion (rata-rata)
+1,12,"{'alpha_bge': 38.8712, 'alpha_indo': 231.2856, 'fw': 1.0}",0.8446996868889933,False,8. Late fusion (rata-rata)
+1,13,"{'alpha_bge': 1.9415, 'alpha_indo': 4.2924, 'fw': 0.5}",0.8463842012504019,False,8. Late fusion (rata-rata)
+1,14,"{'alpha_bge': 0.4558, 'alpha_indo': 0.283, 'fw': 2.0}",0.8521162494553084,False,8. Late fusion (rata-rata)
+1,15,"{'alpha_bge': 0.6152, 'alpha_indo': 21.3317, 'fw': 1.0}",0.8474954027600633,False,8. Late fusion (rata-rata)
+1,16,"{'alpha_bge': 3.3115, 'alpha_indo': 78.582, 'fw': 1.0}",0.8454711462402396,False,8. Late fusion (rata-rata)
+1,17,"{'alpha_bge': 1.2194, 'alpha_indo': 78.3192, 'fw': 2.0}",0.8486228192427906,False,8. Late fusion (rata-rata)
+1,18,"{'alpha_bge': 62.8439, 'alpha_indo': 2.2249, 'fw': 2.0}",0.8542106960175442,False,8. Late fusion (rata-rata)
+1,19,"{'alpha_bge': 23.6113, 'alpha_indo': 0.3062, 'fw': 0.5}",0.8450277854790136,False,8. Late fusion (rata-rata)
+1,20,"{'alpha_bge': 0.4956, 'alpha_indo': 0.1061, 'fw': 2.0}",0.8527249127571987,False,8. Late fusion (rata-rata)
+1,21,"{'alpha_bge': 20.5006, 'alpha_indo': 28.3104, 'fw': 2.0}",0.8549729522323336,False,8. Late fusion (rata-rata)
+1,22,"{'alpha_bge': 51.8429, 'alpha_indo': 3.9419, 'fw': 1.0}",0.848836207967067,False,8. Late fusion (rata-rata)
+1,23,"{'alpha_bge': 0.3063, 'alpha_indo': 0.2502, 'fw': 1.0}",0.8538806891578951,False,8. Late fusion (rata-rata)
+2,0,"{'alpha_bge': 49.1065, 'alpha_indo': 3.3576, 'fw': 1.0}",0.899815465036166,False,8. Late fusion (rata-rata)
+2,1,"{'alpha_bge': 26.597, 'alpha_indo': 0.2126, 'fw': 2.0}",0.8965935771496553,False,8. Late fusion (rata-rata)
+2,2,"{'alpha_bge': 246.8069, 'alpha_indo': 44.3175, 'fw': 2.0}",0.9030265947631811,False,8. Late fusion (rata-rata)
+2,3,"{'alpha_bge': 0.2789, 'alpha_indo': 3.6817, 'fw': 2.0}",0.8954806634374541,False,8. Late fusion (rata-rata)
+2,4,"{'alpha_bge': 1.9467, 'alpha_indo': 166.9069, 'fw': 2.0}",0.8962744567152853,False,8. Late fusion (rata-rata)
+2,5,"{'alpha_bge': 72.5842, 'alpha_indo': 3.4818, 'fw': 1.0}",0.9001880666104433,False,8. Late fusion (rata-rata)
+2,6,"{'alpha_bge': 0.6168, 'alpha_indo': 8.4793, 'fw': 2.0}",0.8951038549297009,False,8. Late fusion (rata-rata)
+2,7,"{'alpha_bge': 75.4699, 'alpha_indo': 15.7171, 'fw': 0.5}",0.9053764701628803,False,8. Late fusion (rata-rata)
+2,8,"{'alpha_bge': 43.2477, 'alpha_indo': 1.709, 'fw': 0.5}",0.8996056356504505,False,8. Late fusion (rata-rata)
+2,9,"{'alpha_bge': 127.4942, 'alpha_indo': 50.8784, 'fw': 2.0}",0.902569409473958,False,8. Late fusion (rata-rata)
+2,10,"{'alpha_bge': 0.4751, 'alpha_indo': 4.1961, 'fw': 1.0}",0.8947198670414694,False,8. Late fusion (rata-rata)
+2,11,"{'alpha_bge': 0.3439, 'alpha_indo': 23.7161, 'fw': 0.5}",0.894699782471059,False,8. Late fusion (rata-rata)
+2,12,"{'alpha_bge': 38.8712, 'alpha_indo': 231.2856, 'fw': 1.0}",0.905149501787292,False,8. Late fusion (rata-rata)
+2,13,"{'alpha_bge': 1.9415, 'alpha_indo': 4.2924, 'fw': 0.5}",0.894974646359168,False,8. Late fusion (rata-rata)
+2,14,"{'alpha_bge': 0.4558, 'alpha_indo': 0.283, 'fw': 2.0}",0.8945056047303938,True,8. Late fusion (rata-rata)
+2,15,"{'alpha_bge': 0.6152, 'alpha_indo': 21.3317, 'fw': 1.0}",0.8945781427356136,False,8. Late fusion (rata-rata)
+2,16,"{'alpha_bge': 3.3115, 'alpha_indo': 78.582, 'fw': 1.0}",0.8979614233843578,False,8. Late fusion (rata-rata)
+2,17,"{'alpha_bge': 1.2194, 'alpha_indo': 78.3192, 'fw': 2.0}",0.8952116501233526,False,8. Late fusion (rata-rata)
+2,18,"{'alpha_bge': 62.8439, 'alpha_indo': 2.2249, 'fw': 2.0}",0.8986175939411778,False,8. Late fusion (rata-rata)
+2,19,"{'alpha_bge': 23.6113, 'alpha_indo': 0.3062, 'fw': 0.5}",0.8967642878194889,False,8. Late fusion (rata-rata)
+2,20,"{'alpha_bge': 0.4956, 'alpha_indo': 0.1061, 'fw': 2.0}",0.898569908863396,False,8. Late fusion (rata-rata)
+2,21,"{'alpha_bge': 20.5006, 'alpha_indo': 28.3104, 'fw': 2.0}",0.9002369520673473,False,8. Late fusion (rata-rata)
+2,22,"{'alpha_bge': 51.8429, 'alpha_indo': 3.9419, 'fw': 1.0}",0.9001498087892013,False,8. Late fusion (rata-rata)
+2,23,"{'alpha_bge': 0.3063, 'alpha_indo': 0.2502, 'fw': 1.0}",0.8976380400194881,False,8. Late fusion (rata-rata)
+3,0,"{'alpha_bge': 49.1065, 'alpha_indo': 3.3576, 'fw': 1.0}",0.9068243862414239,False,8. Late fusion (rata-rata)
+3,1,"{'alpha_bge': 26.597, 'alpha_indo': 0.2126, 'fw': 2.0}",0.9043759021814384,False,8. Late fusion (rata-rata)
+3,2,"{'alpha_bge': 246.8069, 'alpha_indo': 44.3175, 'fw': 2.0}",0.9081686872762392,False,8. Late fusion (rata-rata)
+3,3,"{'alpha_bge': 0.2789, 'alpha_indo': 3.6817, 'fw': 2.0}",0.9068188392339007,False,8. Late fusion (rata-rata)
+3,4,"{'alpha_bge': 1.9467, 'alpha_indo': 166.9069, 'fw': 2.0}",0.9035737960385957,False,8. Late fusion (rata-rata)
+3,5,"{'alpha_bge': 72.5842, 'alpha_indo': 3.4818, 'fw': 1.0}",0.90646612736653,False,8. Late fusion (rata-rata)
+3,6,"{'alpha_bge': 0.6168, 'alpha_indo': 8.4793, 'fw': 2.0}",0.9041340279734407,False,8. Late fusion (rata-rata)
+3,7,"{'alpha_bge': 75.4699, 'alpha_indo': 15.7171, 'fw': 0.5}",0.904697112596429,False,8. Late fusion (rata-rata)
+3,8,"{'alpha_bge': 43.2477, 'alpha_indo': 1.709, 'fw': 0.5}",0.9037221090745459,False,8. Late fusion (rata-rata)
+3,9,"{'alpha_bge': 127.4942, 'alpha_indo': 50.8784, 'fw': 2.0}",0.9087284266837221,False,8. Late fusion (rata-rata)
+3,10,"{'alpha_bge': 0.4751, 'alpha_indo': 4.1961, 'fw': 1.0}",0.9047884375699722,False,8. Late fusion (rata-rata)
+3,11,"{'alpha_bge': 0.3439, 'alpha_indo': 23.7161, 'fw': 0.5}",0.9043013355353987,False,8. Late fusion (rata-rata)
+3,12,"{'alpha_bge': 38.8712, 'alpha_indo': 231.2856, 'fw': 1.0}",0.9054575018117883,False,8. Late fusion (rata-rata)
+3,13,"{'alpha_bge': 1.9415, 'alpha_indo': 4.2924, 'fw': 0.5}",0.9034379547967786,False,8. Late fusion (rata-rata)
+3,14,"{'alpha_bge': 0.4558, 'alpha_indo': 0.283, 'fw': 2.0}",0.9043733123378707,False,8. Late fusion (rata-rata)
+3,15,"{'alpha_bge': 0.6152, 'alpha_indo': 21.3317, 'fw': 1.0}",0.9039874525247504,False,8. Late fusion (rata-rata)
+3,16,"{'alpha_bge': 3.3115, 'alpha_indo': 78.582, 'fw': 1.0}",0.9040497804943417,False,8. Late fusion (rata-rata)
+3,17,"{'alpha_bge': 1.2194, 'alpha_indo': 78.3192, 'fw': 2.0}",0.9034940496273484,False,8. Late fusion (rata-rata)
+3,18,"{'alpha_bge': 62.8439, 'alpha_indo': 2.2249, 'fw': 2.0}",0.9070960780819813,False,8. Late fusion (rata-rata)
+3,19,"{'alpha_bge': 23.6113, 'alpha_indo': 0.3062, 'fw': 0.5}",0.9023299764216057,True,8. Late fusion (rata-rata)
+3,20,"{'alpha_bge': 0.4956, 'alpha_indo': 0.1061, 'fw': 2.0}",0.9061576542328598,False,8. Late fusion (rata-rata)
+3,21,"{'alpha_bge': 20.5006, 'alpha_indo': 28.3104, 'fw': 2.0}",0.9085390584433081,False,8. Late fusion (rata-rata)
+3,22,"{'alpha_bge': 51.8429, 'alpha_indo': 3.9419, 'fw': 1.0}",0.9069400257449812,False,8. Late fusion (rata-rata)
+3,23,"{'alpha_bge': 0.3063, 'alpha_indo': 0.2502, 'fw': 1.0}",0.9061463759608326,False,8. Late fusion (rata-rata)
+4,0,"{'alpha_bge': 49.1065, 'alpha_indo': 3.3576, 'fw': 1.0}",0.8547576665492366,False,8. Late fusion (rata-rata)
+4,1,"{'alpha_bge': 26.597, 'alpha_indo': 0.2126, 'fw': 2.0}",0.8505322603642791,False,8. Late fusion (rata-rata)
+4,2,"{'alpha_bge': 246.8069, 'alpha_indo': 44.3175, 'fw': 2.0}",0.8552378706451242,False,8. Late fusion (rata-rata)
+4,3,"{'alpha_bge': 0.2789, 'alpha_indo': 3.6817, 'fw': 2.0}",0.8501283989805792,False,8. Late fusion (rata-rata)
+4,4,"{'alpha_bge': 1.9467, 'alpha_indo': 166.9069, 'fw': 2.0}",0.8494428105680856,False,8. Late fusion (rata-rata)
+4,5,"{'alpha_bge': 72.5842, 'alpha_indo': 3.4818, 'fw': 1.0}",0.8544510894931863,False,8. Late fusion (rata-rata)
+4,6,"{'alpha_bge': 0.6168, 'alpha_indo': 8.4793, 'fw': 2.0}",0.8494673165834876,False,8. Late fusion (rata-rata)
+4,7,"{'alpha_bge': 75.4699, 'alpha_indo': 15.7171, 'fw': 0.5}",0.8533068231732661,False,8. Late fusion (rata-rata)
+4,8,"{'alpha_bge': 43.2477, 'alpha_indo': 1.709, 'fw': 0.5}",0.8520965064206409,False,8. Late fusion (rata-rata)
+4,9,"{'alpha_bge': 127.4942, 'alpha_indo': 50.8784, 'fw': 2.0}",0.8557071637224307,False,8. Late fusion (rata-rata)
+4,10,"{'alpha_bge': 0.4751, 'alpha_indo': 4.1961, 'fw': 1.0}",0.8495728689282156,False,8. Late fusion (rata-rata)
+4,11,"{'alpha_bge': 0.3439, 'alpha_indo': 23.7161, 'fw': 0.5}",0.847023020326031,False,8. Late fusion (rata-rata)
+4,12,"{'alpha_bge': 38.8712, 'alpha_indo': 231.2856, 'fw': 1.0}",0.8532888107757242,False,8. Late fusion (rata-rata)
+4,13,"{'alpha_bge': 1.9415, 'alpha_indo': 4.2924, 'fw': 0.5}",0.8494540169368727,False,8. Late fusion (rata-rata)
+4,14,"{'alpha_bge': 0.4558, 'alpha_indo': 0.283, 'fw': 2.0}",0.8465916942507595,False,8. Late fusion (rata-rata)
+4,15,"{'alpha_bge': 0.6152, 'alpha_indo': 21.3317, 'fw': 1.0}",0.8481505495935666,False,8. Late fusion (rata-rata)
+4,16,"{'alpha_bge': 3.3115, 'alpha_indo': 78.582, 'fw': 1.0}",0.8504726421312858,False,8. Late fusion (rata-rata)
+4,17,"{'alpha_bge': 1.2194, 'alpha_indo': 78.3192, 'fw': 2.0}",0.848872889106755,False,8. Late fusion (rata-rata)
+4,18,"{'alpha_bge': 62.8439, 'alpha_indo': 2.2249, 'fw': 2.0}",0.8557522018524102,False,8. Late fusion (rata-rata)
+4,19,"{'alpha_bge': 23.6113, 'alpha_indo': 0.3062, 'fw': 0.5}",0.8497505606079412,False,8. Late fusion (rata-rata)
+4,20,"{'alpha_bge': 0.4956, 'alpha_indo': 0.1061, 'fw': 2.0}",0.8462103674999997,True,8. Late fusion (rata-rata)
+4,21,"{'alpha_bge': 20.5006, 'alpha_indo': 28.3104, 'fw': 2.0}",0.8568434404491412,False,8. Late fusion (rata-rata)
+4,22,"{'alpha_bge': 51.8429, 'alpha_indo': 3.9419, 'fw': 1.0}",0.8547845530948316,False,8. Late fusion (rata-rata)
+4,23,"{'alpha_bge': 0.3063, 'alpha_indo': 0.2502, 'fw': 1.0}",0.8482448900089644,False,8. Late fusion (rata-rata)
+5,0,"{'alpha_bge': 49.1065, 'alpha_indo': 3.3576, 'fw': 1.0}",0.8967087270410562,False,8. Late fusion (rata-rata)
+5,1,"{'alpha_bge': 26.597, 'alpha_indo': 0.2126, 'fw': 2.0}",0.8927457119699864,False,8. Late fusion (rata-rata)
+5,2,"{'alpha_bge': 246.8069, 'alpha_indo': 44.3175, 'fw': 2.0}",0.8993108577277329,False,8. Late fusion (rata-rata)
+5,3,"{'alpha_bge': 0.2789, 'alpha_indo': 3.6817, 'fw': 2.0}",0.8928175781838621,False,8. Late fusion (rata-rata)
+5,4,"{'alpha_bge': 1.9467, 'alpha_indo': 166.9069, 'fw': 2.0}",0.8909464420314792,False,8. Late fusion (rata-rata)
+5,5,"{'alpha_bge': 72.5842, 'alpha_indo': 3.4818, 'fw': 1.0}",0.896776846800695,False,8. Late fusion (rata-rata)
+5,6,"{'alpha_bge': 0.6168, 'alpha_indo': 8.4793, 'fw': 2.0}",0.8908064900939161,False,8. Late fusion (rata-rata)
+5,7,"{'alpha_bge': 75.4699, 'alpha_indo': 15.7171, 'fw': 0.5}",0.8986381730168671,False,8. Late fusion (rata-rata)
+5,8,"{'alpha_bge': 43.2477, 'alpha_indo': 1.709, 'fw': 0.5}",0.8947993704145576,False,8. Late fusion (rata-rata)
+5,9,"{'alpha_bge': 127.4942, 'alpha_indo': 50.8784, 'fw': 2.0}",0.8994286844190905,False,8. Late fusion (rata-rata)
+5,10,"{'alpha_bge': 0.4751, 'alpha_indo': 4.1961, 'fw': 1.0}",0.8904721435570915,False,8. Late fusion (rata-rata)
+5,11,"{'alpha_bge': 0.3439, 'alpha_indo': 23.7161, 'fw': 0.5}",0.890115870405083,False,8. Late fusion (rata-rata)
+5,12,"{'alpha_bge': 38.8712, 'alpha_indo': 231.2856, 'fw': 1.0}",0.8984036386370738,False,8. Late fusion (rata-rata)
+5,13,"{'alpha_bge': 1.9415, 'alpha_indo': 4.2924, 'fw': 0.5}",0.8900635776600541,False,8. Late fusion (rata-rata)
+5,14,"{'alpha_bge': 0.4558, 'alpha_indo': 0.283, 'fw': 2.0}",0.8892355719096093,True,8. Late fusion (rata-rata)
+5,15,"{'alpha_bge': 0.6152, 'alpha_indo': 21.3317, 'fw': 1.0}",0.8898293790005226,False,8. Late fusion (rata-rata)
+5,16,"{'alpha_bge': 3.3115, 'alpha_indo': 78.582, 'fw': 1.0}",0.8922079112637314,False,8. Late fusion (rata-rata)
+5,17,"{'alpha_bge': 1.2194, 'alpha_indo': 78.3192, 'fw': 2.0}",0.8903399189034286,False,8. Late fusion (rata-rata)
+5,18,"{'alpha_bge': 62.8439, 'alpha_indo': 2.2249, 'fw': 2.0}",0.8969544371069081,False,8. Late fusion (rata-rata)
+5,19,"{'alpha_bge': 23.6113, 'alpha_indo': 0.3062, 'fw': 0.5}",0.8915344838324726,False,8. Late fusion (rata-rata)
+5,20,"{'alpha_bge': 0.4956, 'alpha_indo': 0.1061, 'fw': 2.0}",0.8897634737378615,False,8. Late fusion (rata-rata)
+5,21,"{'alpha_bge': 20.5006, 'alpha_indo': 28.3104, 'fw': 2.0}",0.8981597262198523,False,8. Late fusion (rata-rata)
+5,22,"{'alpha_bge': 51.8429, 'alpha_indo': 3.9419, 'fw': 1.0}",0.8969577908338267,False,8. Late fusion (rata-rata)
+5,23,"{'alpha_bge': 0.3063, 'alpha_indo': 0.2502, 'fw': 1.0}",0.8912276479611686,False,8. Late fusion (rata-rata)
+1,0,"{'alpha_bge': 49.1065, 'alpha_indo': 3.3576, 'fw': 1.0, 'w': 0.8}",0.8462446560622697,False,9. Weighted late fusion
+1,1,"{'alpha_bge': 26.597, 'alpha_indo': 0.2126, 'fw': 1.0, 'w': 0.8}",0.8465179258975969,False,9. Weighted late fusion
+1,2,"{'alpha_bge': 44.3175, 'alpha_indo': 54.1054, 'fw': 1.0, 'w': 0.2}",0.8455913054075199,False,9. Weighted late fusion
+1,3,"{'alpha_bge': 3.6817, 'alpha_indo': 1.9467, 'fw': 0.5, 'w': 0.8}",0.8463526303932704,False,9. Weighted late fusion
+1,4,"{'alpha_bge': 17.3299, 'alpha_indo': 72.5842, 'fw': 1.0, 'w': 0.5}",0.8458661267491158,False,9. Weighted late fusion
+1,5,"{'alpha_bge': 0.6168, 'alpha_indo': 8.4793, 'fw': 2.0, 'w': 0.2}",0.8565599873858741,False,9. Weighted late fusion
+1,6,"{'alpha_bge': 75.4699, 'alpha_indo': 15.7171, 'fw': 0.5, 'w': 0.65}",0.8451011454128255,False,9. Weighted late fusion
+1,7,"{'alpha_bge': 1.709, 'alpha_indo': 237.2656, 'fw': 1.0, 'w': 0.8}",0.8478127444226846,False,9. Weighted late fusion
+1,8,"{'alpha_bge': 50.8784, 'alpha_indo': 0.4751, 'fw': 1.0, 'w': 0.5}",0.8476060194613928,False,9. Weighted late fusion
+1,9,"{'alpha_bge': 0.142, 'alpha_indo': 0.3439, 'fw': 2.0, 'w': 0.65}",0.8638555352576704,False,9. Weighted late fusion
+1,10,"{'alpha_bge': 38.8712, 'alpha_indo': 231.2856, 'fw': 1.0, 'w': 0.35}",0.8448743059199765,False,9. Weighted late fusion
+1,11,"{'alpha_bge': 1.9415, 'alpha_indo': 4.2924, 'fw': 2.0, 'w': 0.2}",0.8593635556026219,False,9. Weighted late fusion
+1,12,"{'alpha_bge': 0.283, 'alpha_indo': 4.509, 'fw': 0.5, 'w': 0.35}",0.8458955415458875,False,9. Weighted late fusion
+1,13,"{'alpha_bge': 21.3317, 'alpha_indo': 3.3115, 'fw': 0.5, 'w': 0.8}",0.8439237894828681,True,9. Weighted late fusion
+1,14,"{'alpha_bge': 27.2212, 'alpha_indo': 1.2194, 'fw': 2.0, 'w': 0.8}",0.854415106978799,False,9. Weighted late fusion
+1,15,"{'alpha_bge': 62.8439, 'alpha_indo': 2.2249, 'fw': 2.0, 'w': 0.35}",0.856048160971791,False,9. Weighted late fusion
+1,16,"{'alpha_bge': 23.6113, 'alpha_indo': 0.3062, 'fw': 2.0, 'w': 0.2}",0.8539733781431965,False,9. Weighted late fusion
+1,17,"{'alpha_bge': 0.1061, 'alpha_indo': 54.4793, 'fw': 2.0, 'w': 0.65}",0.8647471550393717,False,9. Weighted late fusion
+1,18,"{'alpha_bge': 28.3104, 'alpha_indo': 51.8429, 'fw': 1.0, 'w': 0.5}",0.8460122145169385,False,9. Weighted late fusion
+1,19,"{'alpha_bge': 9.4969, 'alpha_indo': 0.3063, 'fw': 0.5, 'w': 0.2}",0.8516533504967693,False,9. Weighted late fusion
+1,20,"{'alpha_bge': 21.092, 'alpha_indo': 4.3457, 'fw': 2.0, 'w': 0.5}",0.8581311402707957,False,9. Weighted late fusion
+1,21,"{'alpha_bge': 45.7082, 'alpha_indo': 16.1062, 'fw': 1.0, 'w': 0.5}",0.8472601994495839,False,9. Weighted late fusion
+1,22,"{'alpha_bge': 8.799, 'alpha_indo': 1.1399, 'fw': 1.0, 'w': 0.2}",0.8560199100532989,False,9. Weighted late fusion
+1,23,"{'alpha_bge': 3.3, 'alpha_indo': 0.5574, 'fw': 0.5, 'w': 0.5}",0.8481444368782124,False,9. Weighted late fusion
+2,0,"{'alpha_bge': 49.1065, 'alpha_indo': 3.3576, 'fw': 1.0, 'w': 0.8}",0.9021177287337705,False,9. Weighted late fusion
+2,1,"{'alpha_bge': 26.597, 'alpha_indo': 0.2126, 'fw': 1.0, 'w': 0.8}",0.8988456717123692,False,9. Weighted late fusion
+2,2,"{'alpha_bge': 44.3175, 'alpha_indo': 54.1054, 'fw': 1.0, 'w': 0.2}",0.9050339580592885,False,9. Weighted late fusion
+2,3,"{'alpha_bge': 3.6817, 'alpha_indo': 1.9467, 'fw': 0.5, 'w': 0.8}",0.8954099492401579,False,9. Weighted late fusion
+2,4,"{'alpha_bge': 17.3299, 'alpha_indo': 72.5842, 'fw': 1.0, 'w': 0.5}",0.9025679423326025,False,9. Weighted late fusion
+2,5,"{'alpha_bge': 0.6168, 'alpha_indo': 8.4793, 'fw': 2.0, 'w': 0.2}",0.8964380080213359,False,9. Weighted late fusion
+2,6,"{'alpha_bge': 75.4699, 'alpha_indo': 15.7171, 'fw': 0.5, 'w': 0.65}",0.9058709868748415,False,9. Weighted late fusion
+2,7,"{'alpha_bge': 1.709, 'alpha_indo': 237.2656, 'fw': 1.0, 'w': 0.8}",0.8949403758493752,False,9. Weighted late fusion
+2,8,"{'alpha_bge': 50.8784, 'alpha_indo': 0.4751, 'fw': 1.0, 'w': 0.5}",0.8968554615996457,False,9. Weighted late fusion
+2,9,"{'alpha_bge': 0.142, 'alpha_indo': 0.3439, 'fw': 2.0, 'w': 0.65}",0.9047656086454468,False,9. Weighted late fusion
+2,10,"{'alpha_bge': 38.8712, 'alpha_indo': 231.2856, 'fw': 1.0, 'w': 0.35}",0.9058075769707535,False,9. Weighted late fusion
+2,11,"{'alpha_bge': 1.9415, 'alpha_indo': 4.2924, 'fw': 2.0, 'w': 0.2}",0.8973340991838413,False,9. Weighted late fusion
+2,12,"{'alpha_bge': 0.283, 'alpha_indo': 4.509, 'fw': 0.5, 'w': 0.35}",0.8928864813333346,True,9. Weighted late fusion
+2,13,"{'alpha_bge': 21.3317, 'alpha_indo': 3.3115, 'fw': 0.5, 'w': 0.8}",0.9027817778377747,False,9. Weighted late fusion
+2,14,"{'alpha_bge': 27.2212, 'alpha_indo': 1.2194, 'fw': 2.0, 'w': 0.8}",0.8987396947731799,False,9. Weighted late fusion
+2,15,"{'alpha_bge': 62.8439, 'alpha_indo': 2.2249, 'fw': 2.0, 'w': 0.35}",0.8980953300139684,False,9. Weighted late fusion
+2,16,"{'alpha_bge': 23.6113, 'alpha_indo': 0.3062, 'fw': 2.0, 'w': 0.2}",0.8958554518031742,False,9. Weighted late fusion
+2,17,"{'alpha_bge': 0.1061, 'alpha_indo': 54.4793, 'fw': 2.0, 'w': 0.65}",0.9060390473237762,False,9. Weighted late fusion
+2,18,"{'alpha_bge': 28.3104, 'alpha_indo': 51.8429, 'fw': 1.0, 'w': 0.5}",0.9034736333327518,False,9. Weighted late fusion
+2,19,"{'alpha_bge': 9.4969, 'alpha_indo': 0.3063, 'fw': 0.5, 'w': 0.2}",0.896081982537192,False,9. Weighted late fusion
+2,20,"{'alpha_bge': 21.092, 'alpha_indo': 4.3457, 'fw': 2.0, 'w': 0.5}",0.8991699676520052,False,9. Weighted late fusion
+2,21,"{'alpha_bge': 45.7082, 'alpha_indo': 16.1062, 'fw': 1.0, 'w': 0.5}",0.9025035314742605,False,9. Weighted late fusion
+2,22,"{'alpha_bge': 8.799, 'alpha_indo': 1.1399, 'fw': 1.0, 'w': 0.2}",0.895980826080484,False,9. Weighted late fusion
+2,23,"{'alpha_bge': 3.3, 'alpha_indo': 0.5574, 'fw': 0.5, 'w': 0.5}",0.8936938668058226,False,9. Weighted late fusion
+3,0,"{'alpha_bge': 49.1065, 'alpha_indo': 3.3576, 'fw': 1.0, 'w': 0.8}",0.9069247951194411,False,9. Weighted late fusion
+3,1,"{'alpha_bge': 26.597, 'alpha_indo': 0.2126, 'fw': 1.0, 'w': 0.8}",0.9051018184165982,False,9. Weighted late fusion
+3,2,"{'alpha_bge': 44.3175, 'alpha_indo': 54.1054, 'fw': 1.0, 'w': 0.2}",0.9076868525725694,False,9. Weighted late fusion
+3,3,"{'alpha_bge': 3.6817, 'alpha_indo': 1.9467, 'fw': 0.5, 'w': 0.8}",0.9036336141499233,False,9. Weighted late fusion
+3,4,"{'alpha_bge': 17.3299, 'alpha_indo': 72.5842, 'fw': 1.0, 'w': 0.5}",0.9068729339679448,False,9. Weighted late fusion
+3,5,"{'alpha_bge': 0.6168, 'alpha_indo': 8.4793, 'fw': 2.0, 'w': 0.2}",0.9050236214191799,False,9. Weighted late fusion
+3,6,"{'alpha_bge': 75.4699, 'alpha_indo': 15.7171, 'fw': 0.5, 'w': 0.65}",0.9043297221578587,False,9. Weighted late fusion
+3,7,"{'alpha_bge': 1.709, 'alpha_indo': 237.2656, 'fw': 1.0, 'w': 0.8}",0.9025788838316386,True,9. Weighted late fusion
+3,8,"{'alpha_bge': 50.8784, 'alpha_indo': 0.4751, 'fw': 1.0, 'w': 0.5}",0.9039868026586297,False,9. Weighted late fusion
+3,9,"{'alpha_bge': 0.142, 'alpha_indo': 0.3439, 'fw': 2.0, 'w': 0.65}",0.92053206168383,False,9. Weighted late fusion
+3,10,"{'alpha_bge': 38.8712, 'alpha_indo': 231.2856, 'fw': 1.0, 'w': 0.35}",0.9052024994115137,False,9. Weighted late fusion
+3,11,"{'alpha_bge': 1.9415, 'alpha_indo': 4.2924, 'fw': 2.0, 'w': 0.2}",0.9057557662285081,False,9. Weighted late fusion
+3,12,"{'alpha_bge': 0.283, 'alpha_indo': 4.509, 'fw': 0.5, 'w': 0.35}",0.9040937959891314,False,9. Weighted late fusion
+3,13,"{'alpha_bge': 21.3317, 'alpha_indo': 3.3115, 'fw': 0.5, 'w': 0.8}",0.9050069870146791,False,9. Weighted late fusion
+3,14,"{'alpha_bge': 27.2212, 'alpha_indo': 1.2194, 'fw': 2.0, 'w': 0.8}",0.9072305488550538,False,9. Weighted late fusion
+3,15,"{'alpha_bge': 62.8439, 'alpha_indo': 2.2249, 'fw': 2.0, 'w': 0.35}",0.9068447056495503,False,9. Weighted late fusion
+3,16,"{'alpha_bge': 23.6113, 'alpha_indo': 0.3062, 'fw': 2.0, 'w': 0.2}",0.9047000840584403,False,9. Weighted late fusion
+3,17,"{'alpha_bge': 0.1061, 'alpha_indo': 54.4793, 'fw': 2.0, 'w': 0.65}",0.9240374332773023,False,9. Weighted late fusion
+3,18,"{'alpha_bge': 28.3104, 'alpha_indo': 51.8429, 'fw': 1.0, 'w': 0.5}",0.9075210232236086,False,9. Weighted late fusion
+3,19,"{'alpha_bge': 9.4969, 'alpha_indo': 0.3063, 'fw': 0.5, 'w': 0.2}",0.9038048496187193,False,9. Weighted late fusion
+3,20,"{'alpha_bge': 21.092, 'alpha_indo': 4.3457, 'fw': 2.0, 'w': 0.5}",0.9077525873491188,False,9. Weighted late fusion
+3,21,"{'alpha_bge': 45.7082, 'alpha_indo': 16.1062, 'fw': 1.0, 'w': 0.5}",0.9078089265288698,False,9. Weighted late fusion
+3,22,"{'alpha_bge': 8.799, 'alpha_indo': 1.1399, 'fw': 1.0, 'w': 0.2}",0.9054209540596156,False,9. Weighted late fusion
+3,23,"{'alpha_bge': 3.3, 'alpha_indo': 0.5574, 'fw': 0.5, 'w': 0.5}",0.9026803688580395,False,9. Weighted late fusion
+4,0,"{'alpha_bge': 49.1065, 'alpha_indo': 3.3576, 'fw': 1.0, 'w': 0.8}",0.8539872405524829,False,9. Weighted late fusion
+4,1,"{'alpha_bge': 26.597, 'alpha_indo': 0.2126, 'fw': 1.0, 'w': 0.8}",0.8516471948557063,False,9. Weighted late fusion
+4,2,"{'alpha_bge': 44.3175, 'alpha_indo': 54.1054, 'fw': 1.0, 'w': 0.2}",0.8544333677077636,False,9. Weighted late fusion
+4,3,"{'alpha_bge': 3.6817, 'alpha_indo': 1.9467, 'fw': 0.5, 'w': 0.8}",0.8494457319882627,False,9. Weighted late fusion
+4,4,"{'alpha_bge': 17.3299, 'alpha_indo': 72.5842, 'fw': 1.0, 'w': 0.5}",0.8536067326813762,False,9. Weighted late fusion
+4,5,"{'alpha_bge': 0.6168, 'alpha_indo': 8.4793, 'fw': 2.0, 'w': 0.2}",0.8535934238957413,False,9. Weighted late fusion
+4,6,"{'alpha_bge': 75.4699, 'alpha_indo': 15.7171, 'fw': 0.5, 'w': 0.65}",0.8535010879648927,False,9. Weighted late fusion
+4,7,"{'alpha_bge': 1.709, 'alpha_indo': 237.2656, 'fw': 1.0, 'w': 0.8}",0.8476062891572976,True,9. Weighted late fusion
+4,8,"{'alpha_bge': 50.8784, 'alpha_indo': 0.4751, 'fw': 1.0, 'w': 0.5}",0.8516534526191393,False,9. Weighted late fusion
+4,9,"{'alpha_bge': 0.142, 'alpha_indo': 0.3439, 'fw': 2.0, 'w': 0.65}",0.8573553579776855,False,9. Weighted late fusion
+4,10,"{'alpha_bge': 38.8712, 'alpha_indo': 231.2856, 'fw': 1.0, 'w': 0.35}",0.8535047249954534,False,9. Weighted late fusion
+4,11,"{'alpha_bge': 1.9415, 'alpha_indo': 4.2924, 'fw': 2.0, 'w': 0.2}",0.8554455141851427,False,9. Weighted late fusion
+4,12,"{'alpha_bge': 0.283, 'alpha_indo': 4.509, 'fw': 0.5, 'w': 0.35}",0.8483229681604617,False,9. Weighted late fusion
+4,13,"{'alpha_bge': 21.3317, 'alpha_indo': 3.3115, 'fw': 0.5, 'w': 0.8}",0.8522449516481456,False,9. Weighted late fusion
+4,14,"{'alpha_bge': 27.2212, 'alpha_indo': 1.2194, 'fw': 2.0, 'w': 0.8}",0.8555585015327914,False,9. Weighted late fusion
+4,15,"{'alpha_bge': 62.8439, 'alpha_indo': 2.2249, 'fw': 2.0, 'w': 0.35}",0.8560400511628109,False,9. Weighted late fusion
+4,16,"{'alpha_bge': 23.6113, 'alpha_indo': 0.3062, 'fw': 2.0, 'w': 0.2}",0.8508779425902057,False,9. Weighted late fusion
+4,17,"{'alpha_bge': 0.1061, 'alpha_indo': 54.4793, 'fw': 2.0, 'w': 0.65}",0.8598766476673221,False,9. Weighted late fusion
+4,18,"{'alpha_bge': 28.3104, 'alpha_indo': 51.8429, 'fw': 1.0, 'w': 0.5}",0.854146902538786,False,9. Weighted late fusion
+4,19,"{'alpha_bge': 9.4969, 'alpha_indo': 0.3063, 'fw': 0.5, 'w': 0.2}",0.8511452297833967,False,9. Weighted late fusion
+4,20,"{'alpha_bge': 21.092, 'alpha_indo': 4.3457, 'fw': 2.0, 'w': 0.5}",0.8571190201687173,False,9. Weighted late fusion
+4,21,"{'alpha_bge': 45.7082, 'alpha_indo': 16.1062, 'fw': 1.0, 'w': 0.5}",0.854714608363496,False,9. Weighted late fusion
+4,22,"{'alpha_bge': 8.799, 'alpha_indo': 1.1399, 'fw': 1.0, 'w': 0.2}",0.8550807467385972,False,9. Weighted late fusion
+4,23,"{'alpha_bge': 3.3, 'alpha_indo': 0.5574, 'fw': 0.5, 'w': 0.5}",0.8496511414489109,False,9. Weighted late fusion
+5,0,"{'alpha_bge': 49.1065, 'alpha_indo': 3.3576, 'fw': 1.0, 'w': 0.8}",0.8974774810318381,False,9. Weighted late fusion
+5,1,"{'alpha_bge': 26.597, 'alpha_indo': 0.2126, 'fw': 1.0, 'w': 0.8}",0.8938932893815149,False,9. Weighted late fusion
+5,2,"{'alpha_bge': 44.3175, 'alpha_indo': 54.1054, 'fw': 1.0, 'w': 0.2}",0.8993712120818236,False,9. Weighted late fusion
+5,3,"{'alpha_bge': 3.6817, 'alpha_indo': 1.9467, 'fw': 0.5, 'w': 0.8}",0.8896566444073248,False,9. Weighted late fusion
+5,4,"{'alpha_bge': 17.3299, 'alpha_indo': 72.5842, 'fw': 1.0, 'w': 0.5}",0.8974643603570892,False,9. Weighted late fusion
+5,5,"{'alpha_bge': 0.6168, 'alpha_indo': 8.4793, 'fw': 2.0, 'w': 0.2}",0.8943814078892751,False,9. Weighted late fusion
+5,6,"{'alpha_bge': 75.4699, 'alpha_indo': 15.7171, 'fw': 0.5, 'w': 0.65}",0.8988531217360864,False,9. Weighted late fusion
+5,7,"{'alpha_bge': 1.709, 'alpha_indo': 237.2656, 'fw': 1.0, 'w': 0.8}",0.8880346148584797,True,9. Weighted late fusion
+5,8,"{'alpha_bge': 50.8784, 'alpha_indo': 0.4751, 'fw': 1.0, 'w': 0.5}",0.8931427409695976,False,9. Weighted late fusion
+5,9,"{'alpha_bge': 0.142, 'alpha_indo': 0.3439, 'fw': 2.0, 'w': 0.65}",0.9030224607355316,False,9. Weighted late fusion
+5,10,"{'alpha_bge': 38.8712, 'alpha_indo': 231.2856, 'fw': 1.0, 'w': 0.35}",0.898875215511812,False,9. Weighted late fusion
+5,11,"{'alpha_bge': 1.9415, 'alpha_indo': 4.2924, 'fw': 2.0, 'w': 0.2}",0.895624084502643,False,9. Weighted late fusion
+5,12,"{'alpha_bge': 0.283, 'alpha_indo': 4.509, 'fw': 0.5, 'w': 0.35}",0.8904460803408318,False,9. Weighted late fusion
+5,13,"{'alpha_bge': 21.3317, 'alpha_indo': 3.3115, 'fw': 0.5, 'w': 0.8}",0.8961851268231236,False,9. Weighted late fusion
+5,14,"{'alpha_bge': 27.2212, 'alpha_indo': 1.2194, 'fw': 2.0, 'w': 0.8}",0.8965001387322061,False,9. Weighted late fusion
+5,15,"{'alpha_bge': 62.8439, 'alpha_indo': 2.2249, 'fw': 2.0, 'w': 0.35}",0.8968742481434567,False,9. Weighted late fusion
+5,16,"{'alpha_bge': 23.6113, 'alpha_indo': 0.3062, 'fw': 2.0, 'w': 0.2}",0.8932368405724546,False,9. Weighted late fusion
+5,17,"{'alpha_bge': 0.1061, 'alpha_indo': 54.4793, 'fw': 2.0, 'w': 0.65}",0.9075983867398867,False,9. Weighted late fusion
+5,18,"{'alpha_bge': 28.3104, 'alpha_indo': 51.8429, 'fw': 1.0, 'w': 0.5}",0.8984912456316648,False,9. Weighted late fusion
+5,19,"{'alpha_bge': 9.4969, 'alpha_indo': 0.3063, 'fw': 0.5, 'w': 0.2}",0.8919927643449549,False,9. Weighted late fusion
+5,20,"{'alpha_bge': 21.092, 'alpha_indo': 4.3457, 'fw': 2.0, 'w': 0.5}",0.8976090329727838,False,9. Weighted late fusion
+5,21,"{'alpha_bge': 45.7082, 'alpha_indo': 16.1062, 'fw': 1.0, 'w': 0.5}",0.8984980984845092,False,9. Weighted late fusion
+5,22,"{'alpha_bge': 8.799, 'alpha_indo': 1.1399, 'fw': 1.0, 'w': 0.2}",0.8943133665479235,False,9. Weighted late fusion
+5,23,"{'alpha_bge': 3.3, 'alpha_indo': 0.5574, 'fw': 0.5, 'w': 0.5}",0.888916704535001,False,9. Weighted late fusion
+1,0,"{'pca': 16, 'hidden': 64, 'lr': 0.0027, 'wd': 0.3765}",0.8730212033185655,False,10. Concatenation + MLP
+1,1,"{'pca': 16, 'hidden': 64, 'lr': 0.0012, 'wd': 0.845}",0.9072799433528147,False,10. Concatenation + MLP
+1,2,"{'pca': 64, 'hidden': 64, 'lr': 0.0061, 'wd': 0.0024}",1.046305606578385,False,10. Concatenation + MLP
+1,3,"{'pca': 128, 'hidden': 32, 'lr': 0.0023, 'wd': 0.603}",0.8876056364428546,False,10. Concatenation + MLP
+1,4,"{'pca': 128, 'hidden': 32, 'lr': 0.0066, 'wd': 0.0214}",0.9371139205349641,False,10. Concatenation + MLP
+1,5,"{'pca': 32, 'hidden': 16, 'lr': 0.0036, 'wd': 0.0016}",0.8987739082973956,False,10. Concatenation + MLP
+1,6,"{'pca': 128, 'hidden': 64, 'lr': 0.0043, 'wd': 0.188}",0.8523353849763609,False,10. Concatenation + MLP
+1,7,"{'pca': 64, 'hidden': 32, 'lr': 0.0093, 'wd': 0.4779}",0.8758298948054305,False,10. Concatenation + MLP
+1,8,"{'pca': 64, 'hidden': 64, 'lr': 0.0016, 'wd': 0.0251}",0.8902652617514035,False,10. Concatenation + MLP
+1,9,"{'pca': 32, 'hidden': 16, 'lr': 0.0014, 'wd': 0.112}",0.8454248186910247,False,10. Concatenation + MLP
+1,10,"{'pca': 128, 'hidden': 64, 'lr': 0.0093, 'wd': 0.0095}",0.9394943810929514,False,10. Concatenation + MLP
+1,11,"{'pca': 128, 'hidden': 32, 'lr': 0.0029, 'wd': 0.0037}",1.0544795390681134,False,10. Concatenation + MLP
+1,12,"{'pca': 32, 'hidden': 16, 'lr': 0.003, 'wd': 0.0048}",0.899438078989483,False,10. Concatenation + MLP
+1,13,"{'pca': 64, 'hidden': 64, 'lr': 0.0027, 'wd': 0.3148}",0.863934592859326,False,10. Concatenation + MLP
+1,14,"{'pca': 64, 'hidden': 64, 'lr': 0.0021, 'wd': 0.3139}",0.8639096392923045,False,10. Concatenation + MLP
+1,15,"{'pca': 32, 'hidden': 64, 'lr': 0.0024, 'wd': 0.0073}",0.9107208122292779,False,10. Concatenation + MLP
+1,16,"{'pca': 16, 'hidden': 64, 'lr': 0.0014, 'wd': 0.004}",0.8894616272494347,False,10. Concatenation + MLP
+1,17,"{'pca': 128, 'hidden': 16, 'lr': 0.0061, 'wd': 0.0988}",0.8661040272851698,False,10. Concatenation + MLP
+1,18,"{'pca': 32, 'hidden': 64, 'lr': 0.006, 'wd': 0.0238}",0.8558051552001356,False,10. Concatenation + MLP
+1,19,"{'pca': 64, 'hidden': 32, 'lr': 0.0014, 'wd': 0.0022}",1.024968301226923,False,10. Concatenation + MLP
+1,20,"{'pca': 32, 'hidden': 64, 'lr': 0.003, 'wd': 0.0496}",0.8397410739079375,True,10. Concatenation + MLP
+1,21,"{'pca': 16, 'hidden': 64, 'lr': 0.0043, 'wd': 0.0458}",0.8517935504127668,False,10. Concatenation + MLP
+1,22,"{'pca': 16, 'hidden': 32, 'lr': 0.002, 'wd': 0.0012}",0.8866401946514398,False,10. Concatenation + MLP
+1,23,"{'pca': 32, 'hidden': 32, 'lr': 0.0016, 'wd': 0.0168}",0.8531775524446442,False,10. Concatenation + MLP
+2,0,"{'pca': 16, 'hidden': 64, 'lr': 0.0027, 'wd': 0.3765}",0.9196224322860729,False,10. Concatenation + MLP
+2,1,"{'pca': 16, 'hidden': 64, 'lr': 0.0012, 'wd': 0.845}",0.9480445080099086,False,10. Concatenation + MLP
+2,2,"{'pca': 64, 'hidden': 64, 'lr': 0.0061, 'wd': 0.0024}",1.0266864746648965,False,10. Concatenation + MLP
+2,3,"{'pca': 128, 'hidden': 32, 'lr': 0.0023, 'wd': 0.603}",0.9303511738034527,False,10. Concatenation + MLP
+2,4,"{'pca': 128, 'hidden': 32, 'lr': 0.0066, 'wd': 0.0214}",0.9793510248505873,False,10. Concatenation + MLP
+2,5,"{'pca': 32, 'hidden': 16, 'lr': 0.0036, 'wd': 0.0016}",0.9578681564683343,False,10. Concatenation + MLP
+2,6,"{'pca': 128, 'hidden': 64, 'lr': 0.0043, 'wd': 0.188}",0.8981775126984038,True,10. Concatenation + MLP
+2,7,"{'pca': 64, 'hidden': 32, 'lr': 0.0093, 'wd': 0.4779}",0.9227332876574551,False,10. Concatenation + MLP
+2,8,"{'pca': 64, 'hidden': 64, 'lr': 0.0016, 'wd': 0.0251}",0.9320647496629167,False,10. Concatenation + MLP
+2,9,"{'pca': 32, 'hidden': 16, 'lr': 0.0014, 'wd': 0.112}",0.8992773787481464,False,10. Concatenation + MLP
+2,10,"{'pca': 128, 'hidden': 64, 'lr': 0.0093, 'wd': 0.0095}",0.9637301154100683,False,10. Concatenation + MLP
+2,11,"{'pca': 128, 'hidden': 32, 'lr': 0.0029, 'wd': 0.0037}",1.1018364717760312,False,10. Concatenation + MLP
+2,12,"{'pca': 32, 'hidden': 16, 'lr': 0.003, 'wd': 0.0048}",0.9505082833379941,False,10. Concatenation + MLP
+2,13,"{'pca': 64, 'hidden': 64, 'lr': 0.0027, 'wd': 0.3148}",0.9162007778121911,False,10. Concatenation + MLP
+2,14,"{'pca': 64, 'hidden': 64, 'lr': 0.0021, 'wd': 0.3139}",0.9162057746845002,False,10. Concatenation + MLP
+2,15,"{'pca': 32, 'hidden': 64, 'lr': 0.0024, 'wd': 0.0073}",0.9713184125871058,False,10. Concatenation + MLP
+2,16,"{'pca': 16, 'hidden': 64, 'lr': 0.0014, 'wd': 0.004}",0.9730027535680157,False,10. Concatenation + MLP
+2,17,"{'pca': 128, 'hidden': 16, 'lr': 0.0061, 'wd': 0.0988}",0.9231798707117373,False,10. Concatenation + MLP
+2,18,"{'pca': 32, 'hidden': 64, 'lr': 0.006, 'wd': 0.0238}",0.9138224754546761,False,10. Concatenation + MLP
+2,19,"{'pca': 64, 'hidden': 32, 'lr': 0.0014, 'wd': 0.0022}",1.0176245803422161,False,10. Concatenation + MLP
+2,20,"{'pca': 32, 'hidden': 64, 'lr': 0.003, 'wd': 0.0496}",0.9007071748355092,False,10. Concatenation + MLP
+2,21,"{'pca': 16, 'hidden': 64, 'lr': 0.0043, 'wd': 0.0458}",0.8991894946864788,False,10. Concatenation + MLP
+2,22,"{'pca': 16, 'hidden': 32, 'lr': 0.002, 'wd': 0.0012}",0.9150122345339564,False,10. Concatenation + MLP
+2,23,"{'pca': 32, 'hidden': 32, 'lr': 0.0016, 'wd': 0.0168}",0.959691983818612,False,10. Concatenation + MLP
+3,0,"{'pca': 16, 'hidden': 64, 'lr': 0.0027, 'wd': 0.3765}",0.917340309318581,False,10. Concatenation + MLP
+3,1,"{'pca': 16, 'hidden': 64, 'lr': 0.0012, 'wd': 0.845}",0.9503900503638155,False,10. Concatenation + MLP
+3,2,"{'pca': 64, 'hidden': 64, 'lr': 0.0061, 'wd': 0.0024}",1.0281518564882846,False,10. Concatenation + MLP
+3,3,"{'pca': 128, 'hidden': 32, 'lr': 0.0023, 'wd': 0.603}",0.9328881886925383,False,10. Concatenation + MLP
+3,4,"{'pca': 128, 'hidden': 32, 'lr': 0.0066, 'wd': 0.0214}",0.9735457917857688,False,10. Concatenation + MLP
+3,5,"{'pca': 32, 'hidden': 16, 'lr': 0.0036, 'wd': 0.0016}",0.9335125423459297,False,10. Concatenation + MLP
+3,6,"{'pca': 128, 'hidden': 64, 'lr': 0.0043, 'wd': 0.188}",0.8969052764736323,False,10. Concatenation + MLP
+3,7,"{'pca': 64, 'hidden': 32, 'lr': 0.0093, 'wd': 0.4779}",0.9222386159947741,False,10. Concatenation + MLP
+3,8,"{'pca': 64, 'hidden': 64, 'lr': 0.0016, 'wd': 0.0251}",0.9160361319102234,False,10. Concatenation + MLP
+3,9,"{'pca': 32, 'hidden': 16, 'lr': 0.0014, 'wd': 0.112}",0.8929299214454881,False,10. Concatenation + MLP
+3,10,"{'pca': 128, 'hidden': 64, 'lr': 0.0093, 'wd': 0.0095}",0.9519958310181371,False,10. Concatenation + MLP
+3,11,"{'pca': 128, 'hidden': 32, 'lr': 0.0029, 'wd': 0.0037}",1.1627049083367722,False,10. Concatenation + MLP
+3,12,"{'pca': 32, 'hidden': 16, 'lr': 0.003, 'wd': 0.0048}",0.9271128301932248,False,10. Concatenation + MLP
+3,13,"{'pca': 64, 'hidden': 64, 'lr': 0.0027, 'wd': 0.3148}",0.9129420494808377,False,10. Concatenation + MLP
+3,14,"{'pca': 64, 'hidden': 64, 'lr': 0.0021, 'wd': 0.3139}",0.9128835135846755,False,10. Concatenation + MLP
+3,15,"{'pca': 32, 'hidden': 64, 'lr': 0.0024, 'wd': 0.0073}",0.932978261553341,False,10. Concatenation + MLP
+3,16,"{'pca': 16, 'hidden': 64, 'lr': 0.0014, 'wd': 0.004}",0.92064125263307,False,10. Concatenation + MLP
+3,17,"{'pca': 128, 'hidden': 16, 'lr': 0.0061, 'wd': 0.0988}",0.9084080869272366,False,10. Concatenation + MLP
+3,18,"{'pca': 32, 'hidden': 64, 'lr': 0.006, 'wd': 0.0238}",0.8971155000151115,False,10. Concatenation + MLP
+3,19,"{'pca': 64, 'hidden': 32, 'lr': 0.0014, 'wd': 0.0022}",1.0068518568167777,False,10. Concatenation + MLP
+3,20,"{'pca': 32, 'hidden': 64, 'lr': 0.003, 'wd': 0.0496}",0.8888573066276189,True,10. Concatenation + MLP
+3,21,"{'pca': 16, 'hidden': 64, 'lr': 0.0043, 'wd': 0.0458}",0.894585177675272,False,10. Concatenation + MLP
+3,22,"{'pca': 16, 'hidden': 32, 'lr': 0.002, 'wd': 0.0012}",0.9227772451519146,False,10. Concatenation + MLP
+3,23,"{'pca': 32, 'hidden': 32, 'lr': 0.0016, 'wd': 0.0168}",0.9175304781968917,False,10. Concatenation + MLP
+4,0,"{'pca': 16, 'hidden': 64, 'lr': 0.0027, 'wd': 0.3765}",0.8768048690228238,False,10. Concatenation + MLP
+4,1,"{'pca': 16, 'hidden': 64, 'lr': 0.0012, 'wd': 0.845}",0.9157223936195743,False,10. Concatenation + MLP
+4,2,"{'pca': 64, 'hidden': 64, 'lr': 0.0061, 'wd': 0.0024}",1.017583616724808,False,10. Concatenation + MLP
+4,3,"{'pca': 128, 'hidden': 32, 'lr': 0.0023, 'wd': 0.603}",0.8958754881142473,False,10. Concatenation + MLP
+4,4,"{'pca': 128, 'hidden': 32, 'lr': 0.0066, 'wd': 0.0214}",0.9160593452965063,False,10. Concatenation + MLP
+4,5,"{'pca': 32, 'hidden': 16, 'lr': 0.0036, 'wd': 0.0016}",0.9251540188758719,False,10. Concatenation + MLP
+4,6,"{'pca': 128, 'hidden': 64, 'lr': 0.0043, 'wd': 0.188}",0.8581558473701028,False,10. Concatenation + MLP
+4,7,"{'pca': 64, 'hidden': 32, 'lr': 0.0093, 'wd': 0.4779}",0.8851495174553196,False,10. Concatenation + MLP
+4,8,"{'pca': 64, 'hidden': 64, 'lr': 0.0016, 'wd': 0.0251}",0.8800567068795782,False,10. Concatenation + MLP
+4,9,"{'pca': 32, 'hidden': 16, 'lr': 0.0014, 'wd': 0.112}",0.8530727098414036,False,10. Concatenation + MLP
+4,10,"{'pca': 128, 'hidden': 64, 'lr': 0.0093, 'wd': 0.0095}",0.9387971667347373,False,10. Concatenation + MLP
+4,11,"{'pca': 128, 'hidden': 32, 'lr': 0.0029, 'wd': 0.0037}",1.0075000946624746,False,10. Concatenation + MLP
+4,12,"{'pca': 32, 'hidden': 16, 'lr': 0.003, 'wd': 0.0048}",0.9162647372776201,False,10. Concatenation + MLP
+4,13,"{'pca': 64, 'hidden': 64, 'lr': 0.0027, 'wd': 0.3148}",0.8715625367106252,False,10. Concatenation + MLP
+4,14,"{'pca': 64, 'hidden': 64, 'lr': 0.0021, 'wd': 0.3139}",0.8715137072229082,False,10. Concatenation + MLP
+4,15,"{'pca': 32, 'hidden': 64, 'lr': 0.0024, 'wd': 0.0073}",0.9075710031973047,False,10. Concatenation + MLP
+4,16,"{'pca': 16, 'hidden': 64, 'lr': 0.0014, 'wd': 0.004}",0.8685668776919211,False,10. Concatenation + MLP
+4,17,"{'pca': 128, 'hidden': 16, 'lr': 0.0061, 'wd': 0.0988}",0.8634873382806841,False,10. Concatenation + MLP
+4,18,"{'pca': 32, 'hidden': 64, 'lr': 0.006, 'wd': 0.0238}",0.8593456352577343,False,10. Concatenation + MLP
+4,19,"{'pca': 64, 'hidden': 32, 'lr': 0.0014, 'wd': 0.0022}",1.0356599338341135,False,10. Concatenation + MLP
+4,20,"{'pca': 32, 'hidden': 64, 'lr': 0.003, 'wd': 0.0496}",0.845473774068388,True,10. Concatenation + MLP
+4,21,"{'pca': 16, 'hidden': 64, 'lr': 0.0043, 'wd': 0.0458}",0.8499352354194942,False,10. Concatenation + MLP
+4,22,"{'pca': 16, 'hidden': 32, 'lr': 0.002, 'wd': 0.0012}",0.8960892710871785,False,10. Concatenation + MLP
+4,23,"{'pca': 32, 'hidden': 32, 'lr': 0.0016, 'wd': 0.0168}",0.858196651614526,False,10. Concatenation + MLP
+5,0,"{'pca': 16, 'hidden': 64, 'lr': 0.0027, 'wd': 0.3765}",0.918277795528021,False,10. Concatenation + MLP
+5,1,"{'pca': 16, 'hidden': 64, 'lr': 0.0012, 'wd': 0.845}",0.9524649934759402,False,10. Concatenation + MLP
+5,2,"{'pca': 64, 'hidden': 64, 'lr': 0.0061, 'wd': 0.0024}",0.9731842627127852,False,10. Concatenation + MLP
+5,3,"{'pca': 128, 'hidden': 32, 'lr': 0.0023, 'wd': 0.603}",0.934967022818907,False,10. Concatenation + MLP
+5,4,"{'pca': 128, 'hidden': 32, 'lr': 0.0066, 'wd': 0.0214}",0.9774077233490338,False,10. Concatenation + MLP
+5,5,"{'pca': 32, 'hidden': 16, 'lr': 0.0036, 'wd': 0.0016}",0.93162959911215,False,10. Concatenation + MLP
+5,6,"{'pca': 128, 'hidden': 64, 'lr': 0.0043, 'wd': 0.188}",0.9006736411427311,False,10. Concatenation + MLP
+5,7,"{'pca': 64, 'hidden': 32, 'lr': 0.0093, 'wd': 0.4779}",0.926150053775545,False,10. Concatenation + MLP
+5,8,"{'pca': 64, 'hidden': 64, 'lr': 0.0016, 'wd': 0.0251}",0.9167114112825041,False,10. Concatenation + MLP
+5,9,"{'pca': 32, 'hidden': 16, 'lr': 0.0014, 'wd': 0.112}",0.8942967120866497,False,10. Concatenation + MLP
+5,10,"{'pca': 128, 'hidden': 64, 'lr': 0.0093, 'wd': 0.0095}",0.989920771033903,False,10. Concatenation + MLP
+5,11,"{'pca': 128, 'hidden': 32, 'lr': 0.0029, 'wd': 0.0037}",1.0721907579979528,False,10. Concatenation + MLP
+5,12,"{'pca': 32, 'hidden': 16, 'lr': 0.003, 'wd': 0.0048}",0.9291980312836443,False,10. Concatenation + MLP
+5,13,"{'pca': 64, 'hidden': 64, 'lr': 0.0027, 'wd': 0.3148}",0.9140581471138916,False,10. Concatenation + MLP
+5,14,"{'pca': 64, 'hidden': 64, 'lr': 0.0021, 'wd': 0.3139}",0.9139605292487845,False,10. Concatenation + MLP
+5,15,"{'pca': 32, 'hidden': 64, 'lr': 0.0024, 'wd': 0.0073}",0.9439348084429371,False,10. Concatenation + MLP
+5,16,"{'pca': 16, 'hidden': 64, 'lr': 0.0014, 'wd': 0.004}",0.923991502086754,False,10. Concatenation + MLP
+5,17,"{'pca': 128, 'hidden': 16, 'lr': 0.0061, 'wd': 0.0988}",0.909432562867526,False,10. Concatenation + MLP
+5,18,"{'pca': 32, 'hidden': 64, 'lr': 0.006, 'wd': 0.0238}",0.907727061640621,False,10. Concatenation + MLP
+5,19,"{'pca': 64, 'hidden': 32, 'lr': 0.0014, 'wd': 0.0022}",1.0683543901202592,False,10. Concatenation + MLP
+5,20,"{'pca': 32, 'hidden': 64, 'lr': 0.003, 'wd': 0.0496}",0.8889034245281588,True,10. Concatenation + MLP
+5,21,"{'pca': 16, 'hidden': 64, 'lr': 0.0043, 'wd': 0.0458}",0.8942999869961479,False,10. Concatenation + MLP
+5,22,"{'pca': 16, 'hidden': 32, 'lr': 0.002, 'wd': 0.0012}",0.9284429591724103,False,10. Concatenation + MLP
+5,23,"{'pca': 32, 'hidden': 32, 'lr': 0.0016, 'wd': 0.0168}",0.9291239101016054,False,10. Concatenation + MLP
+1,0,"{'pca': 16, 'hidden': 64, 'lr': 0.0027, 'wd': 0.3765}",0.8700485327486523,False,11. Gated fusion (GMU)
+1,1,"{'pca': 16, 'hidden': 64, 'lr': 0.0012, 'wd': 0.845}",0.9082407698385401,False,11. Gated fusion (GMU)
+1,2,"{'pca': 64, 'hidden': 64, 'lr': 0.0061, 'wd': 0.0024}",0.9080909401083184,False,11. Gated fusion (GMU)
+1,3,"{'pca': 128, 'hidden': 32, 'lr': 0.0023, 'wd': 0.603}",0.8865933482826985,False,11. Gated fusion (GMU)
+1,4,"{'pca': 128, 'hidden': 32, 'lr': 0.0066, 'wd': 0.0214}",0.8890694017644458,False,11. Gated fusion (GMU)
+1,5,"{'pca': 32, 'hidden': 16, 'lr': 0.0036, 'wd': 0.0016}",0.9083977391169744,False,11. Gated fusion (GMU)
+1,6,"{'pca': 128, 'hidden': 64, 'lr': 0.0043, 'wd': 0.188}",0.8541585371595216,False,11. Gated fusion (GMU)
+1,7,"{'pca': 64, 'hidden': 32, 'lr': 0.0093, 'wd': 0.4779}",0.8775521403876955,False,11. Gated fusion (GMU)
+1,8,"{'pca': 64, 'hidden': 64, 'lr': 0.0016, 'wd': 0.0251}",0.8575347834384923,False,11. Gated fusion (GMU)
+1,9,"{'pca': 32, 'hidden': 16, 'lr': 0.0014, 'wd': 0.112}",0.8490065251913848,False,11. Gated fusion (GMU)
+1,10,"{'pca': 128, 'hidden': 64, 'lr': 0.0093, 'wd': 0.0095}",0.8953292156217094,False,11. Gated fusion (GMU)
+1,11,"{'pca': 128, 'hidden': 32, 'lr': 0.0029, 'wd': 0.0037}",0.9602934221525007,False,11. Gated fusion (GMU)
+1,12,"{'pca': 32, 'hidden': 16, 'lr': 0.003, 'wd': 0.0048}",0.8790430635512716,False,11. Gated fusion (GMU)
+1,13,"{'pca': 64, 'hidden': 64, 'lr': 0.0027, 'wd': 0.3148}",0.8639287690888589,False,11. Gated fusion (GMU)
+1,14,"{'pca': 64, 'hidden': 64, 'lr': 0.0021, 'wd': 0.3139}",0.8638535852280679,False,11. Gated fusion (GMU)
+1,15,"{'pca': 32, 'hidden': 64, 'lr': 0.0024, 'wd': 0.0073}",0.9030634388843971,False,11. Gated fusion (GMU)
+1,16,"{'pca': 16, 'hidden': 64, 'lr': 0.0014, 'wd': 0.004}",0.8793123855102386,False,11. Gated fusion (GMU)
+1,17,"{'pca': 128, 'hidden': 16, 'lr': 0.0061, 'wd': 0.0988}",0.8487887957849796,False,11. Gated fusion (GMU)
+1,18,"{'pca': 32, 'hidden': 64, 'lr': 0.006, 'wd': 0.0238}",0.8457051559680419,False,11. Gated fusion (GMU)
+1,19,"{'pca': 64, 'hidden': 32, 'lr': 0.0014, 'wd': 0.0022}",0.991570335391147,False,11. Gated fusion (GMU)
+1,20,"{'pca': 32, 'hidden': 64, 'lr': 0.003, 'wd': 0.0496}",0.840708577117394,True,11. Gated fusion (GMU)
+1,21,"{'pca': 16, 'hidden': 64, 'lr': 0.0043, 'wd': 0.0458}",0.8461133885356543,False,11. Gated fusion (GMU)
+1,22,"{'pca': 16, 'hidden': 32, 'lr': 0.002, 'wd': 0.0012}",0.8722718632261606,False,11. Gated fusion (GMU)
+1,23,"{'pca': 32, 'hidden': 32, 'lr': 0.0016, 'wd': 0.0168}",0.8540293905292698,False,11. Gated fusion (GMU)
+2,0,"{'pca': 16, 'hidden': 64, 'lr': 0.0027, 'wd': 0.3765}",0.9205851451386116,False,11. Gated fusion (GMU)
+2,1,"{'pca': 16, 'hidden': 64, 'lr': 0.0012, 'wd': 0.845}",0.9479786723712251,False,11. Gated fusion (GMU)
+2,2,"{'pca': 64, 'hidden': 64, 'lr': 0.0061, 'wd': 0.0024}",0.9705017011147027,False,11. Gated fusion (GMU)
+2,3,"{'pca': 128, 'hidden': 32, 'lr': 0.0023, 'wd': 0.603}",0.932525918634244,False,11. Gated fusion (GMU)
+2,4,"{'pca': 128, 'hidden': 32, 'lr': 0.0066, 'wd': 0.0214}",0.9397387927904443,False,11. Gated fusion (GMU)
+2,5,"{'pca': 32, 'hidden': 16, 'lr': 0.0036, 'wd': 0.0016}",0.9973548612411831,False,11. Gated fusion (GMU)
+2,6,"{'pca': 128, 'hidden': 64, 'lr': 0.0043, 'wd': 0.188}",0.909290402359678,False,11. Gated fusion (GMU)
+2,7,"{'pca': 64, 'hidden': 32, 'lr': 0.0093, 'wd': 0.4779}",0.9221866172142537,False,11. Gated fusion (GMU)
+2,8,"{'pca': 64, 'hidden': 64, 'lr': 0.0016, 'wd': 0.0251}",0.9178117981679598,False,11. Gated fusion (GMU)
+2,9,"{'pca': 32, 'hidden': 16, 'lr': 0.0014, 'wd': 0.112}",0.9165197994469271,False,11. Gated fusion (GMU)
+2,10,"{'pca': 128, 'hidden': 64, 'lr': 0.0093, 'wd': 0.0095}",0.9332823059522923,False,11. Gated fusion (GMU)
+2,11,"{'pca': 128, 'hidden': 32, 'lr': 0.0029, 'wd': 0.0037}",0.969562977149258,False,11. Gated fusion (GMU)
+2,12,"{'pca': 32, 'hidden': 16, 'lr': 0.003, 'wd': 0.0048}",0.9754584700856488,False,11. Gated fusion (GMU)
+2,13,"{'pca': 64, 'hidden': 64, 'lr': 0.0027, 'wd': 0.3148}",0.9099581650688369,False,11. Gated fusion (GMU)
+2,14,"{'pca': 64, 'hidden': 64, 'lr': 0.0021, 'wd': 0.3139}",0.9099650022910196,False,11. Gated fusion (GMU)
+2,15,"{'pca': 32, 'hidden': 64, 'lr': 0.0024, 'wd': 0.0073}",0.9294823764728062,False,11. Gated fusion (GMU)
+2,16,"{'pca': 16, 'hidden': 64, 'lr': 0.0014, 'wd': 0.004}",0.9527895317573793,False,11. Gated fusion (GMU)
+2,17,"{'pca': 128, 'hidden': 16, 'lr': 0.0061, 'wd': 0.0988}",0.9025420581588274,False,11. Gated fusion (GMU)
+2,18,"{'pca': 32, 'hidden': 64, 'lr': 0.006, 'wd': 0.0238}",0.9005447480900352,False,11. Gated fusion (GMU)
+2,19,"{'pca': 64, 'hidden': 32, 'lr': 0.0014, 'wd': 0.0022}",0.995679993680576,False,11. Gated fusion (GMU)
+2,20,"{'pca': 32, 'hidden': 64, 'lr': 0.003, 'wd': 0.0496}",0.8991555100952681,True,11. Gated fusion (GMU)
+2,21,"{'pca': 16, 'hidden': 64, 'lr': 0.0043, 'wd': 0.0458}",0.9079947951217971,False,11. Gated fusion (GMU)
+2,22,"{'pca': 16, 'hidden': 32, 'lr': 0.002, 'wd': 0.0012}",0.9792803854814904,False,11. Gated fusion (GMU)
+2,23,"{'pca': 32, 'hidden': 32, 'lr': 0.0016, 'wd': 0.0168}",0.9134501328378299,False,11. Gated fusion (GMU)
+3,0,"{'pca': 16, 'hidden': 64, 'lr': 0.0027, 'wd': 0.3765}",0.9170216156747519,False,11. Gated fusion (GMU)
+3,1,"{'pca': 16, 'hidden': 64, 'lr': 0.0012, 'wd': 0.845}",0.949592419527525,False,11. Gated fusion (GMU)
+3,2,"{'pca': 64, 'hidden': 64, 'lr': 0.0061, 'wd': 0.0024}",0.9562163644101664,False,11. Gated fusion (GMU)
+3,3,"{'pca': 128, 'hidden': 32, 'lr': 0.0023, 'wd': 0.603}",0.9328019694645724,False,11. Gated fusion (GMU)
+3,4,"{'pca': 128, 'hidden': 32, 'lr': 0.0066, 'wd': 0.0214}",0.927231295367869,False,11. Gated fusion (GMU)
+3,5,"{'pca': 32, 'hidden': 16, 'lr': 0.0036, 'wd': 0.0016}",1.001146400851319,False,11. Gated fusion (GMU)
+3,6,"{'pca': 128, 'hidden': 64, 'lr': 0.0043, 'wd': 0.188}",0.9072026570694101,False,11. Gated fusion (GMU)
+3,7,"{'pca': 64, 'hidden': 32, 'lr': 0.0093, 'wd': 0.4779}",0.9243469413978971,False,11. Gated fusion (GMU)
+3,8,"{'pca': 64, 'hidden': 64, 'lr': 0.0016, 'wd': 0.0251}",0.9037035549998573,False,11. Gated fusion (GMU)
+3,9,"{'pca': 32, 'hidden': 16, 'lr': 0.0014, 'wd': 0.112}",0.9086912121936711,False,11. Gated fusion (GMU)
+3,10,"{'pca': 128, 'hidden': 64, 'lr': 0.0093, 'wd': 0.0095}",0.9471814574184382,False,11. Gated fusion (GMU)
+3,11,"{'pca': 128, 'hidden': 32, 'lr': 0.0029, 'wd': 0.0037}",0.9657157585196166,False,11. Gated fusion (GMU)
+3,12,"{'pca': 32, 'hidden': 16, 'lr': 0.003, 'wd': 0.0048}",0.9852900050475353,False,11. Gated fusion (GMU)
+3,13,"{'pca': 64, 'hidden': 64, 'lr': 0.0027, 'wd': 0.3148}",0.9137027862011307,False,11. Gated fusion (GMU)
+3,14,"{'pca': 64, 'hidden': 64, 'lr': 0.0021, 'wd': 0.3139}",0.9136554371095968,False,11. Gated fusion (GMU)
+3,15,"{'pca': 32, 'hidden': 64, 'lr': 0.0024, 'wd': 0.0073}",0.936182902205964,False,11. Gated fusion (GMU)
+3,16,"{'pca': 16, 'hidden': 64, 'lr': 0.0014, 'wd': 0.004}",0.9178436320695142,False,11. Gated fusion (GMU)
+3,17,"{'pca': 128, 'hidden': 16, 'lr': 0.0061, 'wd': 0.0988}",0.8974921795177215,False,11. Gated fusion (GMU)
+3,18,"{'pca': 32, 'hidden': 64, 'lr': 0.006, 'wd': 0.0238}",0.8956306468446316,False,11. Gated fusion (GMU)
+3,19,"{'pca': 64, 'hidden': 32, 'lr': 0.0014, 'wd': 0.0022}",1.1001851722610885,False,11. Gated fusion (GMU)
+3,20,"{'pca': 32, 'hidden': 64, 'lr': 0.003, 'wd': 0.0496}",0.8944089158832149,True,11. Gated fusion (GMU)
+3,21,"{'pca': 16, 'hidden': 64, 'lr': 0.0043, 'wd': 0.0458}",0.9009645516449598,False,11. Gated fusion (GMU)
+3,22,"{'pca': 16, 'hidden': 32, 'lr': 0.002, 'wd': 0.0012}",0.9094582401064766,False,11. Gated fusion (GMU)
+3,23,"{'pca': 32, 'hidden': 32, 'lr': 0.0016, 'wd': 0.0168}",0.9024238212467361,False,11. Gated fusion (GMU)
+4,0,"{'pca': 16, 'hidden': 64, 'lr': 0.0027, 'wd': 0.3765}",0.8768077629137583,False,11. Gated fusion (GMU)
+4,1,"{'pca': 16, 'hidden': 64, 'lr': 0.0012, 'wd': 0.845}",0.9157870175794504,False,11. Gated fusion (GMU)
+4,2,"{'pca': 64, 'hidden': 64, 'lr': 0.0061, 'wd': 0.0024}",0.9539294769497194,False,11. Gated fusion (GMU)
+4,3,"{'pca': 128, 'hidden': 32, 'lr': 0.0023, 'wd': 0.603}",0.8958764216368634,False,11. Gated fusion (GMU)
+4,4,"{'pca': 128, 'hidden': 32, 'lr': 0.0066, 'wd': 0.0214}",0.8907645421472788,False,11. Gated fusion (GMU)
+4,5,"{'pca': 32, 'hidden': 16, 'lr': 0.0036, 'wd': 0.0016}",0.9374341099136817,False,11. Gated fusion (GMU)
+4,6,"{'pca': 128, 'hidden': 64, 'lr': 0.0043, 'wd': 0.188}",0.8617488706893783,False,11. Gated fusion (GMU)
+4,7,"{'pca': 64, 'hidden': 32, 'lr': 0.0093, 'wd': 0.4779}",0.8818456286120434,False,11. Gated fusion (GMU)
+4,8,"{'pca': 64, 'hidden': 64, 'lr': 0.0016, 'wd': 0.0251}",0.8555080517582905,False,11. Gated fusion (GMU)
+4,9,"{'pca': 32, 'hidden': 16, 'lr': 0.0014, 'wd': 0.112}",0.8582407004885799,False,11. Gated fusion (GMU)
+4,10,"{'pca': 128, 'hidden': 64, 'lr': 0.0093, 'wd': 0.0095}",0.9233659843728036,False,11. Gated fusion (GMU)
+4,11,"{'pca': 128, 'hidden': 32, 'lr': 0.0029, 'wd': 0.0037}",0.9543108944630246,False,11. Gated fusion (GMU)
+4,12,"{'pca': 32, 'hidden': 16, 'lr': 0.003, 'wd': 0.0048}",0.9222647256873653,False,11. Gated fusion (GMU)
+4,13,"{'pca': 64, 'hidden': 64, 'lr': 0.0027, 'wd': 0.3148}",0.8716896132884292,False,11. Gated fusion (GMU)
+4,14,"{'pca': 64, 'hidden': 64, 'lr': 0.0021, 'wd': 0.3139}",0.8716152994161084,False,11. Gated fusion (GMU)
+4,15,"{'pca': 32, 'hidden': 64, 'lr': 0.0024, 'wd': 0.0073}",0.905857312331408,False,11. Gated fusion (GMU)
+4,16,"{'pca': 16, 'hidden': 64, 'lr': 0.0014, 'wd': 0.004}",0.8994295757201969,False,11. Gated fusion (GMU)
+4,17,"{'pca': 128, 'hidden': 16, 'lr': 0.0061, 'wd': 0.0988}",0.8516816636419708,False,11. Gated fusion (GMU)
+4,18,"{'pca': 32, 'hidden': 64, 'lr': 0.006, 'wd': 0.0238}",0.8439195023817218,True,11. Gated fusion (GMU)
+4,19,"{'pca': 64, 'hidden': 32, 'lr': 0.0014, 'wd': 0.0022}",0.9546443764790468,False,11. Gated fusion (GMU)
+4,20,"{'pca': 32, 'hidden': 64, 'lr': 0.003, 'wd': 0.0496}",0.8467507284733643,False,11. Gated fusion (GMU)
+4,21,"{'pca': 16, 'hidden': 64, 'lr': 0.0043, 'wd': 0.0458}",0.8506830754814743,False,11. Gated fusion (GMU)
+4,22,"{'pca': 16, 'hidden': 32, 'lr': 0.002, 'wd': 0.0012}",0.8702528082215002,False,11. Gated fusion (GMU)
+4,23,"{'pca': 32, 'hidden': 32, 'lr': 0.0016, 'wd': 0.0168}",0.8497294139299898,False,11. Gated fusion (GMU)
+5,0,"{'pca': 16, 'hidden': 64, 'lr': 0.0027, 'wd': 0.3765}",0.918277778779983,False,11. Gated fusion (GMU)
+5,1,"{'pca': 16, 'hidden': 64, 'lr': 0.0012, 'wd': 0.845}",0.9524644440990099,False,11. Gated fusion (GMU)
+5,2,"{'pca': 64, 'hidden': 64, 'lr': 0.0061, 'wd': 0.0024}",0.9673967754677066,False,11. Gated fusion (GMU)
+5,3,"{'pca': 128, 'hidden': 32, 'lr': 0.0023, 'wd': 0.603}",0.929606912421697,False,11. Gated fusion (GMU)
+5,4,"{'pca': 128, 'hidden': 32, 'lr': 0.0066, 'wd': 0.0214}",0.9244369553593302,False,11. Gated fusion (GMU)
+5,5,"{'pca': 32, 'hidden': 16, 'lr': 0.0036, 'wd': 0.0016}",0.9733547197067942,False,11. Gated fusion (GMU)
+5,6,"{'pca': 128, 'hidden': 64, 'lr': 0.0043, 'wd': 0.188}",0.9067326586078222,False,11. Gated fusion (GMU)
+5,7,"{'pca': 64, 'hidden': 32, 'lr': 0.0093, 'wd': 0.4779}",0.925988983472849,False,11. Gated fusion (GMU)
+5,8,"{'pca': 64, 'hidden': 64, 'lr': 0.0016, 'wd': 0.0251}",0.911140838039207,False,11. Gated fusion (GMU)
+5,9,"{'pca': 32, 'hidden': 16, 'lr': 0.0014, 'wd': 0.112}",0.9038571577540907,False,11. Gated fusion (GMU)
+5,10,"{'pca': 128, 'hidden': 64, 'lr': 0.0093, 'wd': 0.0095}",0.9699027027052702,False,11. Gated fusion (GMU)
+5,11,"{'pca': 128, 'hidden': 32, 'lr': 0.0029, 'wd': 0.0037}",0.9919784909772157,False,11. Gated fusion (GMU)
+5,12,"{'pca': 32, 'hidden': 16, 'lr': 0.003, 'wd': 0.0048}",0.951904300519535,False,11. Gated fusion (GMU)
+5,13,"{'pca': 64, 'hidden': 64, 'lr': 0.0027, 'wd': 0.3148}",0.9139662770601008,False,11. Gated fusion (GMU)
+5,14,"{'pca': 64, 'hidden': 64, 'lr': 0.0021, 'wd': 0.3139}",0.9139041490024191,False,11. Gated fusion (GMU)
+5,15,"{'pca': 32, 'hidden': 64, 'lr': 0.0024, 'wd': 0.0073}",0.9155867408942219,False,11. Gated fusion (GMU)
+5,16,"{'pca': 16, 'hidden': 64, 'lr': 0.0014, 'wd': 0.004}",0.901513495850854,False,11. Gated fusion (GMU)
+5,17,"{'pca': 128, 'hidden': 16, 'lr': 0.0061, 'wd': 0.0988}",0.8963640262356657,False,11. Gated fusion (GMU)
+5,18,"{'pca': 32, 'hidden': 64, 'lr': 0.006, 'wd': 0.0238}",0.8932166214768749,True,11. Gated fusion (GMU)
+5,19,"{'pca': 64, 'hidden': 32, 'lr': 0.0014, 'wd': 0.0022}",0.9805878323185557,False,11. Gated fusion (GMU)
+5,20,"{'pca': 32, 'hidden': 64, 'lr': 0.003, 'wd': 0.0496}",0.893887660932127,False,11. Gated fusion (GMU)
+5,21,"{'pca': 16, 'hidden': 64, 'lr': 0.0043, 'wd': 0.0458}",0.896658435737163,False,11. Gated fusion (GMU)
+5,22,"{'pca': 16, 'hidden': 32, 'lr': 0.002, 'wd': 0.0012}",0.9538207717858072,False,11. Gated fusion (GMU)
+5,23,"{'pca': 32, 'hidden': 32, 'lr': 0.0016, 'wd': 0.0168}",0.9102350271523366,False,11. Gated fusion (GMU)
+1,0,"{'pca': 16, 'hidden': 64, 'lr': 0.0027, 'wd': 0.3765, 'rank': 2}",0.8689351134544133,False,12. Low-rank fusion (LMF)
+1,1,"{'pca': 64, 'hidden': 16, 'lr': 0.0095, 'wd': 0.1921, 'rank': 2}",0.8543858324814742,False,12. Low-rank fusion (LMF)
+1,2,"{'pca': 64, 'hidden': 64, 'lr': 0.0013, 'wd': 0.0224, 'rank': 4}",0.8871285945184092,False,12. Low-rank fusion (LMF)
+1,3,"{'pca': 32, 'hidden': 16, 'lr': 0.0044, 'wd': 0.294, 'rank': 8}",0.8617184758360381,False,12. Low-rank fusion (LMF)
+1,4,"{'pca': 64, 'hidden': 32, 'lr': 0.0017, 'wd': 0.0461, 'rank': 8}",0.8761049734427065,False,12. Low-rank fusion (LMF)
+1,5,"{'pca': 16, 'hidden': 64, 'lr': 0.0043, 'wd': 0.188, 'rank': 8}",0.8541283887086115,False,12. Low-rank fusion (LMF)
+1,6,"{'pca': 64, 'hidden': 32, 'lr': 0.0093, 'wd': 0.4779, 'rank': 8}",0.8770104101380584,False,12. Low-rank fusion (LMF)
+1,7,"{'pca': 128, 'hidden': 64, 'lr': 0.0029, 'wd': 0.0014, 'rank': 2}",1.0355509635476348,False,12. Low-rank fusion (LMF)
+1,8,"{'pca': 64, 'hidden': 16, 'lr': 0.0048, 'wd': 0.1715, 'rank': 4}",0.8516615014830436,False,12. Low-rank fusion (LMF)
+1,9,"{'pca': 128, 'hidden': 32, 'lr': 0.0023, 'wd': 0.0256, 'rank': 2}",0.9181651449993549,False,12. Low-rank fusion (LMF)
+1,10,"{'pca': 128, 'hidden': 16, 'lr': 0.0013, 'wd': 0.0267, 'rank': 2}",0.9365345680566736,False,12. Low-rank fusion (LMF)
+1,11,"{'pca': 16, 'hidden': 32, 'lr': 0.0027, 'wd': 0.3148, 'rank': 8}",0.863855810274818,False,12. Low-rank fusion (LMF)
+1,12,"{'pca': 64, 'hidden': 64, 'lr': 0.0021, 'wd': 0.3139, 'rank': 4}",0.8638059787955314,False,12. Low-rank fusion (LMF)
+1,13,"{'pca': 128, 'hidden': 64, 'lr': 0.0019, 'wd': 0.1116, 'rank': 4}",0.8494353354307198,False,12. Low-rank fusion (LMF)
+1,14,"{'pca': 64, 'hidden': 16, 'lr': 0.0016, 'wd': 0.0011, 'rank': 8}",1.0986559894698809,False,12. Low-rank fusion (LMF)
+1,15,"{'pca': 128, 'hidden': 64, 'lr': 0.0051, 'wd': 0.2199, 'rank': 4}",0.8565302958602807,False,12. Low-rank fusion (LMF)
+1,16,"{'pca': 64, 'hidden': 32, 'lr': 0.0037, 'wd': 0.0026, 'rank': 2}",1.182157842745972,False,12. Low-rank fusion (LMF)
+1,17,"{'pca': 16, 'hidden': 32, 'lr': 0.003, 'wd': 0.0496, 'rank': 8}",0.8452291870726646,True,12. Low-rank fusion (LMF)
+1,18,"{'pca': 16, 'hidden': 64, 'lr': 0.0043, 'wd': 0.0458, 'rank': 2}",0.8542571127701655,False,12. Low-rank fusion (LMF)
+1,19,"{'pca': 64, 'hidden': 64, 'lr': 0.0011, 'wd': 0.0204, 'rank': 2}",0.9116615470404139,False,12. Low-rank fusion (LMF)
+1,20,"{'pca': 128, 'hidden': 16, 'lr': 0.0026, 'wd': 0.3633, 'rank': 2}",0.8676002011427506,False,12. Low-rank fusion (LMF)
+1,21,"{'pca': 16, 'hidden': 64, 'lr': 0.0019, 'wd': 0.0076, 'rank': 2}",0.8723664829200325,False,12. Low-rank fusion (LMF)
+1,22,"{'pca': 32, 'hidden': 32, 'lr': 0.0036, 'wd': 0.2247, 'rank': 8}",0.8568554439627565,False,12. Low-rank fusion (LMF)
+1,23,"{'pca': 64, 'hidden': 32, 'lr': 0.0065, 'wd': 0.0032, 'rank': 4}",0.9530374921381974,False,12. Low-rank fusion (LMF)
+2,0,"{'pca': 16, 'hidden': 64, 'lr': 0.0027, 'wd': 0.3765, 'rank': 2}",0.9189180985089427,False,12. Low-rank fusion (LMF)
+2,1,"{'pca': 64, 'hidden': 16, 'lr': 0.0095, 'wd': 0.1921, 'rank': 2}",0.9111299312594431,False,12. Low-rank fusion (LMF)
+2,2,"{'pca': 64, 'hidden': 64, 'lr': 0.0013, 'wd': 0.0224, 'rank': 4}",0.9317579790266032,False,12. Low-rank fusion (LMF)
+2,3,"{'pca': 32, 'hidden': 16, 'lr': 0.0044, 'wd': 0.294, 'rank': 8}",0.9153356353032207,False,12. Low-rank fusion (LMF)
+2,4,"{'pca': 64, 'hidden': 32, 'lr': 0.0017, 'wd': 0.0461, 'rank': 8}",0.9693616802755571,False,12. Low-rank fusion (LMF)
+2,5,"{'pca': 16, 'hidden': 64, 'lr': 0.0043, 'wd': 0.188, 'rank': 8}",0.9109977193673008,False,12. Low-rank fusion (LMF)
+2,6,"{'pca': 64, 'hidden': 32, 'lr': 0.0093, 'wd': 0.4779, 'rank': 8}",0.9251409313326471,False,12. Low-rank fusion (LMF)
+2,7,"{'pca': 128, 'hidden': 64, 'lr': 0.0029, 'wd': 0.0014, 'rank': 2}",1.0787494551265109,False,12. Low-rank fusion (LMF)
+2,8,"{'pca': 64, 'hidden': 16, 'lr': 0.0048, 'wd': 0.1715, 'rank': 4}",0.9082203469034111,False,12. Low-rank fusion (LMF)
+2,9,"{'pca': 128, 'hidden': 32, 'lr': 0.0023, 'wd': 0.0256, 'rank': 2}",0.9846837669539197,False,12. Low-rank fusion (LMF)
+2,10,"{'pca': 128, 'hidden': 16, 'lr': 0.0013, 'wd': 0.0267, 'rank': 2}",0.9996782438472119,False,12. Low-rank fusion (LMF)
+2,11,"{'pca': 16, 'hidden': 32, 'lr': 0.0027, 'wd': 0.3148, 'rank': 8}",0.9121314368406358,False,12. Low-rank fusion (LMF)
+2,12,"{'pca': 64, 'hidden': 64, 'lr': 0.0021, 'wd': 0.3139, 'rank': 4}",0.9162561884449238,False,12. Low-rank fusion (LMF)
+2,13,"{'pca': 128, 'hidden': 64, 'lr': 0.0019, 'wd': 0.1116, 'rank': 4}",0.9016407987351037,True,12. Low-rank fusion (LMF)
+2,14,"{'pca': 64, 'hidden': 16, 'lr': 0.0016, 'wd': 0.0011, 'rank': 8}",1.2060289021906982,False,12. Low-rank fusion (LMF)
+2,15,"{'pca': 128, 'hidden': 64, 'lr': 0.0051, 'wd': 0.2199, 'rank': 4}",0.9075871343157192,False,12. Low-rank fusion (LMF)
+2,16,"{'pca': 64, 'hidden': 32, 'lr': 0.0037, 'wd': 0.0026, 'rank': 2}",1.1420543900606765,False,12. Low-rank fusion (LMF)
+2,17,"{'pca': 16, 'hidden': 32, 'lr': 0.003, 'wd': 0.0496, 'rank': 8}",0.9047480384037706,False,12. Low-rank fusion (LMF)
+2,18,"{'pca': 16, 'hidden': 64, 'lr': 0.0043, 'wd': 0.0458, 'rank': 2}",0.907625390608915,False,12. Low-rank fusion (LMF)
+2,19,"{'pca': 64, 'hidden': 64, 'lr': 0.0011, 'wd': 0.0204, 'rank': 2}",1.0238174374470281,False,12. Low-rank fusion (LMF)
+2,20,"{'pca': 128, 'hidden': 16, 'lr': 0.0026, 'wd': 0.3633, 'rank': 2}",0.9192456816530882,False,12. Low-rank fusion (LMF)
+2,21,"{'pca': 16, 'hidden': 64, 'lr': 0.0019, 'wd': 0.0076, 'rank': 2}",0.9539024614169401,False,12. Low-rank fusion (LMF)
+2,22,"{'pca': 32, 'hidden': 32, 'lr': 0.0036, 'wd': 0.2247, 'rank': 8}",0.9123274953768153,False,12. Low-rank fusion (LMF)
+2,23,"{'pca': 64, 'hidden': 32, 'lr': 0.0065, 'wd': 0.0032, 'rank': 4}",1.059463140386234,False,12. Low-rank fusion (LMF)
+3,0,"{'pca': 16, 'hidden': 64, 'lr': 0.0027, 'wd': 0.3765, 'rank': 2}",0.9178639579846296,False,12. Low-rank fusion (LMF)
+3,1,"{'pca': 64, 'hidden': 16, 'lr': 0.0095, 'wd': 0.1921, 'rank': 2}",0.9075346485743776,False,12. Low-rank fusion (LMF)
+3,2,"{'pca': 64, 'hidden': 64, 'lr': 0.0013, 'wd': 0.0224, 'rank': 4}",0.9246205027007913,False,12. Low-rank fusion (LMF)
+3,3,"{'pca': 32, 'hidden': 16, 'lr': 0.0044, 'wd': 0.294, 'rank': 8}",0.9124448849205503,False,12. Low-rank fusion (LMF)
+3,4,"{'pca': 64, 'hidden': 32, 'lr': 0.0017, 'wd': 0.0461, 'rank': 8}",0.9244498185839197,False,12. Low-rank fusion (LMF)
+3,5,"{'pca': 16, 'hidden': 64, 'lr': 0.0043, 'wd': 0.188, 'rank': 8}",0.9072612737137707,False,12. Low-rank fusion (LMF)
+3,6,"{'pca': 64, 'hidden': 32, 'lr': 0.0093, 'wd': 0.4779, 'rank': 8}",0.9227151778523648,False,12. Low-rank fusion (LMF)
+3,7,"{'pca': 128, 'hidden': 64, 'lr': 0.0029, 'wd': 0.0014, 'rank': 2}",1.1713211036217266,False,12. Low-rank fusion (LMF)
+3,8,"{'pca': 64, 'hidden': 16, 'lr': 0.0048, 'wd': 0.1715, 'rank': 4}",0.9069297023344387,False,12. Low-rank fusion (LMF)
+3,9,"{'pca': 128, 'hidden': 32, 'lr': 0.0023, 'wd': 0.0256, 'rank': 2}",1.0229830046759512,False,12. Low-rank fusion (LMF)
+3,10,"{'pca': 128, 'hidden': 16, 'lr': 0.0013, 'wd': 0.0267, 'rank': 2}",1.0232000534316963,False,12. Low-rank fusion (LMF)
+3,11,"{'pca': 16, 'hidden': 32, 'lr': 0.0027, 'wd': 0.3148, 'rank': 8}",0.9136356254862764,False,12. Low-rank fusion (LMF)
+3,12,"{'pca': 64, 'hidden': 64, 'lr': 0.0021, 'wd': 0.3139, 'rank': 4}",0.9135831007549792,False,12. Low-rank fusion (LMF)
+3,13,"{'pca': 128, 'hidden': 64, 'lr': 0.0019, 'wd': 0.1116, 'rank': 4}",0.9068654575564791,False,12. Low-rank fusion (LMF)
+3,14,"{'pca': 64, 'hidden': 16, 'lr': 0.0016, 'wd': 0.0011, 'rank': 8}",1.101107336915222,False,12. Low-rank fusion (LMF)
+3,15,"{'pca': 128, 'hidden': 64, 'lr': 0.0051, 'wd': 0.2199, 'rank': 4}",0.9096325535519802,False,12. Low-rank fusion (LMF)
+3,16,"{'pca': 64, 'hidden': 32, 'lr': 0.0037, 'wd': 0.0026, 'rank': 2}",1.2146857961093873,False,12. Low-rank fusion (LMF)
+3,17,"{'pca': 16, 'hidden': 32, 'lr': 0.003, 'wd': 0.0496, 'rank': 8}",0.9057435294296966,True,12. Low-rank fusion (LMF)
+3,18,"{'pca': 16, 'hidden': 64, 'lr': 0.0043, 'wd': 0.0458, 'rank': 2}",0.9127204334153064,False,12. Low-rank fusion (LMF)
+3,19,"{'pca': 64, 'hidden': 64, 'lr': 0.0011, 'wd': 0.0204, 'rank': 2}",0.9219739430696654,False,12. Low-rank fusion (LMF)
+3,20,"{'pca': 128, 'hidden': 16, 'lr': 0.0026, 'wd': 0.3633, 'rank': 2}",0.9167112647129205,False,12. Low-rank fusion (LMF)
+3,21,"{'pca': 16, 'hidden': 64, 'lr': 0.0019, 'wd': 0.0076, 'rank': 2}",0.9300015306807288,False,12. Low-rank fusion (LMF)
+3,22,"{'pca': 32, 'hidden': 32, 'lr': 0.0036, 'wd': 0.2247, 'rank': 8}",0.9088959571624312,False,12. Low-rank fusion (LMF)
+3,23,"{'pca': 64, 'hidden': 32, 'lr': 0.0065, 'wd': 0.0032, 'rank': 4}",1.063331486685705,False,12. Low-rank fusion (LMF)
+4,0,"{'pca': 16, 'hidden': 64, 'lr': 0.0027, 'wd': 0.3765, 'rank': 2}",0.8763122676726345,False,12. Low-rank fusion (LMF)
+4,1,"{'pca': 64, 'hidden': 16, 'lr': 0.0095, 'wd': 0.1921, 'rank': 2}",0.8631612047282886,False,12. Low-rank fusion (LMF)
+4,2,"{'pca': 64, 'hidden': 64, 'lr': 0.0013, 'wd': 0.0224, 'rank': 4}",0.9162083310083617,False,12. Low-rank fusion (LMF)
+4,3,"{'pca': 32, 'hidden': 16, 'lr': 0.0044, 'wd': 0.294, 'rank': 8}",0.8699853237601746,False,12. Low-rank fusion (LMF)
+4,4,"{'pca': 64, 'hidden': 32, 'lr': 0.0017, 'wd': 0.0461, 'rank': 8}",0.8550370951059783,False,12. Low-rank fusion (LMF)
+4,5,"{'pca': 16, 'hidden': 64, 'lr': 0.0043, 'wd': 0.188, 'rank': 8}",0.8623353655667143,False,12. Low-rank fusion (LMF)
+4,6,"{'pca': 64, 'hidden': 32, 'lr': 0.0093, 'wd': 0.4779, 'rank': 8}",0.8780440725027413,False,12. Low-rank fusion (LMF)
+4,7,"{'pca': 128, 'hidden': 64, 'lr': 0.0029, 'wd': 0.0014, 'rank': 2}",1.1379056432879566,False,12. Low-rank fusion (LMF)
+4,8,"{'pca': 64, 'hidden': 16, 'lr': 0.0048, 'wd': 0.1715, 'rank': 4}",0.860449109408743,False,12. Low-rank fusion (LMF)
+4,9,"{'pca': 128, 'hidden': 32, 'lr': 0.0023, 'wd': 0.0256, 'rank': 2}",0.9811660078612059,False,12. Low-rank fusion (LMF)
+4,10,"{'pca': 128, 'hidden': 16, 'lr': 0.0013, 'wd': 0.0267, 'rank': 2}",1.027934773440956,False,12. Low-rank fusion (LMF)
+4,11,"{'pca': 16, 'hidden': 32, 'lr': 0.0027, 'wd': 0.3148, 'rank': 8}",0.8718266110699218,False,12. Low-rank fusion (LMF)
+4,12,"{'pca': 64, 'hidden': 64, 'lr': 0.0021, 'wd': 0.3139, 'rank': 4}",0.8716738976738946,False,12. Low-rank fusion (LMF)
+4,13,"{'pca': 128, 'hidden': 64, 'lr': 0.0019, 'wd': 0.1116, 'rank': 4}",0.8567992332592351,False,12. Low-rank fusion (LMF)
+4,14,"{'pca': 64, 'hidden': 16, 'lr': 0.0016, 'wd': 0.0011, 'rank': 8}",1.0286205270176267,False,12. Low-rank fusion (LMF)
+4,15,"{'pca': 128, 'hidden': 64, 'lr': 0.0051, 'wd': 0.2199, 'rank': 4}",0.8641301628262096,False,12. Low-rank fusion (LMF)
+4,16,"{'pca': 64, 'hidden': 32, 'lr': 0.0037, 'wd': 0.0026, 'rank': 2}",1.0153705833636593,False,12. Low-rank fusion (LMF)
+4,17,"{'pca': 16, 'hidden': 32, 'lr': 0.003, 'wd': 0.0496, 'rank': 8}",0.8550976070375388,False,12. Low-rank fusion (LMF)
+4,18,"{'pca': 16, 'hidden': 64, 'lr': 0.0043, 'wd': 0.0458, 'rank': 2}",0.85382121226685,True,12. Low-rank fusion (LMF)
+4,19,"{'pca': 64, 'hidden': 64, 'lr': 0.0011, 'wd': 0.0204, 'rank': 2}",0.9637876548606461,False,12. Low-rank fusion (LMF)
+4,20,"{'pca': 128, 'hidden': 16, 'lr': 0.0026, 'wd': 0.3633, 'rank': 2}",0.8757238296795882,False,12. Low-rank fusion (LMF)
+4,21,"{'pca': 16, 'hidden': 64, 'lr': 0.0019, 'wd': 0.0076, 'rank': 2}",0.86804448950262,False,12. Low-rank fusion (LMF)
+4,22,"{'pca': 32, 'hidden': 32, 'lr': 0.0036, 'wd': 0.2247, 'rank': 8}",0.8631948097658106,False,12. Low-rank fusion (LMF)
+4,23,"{'pca': 64, 'hidden': 32, 'lr': 0.0065, 'wd': 0.0032, 'rank': 4}",1.0782308049290343,False,12. Low-rank fusion (LMF)
+5,0,"{'pca': 16, 'hidden': 64, 'lr': 0.0027, 'wd': 0.3765, 'rank': 2}",0.9182771177557743,False,12. Low-rank fusion (LMF)
+5,1,"{'pca': 64, 'hidden': 16, 'lr': 0.0095, 'wd': 0.1921, 'rank': 2}",0.9075121848420504,False,12. Low-rank fusion (LMF)
+5,2,"{'pca': 64, 'hidden': 64, 'lr': 0.0013, 'wd': 0.0224, 'rank': 4}",0.9327600094415741,False,12. Low-rank fusion (LMF)
+5,3,"{'pca': 32, 'hidden': 16, 'lr': 0.0044, 'wd': 0.294, 'rank': 8}",0.9125537056151833,False,12. Low-rank fusion (LMF)
+5,4,"{'pca': 64, 'hidden': 32, 'lr': 0.0017, 'wd': 0.0461, 'rank': 8}",1.0135832790873929,False,12. Low-rank fusion (LMF)
+5,5,"{'pca': 16, 'hidden': 64, 'lr': 0.0043, 'wd': 0.188, 'rank': 8}",0.9059078752891878,False,12. Low-rank fusion (LMF)
+5,6,"{'pca': 64, 'hidden': 32, 'lr': 0.0093, 'wd': 0.4779, 'rank': 8}",0.9254661110493577,False,12. Low-rank fusion (LMF)
+5,7,"{'pca': 128, 'hidden': 64, 'lr': 0.0029, 'wd': 0.0014, 'rank': 2}",1.1692531401414101,False,12. Low-rank fusion (LMF)
+5,8,"{'pca': 64, 'hidden': 16, 'lr': 0.0048, 'wd': 0.1715, 'rank': 4}",0.905851591709553,False,12. Low-rank fusion (LMF)
+5,9,"{'pca': 128, 'hidden': 32, 'lr': 0.0023, 'wd': 0.0256, 'rank': 2}",1.0281256517882298,False,12. Low-rank fusion (LMF)
+5,10,"{'pca': 128, 'hidden': 16, 'lr': 0.0013, 'wd': 0.0267, 'rank': 2}",1.0762397271675699,False,12. Low-rank fusion (LMF)
+5,11,"{'pca': 16, 'hidden': 32, 'lr': 0.0027, 'wd': 0.3148, 'rank': 8}",0.9095431022128208,False,12. Low-rank fusion (LMF)
+5,12,"{'pca': 64, 'hidden': 64, 'lr': 0.0021, 'wd': 0.3139, 'rank': 4}",0.9141822344838517,False,12. Low-rank fusion (LMF)
+5,13,"{'pca': 128, 'hidden': 64, 'lr': 0.0019, 'wd': 0.1116, 'rank': 4}",0.902146539770718,False,12. Low-rank fusion (LMF)
+5,14,"{'pca': 64, 'hidden': 16, 'lr': 0.0016, 'wd': 0.0011, 'rank': 8}",1.1192178370099208,False,12. Low-rank fusion (LMF)
+5,15,"{'pca': 128, 'hidden': 64, 'lr': 0.0051, 'wd': 0.2199, 'rank': 4}",0.907789287553021,False,12. Low-rank fusion (LMF)
+5,16,"{'pca': 64, 'hidden': 32, 'lr': 0.0037, 'wd': 0.0026, 'rank': 2}",1.1877973867748481,False,12. Low-rank fusion (LMF)
+5,17,"{'pca': 16, 'hidden': 32, 'lr': 0.003, 'wd': 0.0496, 'rank': 8}",0.9003268823485556,False,12. Low-rank fusion (LMF)
+5,18,"{'pca': 16, 'hidden': 64, 'lr': 0.0043, 'wd': 0.0458, 'rank': 2}",0.9002502781768543,True,12. Low-rank fusion (LMF)
+5,19,"{'pca': 64, 'hidden': 64, 'lr': 0.0011, 'wd': 0.0204, 'rank': 2}",0.9690053576138341,False,12. Low-rank fusion (LMF)
+5,20,"{'pca': 128, 'hidden': 16, 'lr': 0.0026, 'wd': 0.3633, 'rank': 2}",0.9171496123585449,False,12. Low-rank fusion (LMF)
+5,21,"{'pca': 16, 'hidden': 64, 'lr': 0.0019, 'wd': 0.0076, 'rank': 2}",0.9134975456459288,False,12. Low-rank fusion (LMF)
+5,22,"{'pca': 32, 'hidden': 32, 'lr': 0.0036, 'wd': 0.2247, 'rank': 8}",0.9075084858292005,False,12. Low-rank fusion (LMF)
+5,23,"{'pca': 64, 'hidden': 32, 'lr': 0.0065, 'wd': 0.0032, 'rank': 4}",1.0872798165572424,False,12. Low-rank fusion (LMF)
