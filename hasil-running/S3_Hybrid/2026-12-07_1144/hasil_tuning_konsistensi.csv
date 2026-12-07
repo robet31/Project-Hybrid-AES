@@ -1,0 +1,42 @@
+Metode,Parameter,Nilai terpilih per fold,Jumlah nilai berbeda
+1. Concatenation (model utama),alpha,"[23.716, 1.941, 4.196, 1.941, 1.941]",3
+1. Concatenation (model utama),fw,"[0.5, 0.5, 0.5, 0.5, 0.5]",1
+2. Weighted concatenation,alpha,"[27.221, 2.225, 75.47, 3.312, 3.312]",4
+2. Weighted concatenation,fw,"[0.5, 2.0, 0.5, 0.5, 0.5]",2
+2. Weighted concatenation,w,"[0.35, 0.35, 0.65, 0.8, 0.8]",3
+3. Element-wise mean,alpha,"[50.878, 27.221, 50.878, 50.878, 50.878]",2
+3. Element-wise mean,fw,"[2.0, 0.5, 2.0, 2.0, 2.0]",2
+3. Element-wise mean,pca,"[64, 128, 64, 64, 64]",2
+4. Element-wise max,alpha,"[50.878, 49.107, 50.878, 50.878, 50.878]",2
+4. Element-wise max,fw,"[2.0, 1.0, 2.0, 2.0, 2.0]",2
+4. Element-wise max,pca,"[64, 128, 64, 64, 64]",2
+5. Hadamard product,alpha,"[237.266, 237.266, 75.47, 237.266, 78.319]",3
+5. Hadamard product,fw,"[1.0, 1.0, 0.5, 1.0, 1.0]",2
+5. Hadamard product,pca,"[384, 384, 256, 384, 384]",2
+6. Concatenation + Hadamard,alpha,"[23.611, 26.597, 75.47, 23.611, 23.611]",3
+6. Concatenation + Hadamard,fw,"[0.5, 2.0, 0.5, 0.5, 0.5]",2
+6. Concatenation + Hadamard,pca,"[128, 64, 64, 128, 128]",2
+6. Concatenation + Hadamard,bobot_h,"[0.25, 0.25, 0.5, 0.25, 0.25]",2
+7. Tensor Fusion (TFN),alpha,"[38.871, 50.878, 27.221, 27.221, 17.33]",4
+7. Tensor Fusion (TFN),fw,"[1.0, 2.0, 0.5, 0.5, 1.0]",3
+7. Tensor Fusion (TFN),pca,"[32, 8, 16, 16, 32]",3
+8. Late fusion (rata-rata),alpha_bge,"[0.344, 0.456, 23.611, 0.496, 0.456]",4
+8. Late fusion (rata-rata),alpha_indo,"[23.716, 0.283, 0.306, 0.106, 0.283]",4
+8. Late fusion (rata-rata),fw,"[0.5, 2.0, 0.5, 2.0, 2.0]",2
+9. Weighted late fusion,alpha_bge,"[21.332, 0.283, 1.709, 1.709, 1.709]",3
+9. Weighted late fusion,alpha_indo,"[3.312, 4.509, 237.266, 237.266, 237.266]",3
+9. Weighted late fusion,fw,"[0.5, 0.5, 1.0, 1.0, 1.0]",2
+9. Weighted late fusion,w,"[0.8, 0.35, 0.8, 0.8, 0.8]",2
+10. Concatenation + MLP,pca,"[32, 128, 32, 32, 32]",2
+10. Concatenation + MLP,hidden,"[64, 64, 64, 64, 64]",1
+10. Concatenation + MLP,lr,"[0.003, 0.004, 0.003, 0.003, 0.003]",2
+10. Concatenation + MLP,wd,"[0.05, 0.188, 0.05, 0.05, 0.05]",2
+11. Gated fusion (GMU),pca,"[32, 32, 32, 32, 32]",1
+11. Gated fusion (GMU),hidden,"[64, 64, 64, 64, 64]",1
+11. Gated fusion (GMU),lr,"[0.003, 0.003, 0.003, 0.006, 0.006]",2
+11. Gated fusion (GMU),wd,"[0.05, 0.05, 0.05, 0.024, 0.024]",2
+12. Low-rank fusion (LMF),pca,"[16, 128, 16, 16, 16]",2
+12. Low-rank fusion (LMF),hidden,"[32, 64, 32, 64, 64]",2
+12. Low-rank fusion (LMF),lr,"[0.003, 0.002, 0.003, 0.004, 0.004]",3
+12. Low-rank fusion (LMF),wd,"[0.05, 0.112, 0.05, 0.046, 0.046]",3
+12. Low-rank fusion (LMF),rank,"[8, 4, 8, 2, 2]",3
